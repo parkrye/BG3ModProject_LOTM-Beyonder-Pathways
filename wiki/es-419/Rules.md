@@ -1,0 +1,37 @@
+# Reglas
+
+[한국어](../ko/Home.md) · [English](../en/Home.md) · [简体中文](../zh-CN/Home.md) · [繁體中文](../zh-TW/Home.md) · [Русский](../ru/Home.md) · [Español](../es/Home.md) · **Español (Latinoamérica)** · [Português (Brasil)](../pt-BR/Home.md) · [Deutsch](../de/Home.md) · [Français](../fr/Home.md)
+
+[Inicio](Home.md) · [Reglas](Rules.md) · [Caminos y Secuencias](Pathways.md) · [Ingredientes y tiendas](Ingredients.md) · [Enemigos Beyonder](Beyonder-Enemies.md) · [Objetos y ubicaciones](Items.md)
+
+_**Aviso de spoilers**: incluye nombres de secuencias e ingredientes de la novela y detalles de la historia de Baldur's Gate 3._
+
+<sub>Página generada a partir de los datos del mod; traducción hecha con IA.</sub>
+
+## Dos formas de convertirse en Beyonder
+
+- **Pociones**: cualquier clase puede preparar una poción con fórmula + ingrediente principal + ingrediente auxiliar y bebérsela.
+- **Clases Beyonder**: si empiezas con una clase de camino, tu secuencia sube al subir de nivel (las pociones no tienen efecto).
+
+## Reglas de las pociones
+
+| Caso | Resultado |
+|---|---|
+| Siguiente secuencia | Lote de habilidades (cambios corporales, Espiritualidad, habilidades) + pasiva de secuencia |
+| Misma secuencia o inferior | Solo un poco de Espiritualidad y riesgo de locura permanente |
+| Saltarse secuencias | Cada paso saltado dispara el riesgo de perder el control, además del riesgo de locura permanente |
+| Cambiar de camino | Solo es seguro dentro del mismo grupo y en secuencia 4 o superior; si no, rechazo de la Característica |
+| Perder el control | El riesgo sube si no has digerido del todo, estás por debajo del nivel recomendado o te saltas secuencias. Te conviertes en un monstruo hostil; derrótalo para recuperarte |
+| Tragar ingredientes crudos | Ingrediente principal: pérdida de cordura y locura permanente / Característica: pérdida de control y locura permanente |
+
+## Digestión (método de actuación)
+
+Los descansos largos, usar habilidades del camino (las dos primeras veces entre descansos largos) y las acciones de rol de cada camino avanzan la digestión. El juego lo indica con frases de sensaciones, no con números. Bebe la siguiente poción solo tras completar la digestión.
+
+## Nivel recomendado por secuencia
+
+| Secuencia | 9 | 8 | 7 | 6 | 5 | 4 | 3 |
+|---|---|---|---|---|---|---|---|
+| Nivel | 1 | 5 | 8 | 11 | 14 | 17 | 20 |
+
+Los niveles superiores a 12 requieren un mod que amplíe el límite, como UnlockLevelCurve (sin él puedes beber igualmente, pero el riesgo de perder el control es mayor).
