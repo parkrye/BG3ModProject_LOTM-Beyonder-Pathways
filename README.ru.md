@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **Русский** · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466 · **Issues**: [BG3ModProject_LOTM-Beyonder-Pathways/issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) · **Discussions**: [BG3ModProject_LOTM-Beyonder-Pathways/discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
 
 > **Неофициальный фанатский мод.** Не связан с правообладателями 诡秘之主 (*Повелитель тайн*, автор 爱潜水的乌贼, China Literature). Распространяется бесплатно и некоммерчески (это описание способа распространения, а не условие лицензии).
 
@@ -72,3 +72,11 @@
 - Без Script Extender нельзя получить материалы для запечатанных артефактов (характеристики Последовательности 5). Новые источники диковинок и артефактов планируются.
 - В игре нет вводного обучения (стартовых предметов, туториала). Его заменяют этот README и книги в мире.
 - Если игра вылетела, приложите к отчёту об ошибке файл `%LOCALAPPDATA%\Larian Studios\Baldur's Gate 3\Script Extender\LotM_trace_prev.txt` (журнал мода перед вылетом, создаётся при следующем запуске). Он есть только со Script Extender.
+
+## Отзывы · сообщения об ошибках
+- Ошибки, предложения, исправления перевода: [GitHub Issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) — выберите форму, и она подскажет, что указать
+- Вопросы и свободные отзывы: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
+- Если игра вылетела, приложите `LotM_trace_prev.txt` (см. «Известные проблемы»).
+- Можно также оставить комментарий на странице Nexus.
+
+Можно писать на любом языке. Всё прочитывается при подготовке следующей версии, а решение и результат отмечаются в issue.

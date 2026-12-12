@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · **Français**
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466 · **Issues**: [BG3ModProject_LOTM-Beyonder-Pathways/issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) · **Discussions**: [BG3ModProject_LOTM-Beyonder-Pathways/discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
 
 > **Mod de fan non officiel.** Sans lien avec les ayants droit de 诡秘之主 (*Lord of the Mysteries*, auteur 爱潜水的乌贼, China Literature). Distribué gratuitement et sans but commercial (c'est une description du mode de diffusion, pas une condition de licence).
 
@@ -72,3 +72,11 @@ Avec des mods d'interface qui modifient les mêmes fichiers (refontes de la fich
 - Sans Script Extender, impossible d'obtenir les matériaux des artefacts scellés (Caractéristiques de séquence 5). D'autres sources de curiosités et d'artefacts scellés sont prévues.
 - Il n'y a pas d'introduction en jeu (objets de départ ou tutoriel). Ce README et les livres du monde servent de guide.
 - En cas de plantage, joignez à votre rapport de bug `%LOCALAPPDATA%\Larian Studios\Baldur's Gate 3\Script Extender\LotM_trace_prev.txt` (le journal du mod juste avant le plantage, écrit au lancement suivant). Il n'existe qu'avec Script Extender.
+
+## Retours · signaler un bug
+- Bugs, suggestions, corrections de traduction : [GitHub Issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) — choisissez un formulaire, il demande ce qu'il faut
+- Questions et avis libres : [GitHub Discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
+- En cas de plantage, joignez `LotM_trace_prev.txt` (voir Problèmes connus).
+- Les commentaires sur la page Nexus sont aussi les bienvenus.
+
+Toutes les langues sont acceptées. Tout est lu lors de la préparation de la version suivante, et la décision et le résultat sont notés dans l'issue.

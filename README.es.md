@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · **Español** · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466 · **Issues**: [BG3ModProject_LOTM-Beyonder-Pathways/issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) · **Discussions**: [BG3ModProject_LOTM-Beyonder-Pathways/discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
 
 > **Mod no oficial creado por fans.** Sin relación con los titulares de derechos de 诡秘之主 (*Lord of the Mysteries*, autor 爱潜水的乌贼, China Literature). Se distribuye gratis y sin fines comerciales (es una descripción de cómo se comparte, no una condición de licencia).
 
@@ -72,3 +72,11 @@ Con mods de interfaz que cambien los mismos archivos (rediseños de la hoja de p
 - Sin Script Extender no se pueden conseguir los materiales de artefactos sellados (Características de secuencia 5). Se añadirán más fuentes de curiosidades y artefactos sellados.
 - No hay introducción dentro del juego (objetos iniciales o tutorial). Este README y los libros del mundo hacen de guía.
 - Si el juego se cierra de golpe, adjunta al informe de error `%LOCALAPPDATA%\Larian Studios\Baldur's Gate 3\Script Extender\LotM_trace_prev.txt` (el registro del mod justo antes del cierre, creado en el siguiente arranque). Solo existe con Script Extender.
+
+## Comentarios · reportar errores
+- Errores, sugerencias, correcciones de traducción: [GitHub Issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) — elige un formulario y te pedirá lo necesario
+- Preguntas y opiniones libres: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
+- Si el juego se cerró de golpe, adjunta `LotM_trace_prev.txt` (ver Problemas conocidos).
+- También puedes dejar un comentario en la página de Nexus.
+
+Puedes escribir en cualquier idioma. Todo se lee al preparar la siguiente versión, y la decisión y el resultado quedan anotados en el issue.

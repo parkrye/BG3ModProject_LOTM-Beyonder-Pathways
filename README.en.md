@@ -4,7 +4,7 @@
 [한국어](README.md) · **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466 · **Issues**: [BG3ModProject_LOTM-Beyonder-Pathways/issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) · **Discussions**: [BG3ModProject_LOTM-Beyonder-Pathways/discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
 
 > **Unofficial fan mod.** Not affiliated with the rights holders of 诡秘之主 (*Lord of the Mysteries*, author 爱潜水的乌贼, China Literature). Distributed free and non-commercially (a description of how it is shared, not a license condition).
 
@@ -72,3 +72,11 @@ With UI mods that change the same files (character sheet or alchemy screen overh
 - Without Script Extender you cannot get Sealed Artifact materials (Sequence 5 Characteristics). More sources for curios and Sealed Artifacts are planned.
 - There is no in-game introduction (starting items or tutorial). This README and the books in the world serve as the guide.
 - If the game crashes, please attach `%LOCALAPPDATA%\Larian Studios\Baldur's Gate 3\Script Extender\LotM_trace_prev.txt` (the mod's log right before the crash, written on the next launch) to your bug report. It only exists with Script Extender.
+
+## Feedback · bug reports
+- Bug reports, suggestions, translation fixes: [GitHub Issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) — pick a form and it asks for what's needed
+- Questions and open feedback: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
+- If the game crashed, please attach `LotM_trace_prev.txt` (see Known issues).
+- Comments on the Nexus page are welcome too.
+
+Any language is fine. Everything is read when preparing the next version, and the decision and outcome are noted on the issue.

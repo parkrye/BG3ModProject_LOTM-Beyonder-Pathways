@@ -1,0 +1,52 @@
+name: Bug report
+description: Something doesn't work as described, or the game crashes / freezes.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Any language is fine (한국어 · English · 中文 · Русский · Español · Português · Deutsch · Français).
+        Please check the **Known issues** section of the README first.
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: Shown on Nexus / in your mod manager.
+      placeholder: "e.g. 1.0.0.2"
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Game patch · Script Extender version · game language
+      placeholder: "e.g. Patch 8 · SE v24 · English"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce (if you know)
+      placeholder: |
+        1. Start a new game with ...
+        2. ...
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods / load order
+      description: Especially UI mods, origin/companion mods, or anything that changes the same area.
+  - type: textarea
+    id: trace
+    attributes:
+      label: Crash log (if the game crashed)
+      description: "Attach %LOCALAPPDATA%\\Larian Studios\\Baldur's Gate 3\\Script Extender\\LotM_trace_prev.txt — it is written on the next launch after a crash."
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or files
+      description: Drag images or files here.

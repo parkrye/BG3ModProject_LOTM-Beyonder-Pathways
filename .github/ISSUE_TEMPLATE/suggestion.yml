@@ -1,0 +1,18 @@
+name: Suggestion
+description: An idea, a balance concern or something you'd like in a future version.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Any language is fine. Suggestions are reviewed when planning the next version; the decision is noted on the issue.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why? (what it would improve, or what feels wrong now)

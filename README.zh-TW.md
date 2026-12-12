@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466 · **Issues**: [BG3ModProject_LOTM-Beyonder-Pathways/issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) · **Discussions**: [BG3ModProject_LOTM-Beyonder-Pathways/discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
 
 > **非官方同人模組。** 與《詭秘之主》（作者 愛潛水的烏賊，閱文集團）的權利方無關。作者免費、非商業釋出（這是釋出方式的說明，並非許可條件）。
 
@@ -72,3 +72,11 @@
 - 沒有 Script Extender 時無法獲得封印物材料（序列5的非凡特性）。部分神奇物品與封印物的獲取途徑將陸續新增。
 - 遊戲內沒有初始引導（起始物品、教程）。本 README 和世界中的書籍起到引導作用。
 - 遊戲崩潰後，請在下次啟動後將 `%LOCALAPPDATA%\Larian Studios\Baldur's Gate 3\Script Extender\LotM_trace_prev.txt`（崩潰前的模組記錄）附在錯誤報告中。僅在安裝 Script Extender 時生成。
+
+## 回饋 · 錯誤回報
+- 錯誤回報、功能建議、翻譯修正：[GitHub Issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) —— 選擇表單即可看到需要填寫的項目
+- 提問與自由討論：[GitHub Discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
+- 如果遊戲崩潰，請附上 `LotM_trace_prev.txt`（見「已知問題」）。
+- 也可以在 Nexus 頁面留言。
+
+任何語言都可以。準備下一版本時會閱讀所有回饋，並在 Issue 中記錄是否採納及處理結果。

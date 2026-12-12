@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · **Português (Brasil)** · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466 · **Issues**: [BG3ModProject_LOTM-Beyonder-Pathways/issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) · **Discussions**: [BG3ModProject_LOTM-Beyonder-Pathways/discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
 
 > **Mod não oficial feito por fã.** Sem relação com os detentores dos direitos de 诡秘之主 (*Lord of the Mysteries*, autor 爱潜水的乌贼, China Literature). Distribuído de graça e sem fins comerciais (é uma descrição de como é compartilhado, não uma condição de licença).
 
@@ -72,3 +72,11 @@ Com mods de interface que mudam os mesmos arquivos (reformulações da ficha de 
 - Sem o Script Extender não dá para obter materiais de artefatos selados (Características de Sequência 5). Mais fontes de curiosidades e artefatos selados estão planejadas.
 - Não há introdução dentro do jogo (itens iniciais ou tutorial). Este README e os livros do mundo servem de guia.
 - Se o jogo travar e fechar, anexe ao relato de bug o arquivo `%LOCALAPPDATA%\Larian Studios\Baldur's Gate 3\Script Extender\LotM_trace_prev.txt` (o registro do mod logo antes do travamento, criado na próxima inicialização). Ele só existe com o Script Extender.
+
+## Feedback · relatar bugs
+- Bugs, sugestões, correções de tradução: [GitHub Issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) — escolha um formulário e ele pede o que for preciso
+- Perguntas e opiniões livres: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
+- Se o jogo travou e fechou, anexe `LotM_trace_prev.txt` (veja Problemas conhecidos).
+- Comentários na página do Nexus também são bem-vindos.
+
+Pode escrever em qualquer idioma. Tudo é lido ao preparar a próxima versão, e a decisão e o resultado ficam registrados no issue.

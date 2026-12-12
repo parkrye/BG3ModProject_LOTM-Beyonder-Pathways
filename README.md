@@ -4,7 +4,7 @@
 **한국어** · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466 · **Issues**: [BG3ModProject_LOTM-Beyonder-Pathways/issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) · **Discussions**: [BG3ModProject_LOTM-Beyonder-Pathways/discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
 
 > **비공식 팬 모드입니다.** 『诡秘之主』(Lord of the Mysteries, 신비의 제왕 — 작가 爱潜水的乌贼, 阅文集团) 원작 권리자와 관계가 없습니다. 제작자는 무료·비상업으로 배포합니다(배포 방식이며 라이선스 조건은 아님).
 
@@ -72,3 +72,11 @@
 - Script Extender가 없으면 봉인물 재료(서열 5 초월 특성)를 얻을 수 없습니다. 일부 신기한 물건·봉인물 입수처는 추가할 예정입니다.
 - 게임 안에 첫 안내(시작 아이템·튜토리얼)가 없습니다. 이 README와 세계 속 책이 안내를 대신합니다.
 - 게임이 튕기면 다음 실행 뒤 `%LOCALAPPDATA%\Larian Studios\Baldur's Gate 3\Script Extender\LotM_trace_prev.txt`(튕기기 직전 모드 기록)를 버그 보고에 첨부해 주세요. Script Extender가 있을 때만 생깁니다.
+
+## 의견 · 버그 제보
+- 버그 제보 · 기능 제안 · 번역 지적: [GitHub Issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) — 양식을 고르면 필요한 항목이 나옵니다
+- 질문 · 자유로운 의견: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
+- 게임이 튕겼다면 `LotM_trace_prev.txt`(알려진 문제 참고)를 첨부해 주세요.
+- 넥서스 페이지 댓글로 남겨도 됩니다.
+
+어느 언어로 써도 됩니다. 받은 의견은 다음 버전을 준비할 때 모두 읽고, 반영 여부와 결과를 이슈에 남깁니다.

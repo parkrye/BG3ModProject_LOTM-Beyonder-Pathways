@@ -4,7 +4,7 @@
 [한국어](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Español (Latinoamérica)](README.es-419.md) · [Português (Brasil)](README.pt-BR.md) · **Deutsch** · [Français](README.fr.md)
 <!-- /langbar -->
 
-**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466
+**Nexus Mods**: https://www.nexusmods.com/baldursgate3/mods/27466 · **Issues**: [BG3ModProject_LOTM-Beyonder-Pathways/issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) · **Discussions**: [BG3ModProject_LOTM-Beyonder-Pathways/discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
 
 > **Inoffizielle Fan-Mod.** Keine Verbindung zu den Rechteinhabern von 诡秘之主 (*Lord of the Mysteries*, Autor 爱潜水的乌贼, China Literature). Kostenlos und nichtkommerziell verbreitet (eine Beschreibung der Verbreitung, keine Lizenzbedingung).
 
@@ -72,3 +72,11 @@ Mit UI-Mods, die dieselben Dateien ändern (Überarbeitungen von Charakterbogen 
 - Ohne Script Extender gibt es keine Materialien für versiegelte Artefakte (Charakteristiken der Sequenz 5). Weitere Quellen für Kuriositäten und versiegelte Artefakte sind geplant.
 - Es gibt keine Einführung im Spiel (Startgegenstände, Tutorial). Dieses README und die Bücher in der Welt dienen als Anleitung.
 - Nach einem Absturz bitte `%LOCALAPPDATA%\Larian Studios\Baldur's Gate 3\Script Extender\LotM_trace_prev.txt` (das Mod-Protokoll direkt vor dem Absturz, beim nächsten Start geschrieben) an den Fehlerbericht anhängen. Die Datei gibt es nur mit Script Extender.
+
+## Feedback · Fehler melden
+- Fehlerberichte, Vorschläge, Übersetzungskorrekturen: [GitHub Issues](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/issues/new/choose) — Formular wählen, es fragt das Nötige ab
+- Fragen und freies Feedback: [GitHub Discussions](https://github.com/parkrye/BG3ModProject_LOTM-Beyonder-Pathways/discussions)
+- Nach einem Absturz bitte `LotM_trace_prev.txt` anhängen (siehe Bekannte Probleme).
+- Kommentare auf der Nexus-Seite sind ebenfalls willkommen.
+
+Jede Sprache ist willkommen. Alles wird bei der Vorbereitung der nächsten Version gelesen; Entscheidung und Ergebnis werden im Issue vermerkt.
