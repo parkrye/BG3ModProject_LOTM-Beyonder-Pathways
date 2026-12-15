@@ -19,7 +19,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Goblin-Krieger (Akt 1), Goblin-Frömmler (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +5, Vorteil bei Würfen auf Religion, Resistenz gegen Nekrotischen Schaden, Geübt: Religion, Würfe auf Religion +2, Schwäche: Nachteil bei Rettungswürfen auf Weisheit
 - **Erhaltene Fähigkeiten**: Opfergabe und Offenbarung, An Flüstern gewöhnte Ohren, Opfer darbringen, Bitte um geheimes Wissen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Versiegelte Bittschrift, Opfermesser, Gebetsaugenbinde
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schwarzwachs-Anhänger, Opfermesser, Gebetskapuze
 
 ## Sequenz 8 — Lauscher
 
@@ -30,7 +30,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Maske der Rache (Akt 1), Uralter Schlamm-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Vorteil bei Würfen auf Wahrnehmung, Geübt: Wahrnehmung, Vorteil bei Würfen auf Motiv erkennen
 - **Erhaltene Fähigkeiten**: Geheimes Flüstern, Flüstern des Wahnsinns
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Messing-Hörrohr, Bekritzeltes Schriftfragment, Ring der zungenlosen Glocke
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Reif des Lauschens, Anhänger der bekritzelten Schrift, Ring der zungenlosen Glocke
 
 ## Sequenz 7 — Einsiedler
 
@@ -63,7 +63,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Rachsüchtiger Cambion (Akt 3), Stahlwächter (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Resistent gegen Giftschaden., Würfe auf Überzeugen +2, Geübt: Mit Tieren umgehen, Vorteil bei Würfen auf Einschüchtern
 - **Erhaltene Fähigkeiten**: Seelenhüten, Seelenersatz, Seelenbrand, Verschlingen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schwarzer Hirtenstab, Glocke des verlorenen Schafs, Maske des zerrissenen Mundes
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schwarzer Hirtenstab, Schafglocken-Halskette, Maske des zerrissenen Mundes
 
 ## Sequenz 4 — Schwarzer Ritter
 
@@ -74,7 +74,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Rachsüchtiger Cambion (Akt 3), Banes Faust Volgu Drak (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Aktionen +1, Rüstungsklasse +1, Stärke +1, Geübt: Athletik, Würfe auf Einschüchtern +2
 - **Erhaltene Fähigkeiten**: Eid des Schwarzen Ritters, Schattenkäfig, Schleier aus Fleisch und Blut
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Eidbeschriftetes Langschwert, Käfiglaterne, Blutverkrustete Plattenrüstung
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Eidbeschriftetes Langschwert, Vogelkäfig-Anhänger, Blutverkrustete Plattenrüstung
 
 ## Sequenz 3 — Dreihaupt-Templer
 
@@ -85,4 +85,4 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Godey (Akt 3), Schwarzer Panzerhandschuh Mohlen (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Rüstungsklasse +1, Immun gegen Verängstigt, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Kunst des Schattentauschs, Trinitisierung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Dreifaltiges Reliquiar, Gegabelter Krummsäbel, Schattendouble-Umhang
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger der drei Reliquien, Gegabelter Krummsäbel, Schattendouble-Umhang

@@ -19,7 +19,7 @@ Grupo: Cultivador · Boticario
 - **Característica de Beyonder de (Beyonders fijos)**: Rastreador goblin (Acto 1), Pendenciero goblin (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Ventaja en pruebas de Naturaleza, Ventaja en pruebas de Supervivencia, Competencia en Naturaleza, Pruebas de Supervivencia +2, Debilidad: Velocidad de movimiento -1.5 m
 - **Habilidades obtenidas**: Previsión del tiempo, Semilla de crecimiento, Arma de enredadera espinosa
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Bolsa de semillas en tierra húmeda, Sombrero de paja curtido, Guantes de enredadera espinosa
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar de semillas, Sombrero de paja curtido, Guantes de enredadera espinosa
 
 ## Secuencia 8 — Médico
 
@@ -30,7 +30,7 @@ Grupo: Cultivador · Boticario
 - **Característica de Beyonder de (Beyonders fijos)**: Wren (Acto 1), Máscara del arrepentimiento (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +4, Sabiduría +1, Ventaja en pruebas de Medicina, Competencia en Medicina, Pruebas de Medicina +2
 - **Habilidades obtenidas**: Semilla de esporas, Curar enfermedad
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo verde, Tubo de caña que escucha, Aguja de sutura de plata
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo verde, Colgante de auscultación, Guantes de sutura plateados
 
 ## Secuencia 7 — Sacerdote de la Cosecha
 
@@ -52,7 +52,7 @@ Grupo: Cultivador · Boticario
 - **Característica de Beyonder de (Beyonders fijos)**: Adrielle (Acto 3), Puño Havard (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +7, Espiritualidad +5, Acción adicional +1, Ventaja en salvaciones de Constitución, Competencia en Investigación, Pruebas de Medicina +2
 - **Habilidades obtenidas**: Combinación de Semillas, Hibridación
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuchillo de injertar, Tarro de especímenes retorcidos, Capa de musgo húmedo
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuchillo de injertar, Colgante del espécimen, Capa de musgo húmedo
 
 ## Secuencia 5 — Druida
 
@@ -63,7 +63,7 @@ Grupo: Cultivador · Boticario
 - **Característica de Beyonder de (Beyonders fijos)**: Máscara de servidumbre (Acto 3), Escribiente Tamara (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +8, Espiritualidad +5, Ventaja en pruebas de Trato con animales, Inmune a Envenenado, Competencia en Trato con animales, Ventaja en las pruebas de Sigilo
 - **Habilidades obtenidas**: Bestialización, Gas venenoso negro, Arte de la tierra
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Piel de oso viejo, Bastón de muérdago, Incensario de esporas negras
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Piel de oso viejo, Bastón de muérdago, Collar de esporas negras
 
 ## Secuencia 4 — Alquimista de Antaño
 
@@ -74,7 +74,7 @@ Grupo: Cultivador · Boticario
 - **Característica de Beyonder de (Beyonders fijos)**: Oliver Quarlic (Acto 3), Puño Ulinn (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +10, Espiritualidad +5, Acciones +1, Constitución +1, CD de salvación de conjuros +1, Competencia en Conocimiento arcano, Pruebas de Trato con animales +2
 - **Habilidades obtenidas**: Controlar criatura inferior, Semilla de vida, Desbordamiento de vida, Crear vida, Mutagénesis
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Alambique de la vida, Guantes de la mutación, Anillo de asta de ciervo
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar de la vida, Guantes de la mutación, Anillo de asta de ciervo
 
 ## Secuencia 3 — Portador del Féretro
 
@@ -85,4 +85,4 @@ Grupo: Cultivador · Boticario
 - **Característica de Beyonder de (Beyonders fijos)**: Jaryd (Acto 3), Guantelete negro Hahns Rives (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +12, Espiritualidad +6, Resistencia al daño Necrótico, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Drenaje de vida, Ciclo de la vida, Cortejo fúnebre
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Farol del cortejo fúnebre, Hoz de flores marchitas, Semilla del ciclo
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del cortejo fúnebre, Hoz de flores marchitas, Anillo de la semilla del ciclo

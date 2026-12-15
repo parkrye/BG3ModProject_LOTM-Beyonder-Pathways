@@ -19,7 +19,7 @@ Group: Planter · Apothecary
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Tracker (Act 1), Goblin Brawler (Act 1)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Advantage on Nature checks, Advantage on Survival checks, Nature Proficiency, Survival checks +2, Weakness: Movement speed -1.5 m
 - **Abilities gained**: Weather Forecast, Growth Seed, Thornvine Weapon
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Damp Soil Seed Pouch, Weathered Straw Hat, Thornvine Gloves
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Seed Necklace, Weathered Straw Hat, Thornvine Gloves
 
 ## Sequence 8 — Doctor
 
@@ -30,7 +30,7 @@ Group: Planter · Apothecary
 - **Beyonder Characteristic from (fixed Beyonders)**: Wren (Act 1), Mask of Regret (Act 1)
 - **Body changes**: Maximum Hit Points +5, Spirituality +4, Wisdom +1, Advantage on Medicine checks, Medicine Proficiency, Medicine checks +2
 - **Abilities gained**: Spore Seed, Cure Disease
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Green Ring, Listening Reed Tube, Silver Suture Needle
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Green Ring, Auscultation Pendant, Silver Suturing Gloves
 
 ## Sequence 7 — Harvest Priest
 
@@ -52,7 +52,7 @@ Group: Planter · Apothecary
 - **Beyonder Characteristic from (fixed Beyonders)**: Adrielle (Act 3), Fist Havard (Act 3)
 - **Body changes**: Maximum Hit Points +7, Spirituality +5, Bonus Action +1, Advantage on Constitution saves, Investigation proficiency, Medicine checks +2
 - **Abilities gained**: Seed Combination, Hybridisation
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Grafting Knife, Wriggling Specimen Jar, Damp Moss Cloak
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Grafting Knife, Specimen Pendant, Damp Moss Cloak
 
 ## Sequence 5 — Druid
 
@@ -63,7 +63,7 @@ Group: Planter · Apothecary
 - **Beyonder Characteristic from (fixed Beyonders)**: Mask of Servitude (Act 3), Clerk Tamara (Act 3)
 - **Body changes**: Maximum Hit Points +8, Spirituality +5, Advantage on Animal Handling checks, Immune to Poisoned, Animal Handling Proficiency, Advantage on Stealth Checks
 - **Abilities gained**: Beastification, Black Poison Gas, Earthcraft
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Old Bear Pelt, Mistletoe Staff, Black Spore Censer
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Old Bear Pelt, Mistletoe Staff, Black Spore Necklace
 
 ## Sequence 4 — Classical Alchemist
 
@@ -74,7 +74,7 @@ Group: Planter · Apothecary
 - **Beyonder Characteristic from (fixed Beyonders)**: Oliver Quarlic (Act 3), Fist Ulinn (Act 3)
 - **Body changes**: Maximum Hit Points +10, Spirituality +5, Actions +1, Constitution +1, Spell Save DC +1, Arcana Proficiency, Animal Handling checks +2
 - **Abilities gained**: Control Lesser Creature, Life Seed, Flood of Life, Create Life, Mutagenesis
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Alembic of Life, Gloves of Mutation, Antler Ring
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Necklace of Life, Gloves of Mutation, Antler Ring
 
 ## Sequence 3 — Pallbearer
 
@@ -85,4 +85,4 @@ Group: Planter · Apothecary
 - **Beyonder Characteristic from (fixed Beyonders)**: Jaryd (Act 3), Black Gauntlet Hahns Rives (Act 3)
 - **Body changes**: Maximum Hit Points +12, Spirituality +6, Resistance to Necrotic damage, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Life Drain, Cycle of Life, Funeral Procession
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Funeral Procession Lantern, Withered Flower Sickle, Seed of the Cycle
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Funeral Procession Pendant, Withered Flower Sickle, Ring of the Cycling Seed

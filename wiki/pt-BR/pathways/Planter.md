@@ -19,7 +19,7 @@ Grupo: Cultivador · Boticário
 - **Característica Beyonder de (Beyonders fixos)**: Rastreador Goblin (Ato 1), Brigão Goblin (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Vantagem em testes de Natureza, Vantagem em testes de Sobrevivência, Proficiência em Natureza, Testes de Sobrevivência +2, Fraqueza: Velocidade de movimento -1.5 m
 - **Habilidades obtidas**: Previsão do Tempo, Semente de Crescimento, Arma de Trepadeira Espinhosa
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Bolsa de Sementes de Terra Úmida, Chapéu de Palha Castigado, Luvas de Trepadeira Espinhosa
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Colar de sementes, Chapéu de Palha Castigado, Luvas de Trepadeira Espinhosa
 
 ## Sequência 8 — Médico
 
@@ -30,7 +30,7 @@ Grupo: Cultivador · Boticário
 - **Característica Beyonder de (Beyonders fixos)**: Wren (Ato 1), Máscara do Arrependimento (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +4, Sabedoria +1, Vantagem em testes de Medicina, Proficiência em Medicina, Testes de Medicina +2
 - **Habilidades obtidas**: Semente de Esporo, Curar Doença
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel Verde, Tubo de Junco Auscultador, Agulha de Sutura Prateada
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel Verde, Pingente de auscultação, Luvas de sutura prateadas
 
 ## Sequência 7 — Sacerdote da Colheita
 
@@ -52,7 +52,7 @@ Grupo: Cultivador · Boticário
 - **Característica Beyonder de (Beyonders fixos)**: Adrielle (Ato 3), Punho Havard (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +7, Espiritualidade +5, Ação bônus +1, Vantagem em salvaguardas de Constituição, Proficiência em Investigação, Testes de Medicina +2
 - **Habilidades obtidas**: Combinação de Sementes, Hibridização
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Faca de Enxerto, Pote de Espécime Contorcido, Capa de Musgo Úmido
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Faca de Enxerto, Pingente do espécime, Capa de Musgo Úmido
 
 ## Sequência 5 — Druida
 
@@ -63,7 +63,7 @@ Grupo: Cultivador · Boticário
 - **Característica Beyonder de (Beyonders fixos)**: Máscara da Servidão (Ato 3), Escrivã Tamara (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +5, Vantagem em testes de Adestrar animais, Imune a Envenenamento, Proficiência em Adestrar Animais, Vantagem em testes de Furtividade
 - **Habilidades obtidas**: Bestialização, Gás Venenoso Negro, Arte da Terra
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pele de Urso Velho, Cajado de Visco, Incensário de Esporos Negros
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pele de Urso Velho, Cajado de Visco, Colar de esporos negros
 
 ## Sequência 4 — Alquimista Ancestral
 
@@ -74,7 +74,7 @@ Grupo: Cultivador · Boticário
 - **Característica Beyonder de (Beyonders fixos)**: Oliver Quarlic (Ato 3), Punho Ulinn (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +5, Ações +1, Constituição +1, CD para resistir magia +1, Proficiência em Arcanismo, Testes de Adestrar animais +2
 - **Habilidades obtidas**: Controlar Criatura Inferior, Semente da Vida, Inundação de Vida, Criar Vida, Mutagênese
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Alambique da Vida, Luvas da Mutação, Anel de Chifre de Cervo
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Colar da vida, Luvas da Mutação, Anel de Chifre de Cervo
 
 ## Sequência 3 — Carregador do Caixão
 
@@ -85,4 +85,4 @@ Grupo: Cultivador · Boticário
 - **Característica Beyonder de (Beyonders fixos)**: Jaryd (Ato 3), Manopla Negra Hahns Rives (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +6, Resistência a dano Necrótico, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Dreno de Vida, Ciclo da Vida, Cortejo Fúnebre
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Lanterna do Cortejo Fúnebre, Foice da Flor Murcha, Semente do Ciclo
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente do cortejo fúnebre, Foice da Flor Murcha, Anel da semente do ciclo

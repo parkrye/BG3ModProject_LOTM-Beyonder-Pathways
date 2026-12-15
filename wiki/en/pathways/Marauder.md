@@ -30,7 +30,7 @@ Group: Seer · Apprentice · Marauder
 - **Beyonder Characteristic from (fixed Beyonders)**: Buthir (Act 1), Fezzerk (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +4, Dexterity +1, Advantage on Deception checks, Deception Proficiency, Deception checks +2
 - **Abilities gained**: Mislead Thoughts
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Severed Finger, Loaded Dice, Silver Tongue Pendant
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Severed Finger Ring, Loaded Die Ring, Silver Tongue Pendant
 
 ## Sequence 7 — Cryptologist
 
@@ -41,7 +41,7 @@ Group: Seer · Apprentice · Marauder
 - **Beyonder Characteristic from (fixed Beyonders)**: Shadow-Cursed Dwarf (Act 2), Shadow-Cursed Human (Act 2)
 - **Body changes**: Maximum Hit Points +3, Spirituality +5, Bonus Action +1, Advantage on Investigation checks, Advantage on Stealth Checks, Investigation proficiency, Investigation checks +2
 - **Abilities gained**: Decryption, Phantom Double, Flaw Decoding, Illusory Concealment
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Cipher Spectacles, Split Mirror Shard, Fog Cloak
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Cipher Circlet, Mirror Shard Pendant, Fog Cloak
 
 ## Sequence 6 — Prometheus
 
@@ -52,7 +52,7 @@ Group: Seer · Apprentice · Marauder
 - **Beyonder Characteristic from (fixed Beyonders)**: Caïros (Stonelord Smuggler) (Act 3), Gerringothe Thorm (Tollhouse Keeper) (Act 2), Harper Sulian (Act 3), Fist Elthira Gossen (Act 3), Fist Togarr (Act 3)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Critical Hit range +1, Movement speed +1.5 m, Arcana Proficiency, Advantage on Arcana checks
 - **Abilities gained**: Steal Power, Plunder Position, Steal Steps
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Stolen Ember Lamp, Borrowed Step Boots, Branded Gloves
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Stolen Ember Necklace, Borrowed Step Boots, Branded Gloves
 
 ## Sequence 5 — Dream Stealer
 
@@ -63,7 +63,7 @@ Group: Seer · Apprentice · Marauder
 - **Beyonder Characteristic from (fixed Beyonders)**: Olfaith Olumssdottir (Act 3), Hellfire Watcher (Act 3)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Intelligence +1, Advantage on Intelligence saves, Insight Proficiency, Stealth checks +2
 - **Abilities gained**: Pain Plunder, Steal Thoughts, Dream Implant, Pain Shift
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Dream Net Circlet, Thought Jar, Veil of Oblivion
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Dream Net Circlet, Stolen Thought Pendant, Cloak of Oblivion
 
 ## Sequence 4 — Parasite
 
@@ -85,4 +85,4 @@ Group: Seer · Apprentice · Marauder
 - **Beyonder Characteristic from (fixed Beyonders)**: Phase (Act 3), Unholy Assassin Rycke (Act 3)
 - **Body changes**: Maximum Hit Points +6, Spirituality +6, Advantage on Wisdom saves, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Deceive Laws, Grand Deception, Misjudgement
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: False Crown, Tilted Scales, Backbiting Scimitar
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: False Crown, Tilted Scale Pendant, Backbiting Scimitar

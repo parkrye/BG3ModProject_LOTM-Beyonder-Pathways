@@ -19,7 +19,7 @@ Groupe: Chasseur · Assassin
 - **Caractéristique de Beyonder (Beyonders fixes)**: Pisteur gobelin (Acte 1), Pisteur gobelin (Acte 1)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +4, Avantage aux tests de Survie, Initiative +2, Maîtrise de la survie, Avantage aux tests de Perception, Faiblesse : Désavantage aux tests de Discrétion
 - **Capacités obtenues**: Piste de la proie, Marquer la proie, Poser un piège
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cor de chasse, Gants à collets, Bourse à amadou et braises
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cor de chasse, Gants à collets, Collier de braise
 
 ## Séquence 8 — Provocateur
 
@@ -41,7 +41,7 @@ Groupe: Chasseur · Assassin
 - **Caractéristique de Beyonder (Beyonders fixes)**: Minthara (Complots et guerre) (Acte 1), Ch'r'ai Tska'an (Acte 2), Vengeur justicier (Acte 2)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +4, Action bonus +1, Résistance aux dégâts de feu, Maîtrise : Intimidation, Avantage aux tests de Athlétisme
 - **Capacités obtenues**: Projeter des flammes, Arme de flammes, Corbeaux de flammes
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lame de faucille calcinée, Boîte d'allumettes de l'incendiaire, Arc long en plumes de corbeau
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau de la faux calcinée, Pendentif de l'incendiaire, Arc long en plumes de corbeau
 
 ## Séquence 6 — Conspirateur
 
@@ -52,7 +52,7 @@ Groupe: Chasseur · Assassin
 - **Caractéristique de Beyonder (Beyonders fixes)**: Soxx (Acte 3), Tête de mort de Bhaal Spaulder (Acte 3)
 - **Changements corporels**: Maximum de points de vie +7, Spiritualité +4, Avantage aux tests de Perspicacité, Initiative +1, Maîtrise de la supercherie, Tests de Perspicacité +2
 - **Capacités obtenues**: Brouillard de guerre, Commandement, Lance de flammes, Mur de feu
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Registre du comploteur, Monocle d'éclaireur, Cape huilée
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif du comploteur, Diadème de l'éclaireur, Cape huilée
 
 ## Séquence 5 — Faucheur
 
@@ -85,4 +85,4 @@ Groupe: Chasseur · Assassin
 - **Caractéristique de Beyonder (Beyonders fixes)**: Poing Creekrider (Acte 3), Consul de fer Yoonce le Prognathe (Acte 3)
 - **Changements corporels**: Maximum de points de vie +12, Spiritualité +5, Force +1, Plage de coup critique +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Renforcement de la légion, Puissance concentrée, Flammes de la guerre
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Mitre de l'évêque de la guerre, Encensoir de guerre, Mante à plumes de la légion
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Mitre de l'évêque de la guerre, Collier du feu de guerre, Mante à plumes de la légion

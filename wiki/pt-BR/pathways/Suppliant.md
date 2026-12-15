@@ -19,7 +19,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Guerreiro Goblin (Ato 1), Goblin Devoto (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +5, Vantagem em testes de Religião, Resistência a dano Necrótico, Proficiência em Religião, Testes de Religião +2, Fraqueza: Desvantagem em salvaguardas de Sabedoria
 - **Habilidades obtidas**: Oferenda e Revelação, Ouvidos Acostumados aos Sussurros, Fazer Oferenda, Súplica de Conhecimento Secreto
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Petição Selada, Faca de Oferenda, Venda de Oração
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente de cera negra, Faca de Oferenda, Capuz de oração
 
 ## Sequência 8 — Ouvinte
 
@@ -30,7 +30,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Máscara da Vingança (Ato 1), Mefite de Lama Ancião (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +4, Vantagem em testes de Percepção, Proficiência em Percepção, Vantagem em testes de Intuição
 - **Habilidades obtidas**: Sussurros Secretos, Sussurros da Loucura
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Corneta Acústica de Latão, Fragmento de Escritura Rabiscada, Anel do Sino sem Badalo
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Diadema da escuta, Pingente de escritura rabiscada, Anel do Sino sem Badalo
 
 ## Sequência 7 — Asceta Recluso
 
@@ -63,7 +63,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Cambion Vingativo (Ato 3), Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Resistente a dano de veneno, Testes de Persuasão +2, Proficiência em Adestrar Animais, Vantagem em testes de Intimidação
 - **Habilidades obtidas**: Pastoreio de Almas, Substituto de Alma, Combustão de Alma, Devorar
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Cajado Negro de Pastor, Sino da Ovelha Perdida, Máscara da Boca Rasgada
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Cajado Negro de Pastor, Colar de sino de ovelha, Máscara da Boca Rasgada
 
 ## Sequência 4 — Cavaleiro Negro
 
@@ -74,7 +74,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Cambion Vingativo (Ato 3), Punho de Bane Volgu Drak (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Ações +1, Classe de Armadura +1, Força +1, Proficiência em Preparo Físico, Testes de Intimidação +2
 - **Habilidades obtidas**: Juramento do Cavaleiro Negro, Gaiola de Sombras, Véu de Carne e Sangue
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Espada Longa Inscrita com Juramento, Lanterna-Gaiola, Armadura de Placas de Sangue Coagulado
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Espada Longa Inscrita com Juramento, Pingente de gaiola, Armadura de Placas de Sangue Coagulado
 
 ## Sequência 3 — Templário de Três Cabeças
 
@@ -85,4 +85,4 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Godey (Ato 3), Manopla Negra Mohlen (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, Classe de Armadura +1, Imune a Medo, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Arte da Troca de Sombras, Trinitização
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Relicário Trino, Cimitarra Trifurcada, Capa do Substituto Sombrio
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente das três relíquias, Cimitarra Trifurcada, Capa do Substituto Sombrio

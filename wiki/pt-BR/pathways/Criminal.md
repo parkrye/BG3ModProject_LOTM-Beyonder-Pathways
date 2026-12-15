@@ -19,7 +19,7 @@ Grupo: Criminoso · Prisioneiro
 - **Característica Beyonder de (Beyonders fixos)**: Torgga (Ato 1), Karad (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Vantagem em testes de Manipulação, Vantagem em testes de Furtividade, Proficiência em Prestidigitação, Testes de Furtividade +2, Fraqueza: Desvantagem em salvaguardas de Sabedoria
 - **Habilidades obtidas**: Instinto Criminoso, Maestria com Armas, Ameaçar
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Estilete de Manga, Capuz de Beco, Soqueira Tachonada
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Estilete de Manga, Manto do beco, Soqueira Tachonada
 
 ## Sequência 8 — Anjo de Asas Partidas
 
@@ -52,7 +52,7 @@ Grupo: Criminoso · Prisioneiro
 - **Característica Beyonder de (Beyonders fixos)**: Blunt Skuncher (Ato 3), Caveira de Bhaal Blythe (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +7, Espiritualidade +4, Resistente a dano de fogo, Força +1, Visão no Escuro 18 m, Proficiência em Arcanismo, Testes de Intimidação +2
 - **Habilidades obtidas**: Fogo Infernal, Escuridão Abissal, Língua Imunda: Lentidão, Forma de Diabo
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Chifres do Fogo Infernal, Globo Ocular Abissal, Armadura de Pele de Demônio
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Chifres do Fogo Infernal, Anel do olho abissal, Armadura de Pele de Demônio
 
 ## Sequência 5 — Apóstolo do Desejo
 
@@ -74,7 +74,7 @@ Grupo: Criminoso · Prisioneiro
 - **Característica Beyonder de (Beyonders fixos)**: Sarevok Anchev (Escolhido de Bhaal) (Ato 3), Cambion Vingativo (Ato 3), Aquilo que Espreita (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +4, Ações +1, Resistente a dano de veneno, Margem de Acerto crítico +1, Proficiência em Intimidação, Vantagem em testes de Intuição
 - **Habilidades obtidas**: Carne do Demônio, Depravação, Dominação, Contaminação Abissal
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Machado do Demônio, Frasco Cheio de Sangue, Coroa Chifruda do Tirano
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Machado do Demônio, Pingente de sangue, Coroa Chifruda do Tirano
 
 ## Sequência 3 — Balbuciador
 

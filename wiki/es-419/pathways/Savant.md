@@ -19,7 +19,7 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Lur Otan (Acto 1), Lur Fu (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +5, Ventaja en pruebas de Investigación, Ventaja en pruebas de Historia, Competencia en Historia, Pruebas de Investigación +2, Debilidad: Desventaja en pruebas de Persuasión
 - **Habilidades obtenidas**: Memoria del Sabio, Piezas, Desmontar, Fabricar
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Rollo de herramientas portátil, Cuaderno de investigación abarrotado, Anteojos de aumento de latón
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Guantes de herramientas, Colgante del investigador, Diadema de latón
 
 ## Secuencia 8 — Arqueólogo
 
@@ -30,7 +30,7 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Danna (Acto 1), Alquimista Argram (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Capacidad de carga ×1.25, Visión en la oscuridad 12 m, Competencia en Supervivencia, Pruebas de Historia +2
 - **Habilidades obtenidas**: Cuerpo de Arqueólogo, Análisis estructural
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Botas de excavador, Pergamino de calco antiguo, Abrigo de cuero de expedición
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Botas de excavador, Colgante de glifo antiguo, Abrigo de cuero de expedición
 
 ## Secuencia 7 — Tasador
 
@@ -41,7 +41,7 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Grym (gólem de adamantina) (Acto 1), Tirador reconstituido (Acto 2), Destructor apóstata (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Acción adicional +1, Ventaja en pruebas de Perspicacia, Competencia en Investigación, Pruebas de Investigación +2
 - **Habilidades obtenidas**: Mejora: arma, Mejora: armadura
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Monóculo del tasador, Guantes del grabador, Anillo de aguja buscafallos
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del tasador, Guantes del grabador, Anillo de aguja buscafallos
 
 ## Secuencia 6 — Artesano
 
@@ -63,7 +63,7 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Rigg (Acto 3), Vigilante de Acero (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Inteligencia +1, Ventaja en pruebas de Conocimiento arcano, CD de salvación de conjuros +1, Competencia en Conocimiento arcano, Ventaja en pruebas de Percepción
 - **Habilidades obtenidas**: Mecánica orbital, Taller: Astrónomo, Recuperar, Modo de comportamiento, Recarga
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Astrolabio de latón, Guantelete de cadena de recuperación, Abrigo de constelaciones
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante celeste, Guantelete de cadena de recuperación, Abrigo de constelaciones
 
 ## Secuencia 4 — Alquimista
 
@@ -74,7 +74,7 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Dominica Arsetz (Acto 3), Feloguard Sigurd (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Acciones +1, Resistente al daño de fuego, Resistencia al daño de Ácido, Competencia en Naturaleza, Pruebas de Conocimiento arcano +2
 - **Habilidades obtenidas**: Taller alquímico: otorgar vida, Orden de sobrecarga, Reparación de precisión
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Frasco de ánima, Anillo de bobina de cobre sobrecalentada, Cota de escamas de plata
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante de animación, Anillo de bobina de cobre sobrecalentada, Cota de escamas de plata
 
 ## Secuencia 3 — Erudito Arcano
 
@@ -85,4 +85,4 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Mirmidón de agua (Acto 3), Cónsul de Hierro Moosk (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Mantenimiento perfecto, Arma secreta, Colapso estructural
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Códice secreto sellado, Ballesta de arsenal oculto, Anillo del diapasón perfecto
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar de las siete cerraduras, Ballesta de arsenal oculto, Anillo del diapasón perfecto

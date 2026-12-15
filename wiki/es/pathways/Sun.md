@@ -19,7 +19,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Booyahg goblin (Acto 1), Mephit de magma (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Ventaja en pruebas de Interpretación, Resistente al daño radiante, Competencia en Interpretación, Ventaja en pruebas de Persuasión, Debilidad: Desventaja en pruebas de Sigilo
 - **Habilidades obtenidas**: Alabanza, Himno, Canción de valor
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Folleto de himnos, Anillo de luz del alba, Guantes de coro
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante de himnos, Anillo de luz del alba, Guantes de coro
 
 ## Secuencia 8 — Suplicante de la Luz
 
@@ -30,7 +30,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Mephit de magma (Acto 1), Mephit de magma (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Carisma +1, Ventaja en pruebas de Religión, Competencia en Religión, Pruebas de Religión +2
 - **Habilidades obtenidas**: Respuesta de la luz, Llamar a la luz, Purificación
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Lámpara de súplica, Bolsa de sal purificadora, Diadema de girasoles
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar de la petición, Collar de purificación, Diadema de girasoles
 
 ## Secuencia 7 — Sumo Sacerdote Solar
 
@@ -41,7 +41,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Tirador reconstituido (Acto 2), Duelista reconstituido (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Ventaja en salvaciones de Carisma, Clase de Armadura +1, Competencia en Medicina, Ventaja en pruebas de Perspicacia
 - **Habilidades obtenidas**: Fuego del resplandor, Hoja purificadora, Halo solar, Juramento sagrado
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Broche solar, Lámpara de llama dorada, Estola de los juramentos
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Broche solar, Colgante de llama dorada, Capa de los juramentos
 
 ## Secuencia 6 — Notario
 
@@ -63,7 +63,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Puño Saunder (Acto 3), Vigilante de Acero (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +5, Resistencia al daño Necrótico, CD de salvación de conjuros +1, Competencia en Intimidación, Pruebas de Persuasión +2
 - **Habilidades obtenidas**: Luz sagrada, Luz purificadora
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Custodia de luz sagrada, Vestidura del resplandor, Ojo de cristal purificador
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante de luz sagrada, Vestidura del resplandor, Corona de cristal purificadora
 
 ## Secuencia 4 — Sin Sombra
 
@@ -74,7 +74,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Elemental de aire (Acto 3), Puño Sanador Darbonna (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +8, Espiritualidad +5, Acciones +1, Inmune a Asustado, Competencia en Percepción, Ventaja en pruebas de Percepción
 - **Habilidades obtenidas**: Lanza de luz, Dominio de la luz, Armadura de luz, Sol abrasador
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Capa sin sombra, Guja de luz, Reloj de sol del mediodía
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Capa sin sombra, Guja de luz, Colgante del mediodía
 
 ## Secuencia 3 — Mentor de la Justicia
 

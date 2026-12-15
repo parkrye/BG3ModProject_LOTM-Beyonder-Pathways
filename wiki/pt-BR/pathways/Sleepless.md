@@ -19,7 +19,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Característica Beyonder de (Beyonders fixos)**: Olodan (Ato 1), Pinta (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +5, Visão no Escuro 18 m, Vantagem em testes de Percepção, Imune a Sono, Proficiência em Percepção, Testes de Percepção +2, Fraqueza: Vulnerabilidade a dano de Radiante
 - **Habilidades obtidas**: Insônia, Sentidos Noturnos, Olhos da noite, Vigília, Graça da Noite
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Vela que Arde à Noite, Pálpebra que Não se Fecha, Luvas do Anoitecer
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Colar de chama noturna, Anel da insônia, Luvas do Anoitecer
 
 ## Sequência 8 — Poeta da Meia-Noite
 
@@ -30,7 +30,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Característica Beyonder de (Beyonders fixos)**: Mefite de Magma (Ato 1), Mefite de Magma (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +4, Carisma +1, Vantagem em testes de Apresentação, Proficiência em Apresentação, Testes de Apresentação +2
 - **Habilidades obtidas**: Poema da Meia-Noite: Medo, Poema da Meia-Noite: Repouso, Poema da Meia-Noite: Sono
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Cabelos Serenos, Bico de Pena da Meia-Noite, Sino de Canção de Ninar
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel de cabelo pacífico, Anel da meia-noite, Colar do guizo de ninar
 
 ## Sequência 7 — Pesadelo
 
@@ -41,7 +41,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Característica Beyonder de (Beyonders fixos)**: Vingador Justicar (Ato 2), Caçador de Almas Justicar (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Ação bônus +1, Vantagem em testes de Furtividade, Resistente a dano psíquico, Proficiência em Intimidação, Vantagem em testes de Intuição
 - **Habilidades obtidas**: Corpo de Pesadelo, Ninar, Pesadelo, Cortina da Noite
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Máscara dos que Não Dormem, Capa de Fios de Sonho, Pena do Sono
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Máscara dos que Não Dormem, Capa de Fios de Sonho, Anel de pena de coruja
 
 ## Sequência 6 — Apaziguador de Almas
 
@@ -52,7 +52,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Característica Beyonder de (Beyonders fixos)**: Fideliano Gloommask (Ato 3), Punho Okralope (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Resistência a dano Necrótico, Proficiência em Religião, Vantagem em testes de Medicina
 - **Habilidades obtidas**: Réquiem, Incitação de Almas
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Sino do Réquiem, Cordas Calmantes, Cimitarra do Adormecido
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Colar do réquiem, Anel de corda de alaúde, Cimitarra do Adormecido
 
 ## Sequência 5 — Bruxo Espiritual
 
@@ -63,7 +63,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Característica Beyonder de (Beyonders fixos)**: Garret Dortmell (Ato 3), Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Vantagem em salvaguardas de Sabedoria, CD para resistir magia +1, Proficiência em Arcanismo, Vantagem em testes de Religião
 - **Habilidades obtidas**: Chamar Espírito, Maldição do Bruxo Espiritual, Exorcismo
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Tambor Espiritual de Couro, Flauta de Osso Chamadora de Almas, Túnica do Exorcista
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Amuleto do tambor das almas, Anel de flauta de osso, Túnica do Exorcista
 
 ## Sequência 4 — Vigia Noturno
 
@@ -74,7 +74,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Característica Beyonder de (Beyonders fixos)**: Viconia (Sacerdotisa de Shar) (Ato 3), Punho de Bane Hyrriet (Ato 3), Punho Moss (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Ações +1, Iniciativa +2, Velocidade de movimento +1.5 m, Proficiência em Furtividade, Testes de Furtividade +2
 - **Habilidades obtidas**: Noite Eterna, Vigia da Noite, Cabelo Invisível, Mau Agouro
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Lanterna da Ronda Noturna, Mecha Negra, Capa da Noite sem Fim
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente do vigia, Luvas de tranças negras, Capa da Noite sem Fim
 
 ## Sequência 3 — Bispo do Horror
 
@@ -85,4 +85,4 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Característica Beyonder de (Beyonders fixos)**: Merony (Ato 3), Cônsul de Ferro Chadd (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, Imune a Medo, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Escuridão da Ruína, Aura do Medo, Lampejo Sombrio
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Mitra Negra, Orbe das Trevas da Ruína, Sapatos de Passo Sombrio
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Mitra Negra, Anel do orbe da ruína, Sapatos de Passo Sombrio

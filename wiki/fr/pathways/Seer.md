@@ -19,7 +19,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Olly (Acte 1), Cefrey (Acte 1)
 - **Changements corporels**: Spiritualité +6, Sagesse +1, Avantage aux tests de Perception, Maîtrise des Arcanes, Avantage aux tests de Perspicacité, Faiblesse : Désavantage aux jets de sauvegarde de Constitution
 - **Capacités obtenues**: Préparation minutieuse, Spiritualité élevée, Divination, Vision spirituelle, Divination onirique
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendule divinatoire en cristal, Jeu de tarot écorné, Bonnet de nuit des rêves prophétiques
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendule divinatoire en cristal, Anneau du tarot, Bonnet de nuit des rêves prophétiques
 
 ## Séquence 8 — Clown
 
@@ -30,7 +30,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Woad sylvestre (Acte 1), Méphite de boue ancien (Acte 1)
 - **Changements corporels**: Spiritualité +5, Distance de saut ×1.5, Dégâts de chute réduits de moitié, Avantage aux tests de Acrobaties, Maîtrise des acrobaties, Avantage aux tests de Représentation
 - **Capacités obtenues**: Prédiction des mouvements, Lancer du Clown, Sang-froid du Clown, Dague de papier, Pitreries
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lunettes de gargouille, Nez rouge du bouffon, Gants à tranchant de papier
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif de gargouille, Bonnet rouge du bouffon, Gants à tranchant de papier
 
 ## Séquence 7 — Prestidigitateur
 
@@ -41,7 +41,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Zombie supérieur (Acte 2), Tireur d'élite reconstitué (Acte 2)
 - **Changements corporels**: Spiritualité +6, Action bonus +1, Avantage aux tests de Escamotage, Vitesse de déplacement +1.5 m, Maîtrise d'Escamotage, Avantage aux tests de Supercherie
 - **Capacités obtenues**: Substitut de figurine de papier, Saut de flammes, Balle d'air, Accessoires du Prestidigitateur, Contrôle des flammes, Transfert de blessures
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Haut-de-forme en soie du prestidigitateur, Poupée de chiffon de substitution, Gants à braise cachée
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Haut-de-forme en soie du prestidigitateur, Amulette du substitut, Gants à braise cachée
 
 ## Séquence 6 — Sans-Visage
 
@@ -52,7 +52,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Shiv Dahlia (Acte 3), Poing Griff (Acte 3)
 - **Changements corporels**: Spiritualité +6, Charisme +1, Tests de Supercherie +4, Tests de Représentation +2, Maîtrise de la supercherie
 - **Capacités obtenues**: Masque du Sans-Visage, Changer de visage
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Masque sans traits, Gants aux mains empruntées, Boussole chercheuse de traces
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Masque sans traits, Gants aux mains empruntées, Pendule de pistage
 
 ## Séquence 5 — Marionnettiste
 
@@ -63,7 +63,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Masque de terreur (Acte 3), Garde d'acier (Acte 3)
 - **Changements corporels**: Spiritualité +6, Action bonus +1, Degré de difficulté des sorts +1, Maîtrise : Investigation, Tests de Escamotage +2, Faiblesse : Désavantage aux jets de sauvegarde de Force
 - **Capacités obtenues**: Substitut de marionnette, Contrôle des fils du corps spirituel : marionnettisation, Contrôle des fils du corps spirituel : neutralisation totale, Maîtrise des fils, Voir les fils du corps spirituel
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bobine de fils du corps spirituel, Croix de marionnettiste, Queue-de-pie cousue de fils
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Gants au fil spirituel, Pendentif en croix de marionnette, Queue-de-pie cousue de fils
 
 ## Séquence 4 — Ensorceleur bizarre
 
@@ -74,7 +74,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Cassivora Dophir (Acte 3), Poing de Baine Gasper Throaks (Acte 3)
 - **Changements corporels**: Spiritualité +6, Sagesse +1, Avantage aux jets de sauvegarde de Sagesse, Maîtrise de la persuasion, Avantage aux tests de Arcanes
 - **Capacités obtenues**: Vers d'âme, Échange de marionnette, Sorcellerie bizarre, Implantation de Vers d'âme, Changement de forme : animal
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Montre de poche à rebours, Anneau aux vers grouillants, Peau de bête difforme
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Collier du rebours, Anneau aux vers grouillants, Peau de bête difforme
 
 ## Séquence 3 — Érudit d'antan
 
@@ -85,4 +85,4 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Orin la Rouge (Celle sans visage) (Acte 3), Patron Friol (Acte 3), Feloguard Liadan (Acte 3)
 - **Changements corporels**: Spiritualité +7, Degré de difficulté des sorts +1, Résistance aux dégâts psychiques, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Soi passé, Projection historique
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Chronique délavée, Médaillon au portrait d'hier, Manteau des lacunes de l'histoire
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Collier d'un âge oublié, Médaillon au portrait d'hier, Manteau des lacunes de l'histoire

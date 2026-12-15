@@ -19,7 +19,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Beyonder-Charakteristik von (feste Beyonder)**: Olodan (Akt 1), Pinta (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +5, Dunkelsicht 18 m, Vorteil bei Würfen auf Wahrnehmung, Immun gegen Schlafen, Geübt: Wahrnehmung, Würfe auf Wahrnehmung +2, Schwäche: Anfälligkeit für Gleißendschaden
 - **Erhaltene Fähigkeiten**: Schlaflosigkeit, Nachtsinne, Augen der Nacht, Durchwachte Nacht, Gnade der Nacht
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Nachtbrennende Kerze, Unschließbares Augenlid, Abenddämmerungs-Handschuhe
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Nachtflammen-Halskette, Ring der Schlaflosigkeit, Abenddämmerungs-Handschuhe
 
 ## Sequenz 8 — Mitternachtsdichter
 
@@ -30,7 +30,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Beyonder-Charakteristik von (feste Beyonder)**: Magma-Mephit (Akt 1), Magma-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Charisma +1, Vorteil bei Würfen auf Auftreten, Geübt: Auftreten, Würfe auf Auftreten +2
 - **Erhaltene Fähigkeiten**: Mitternachtsgedicht: Grauen, Mitternachtsgedicht: Ruhe, Mitternachtsgedicht: Schlaf
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Friedliches Haar, Mitternachts-Schreibfeder, Wiegenliedglöckchen
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Ring des friedlichen Haares, Mitternachtsring, Wiegenlied-Glöckchenkette
 
 ## Sequenz 7 — Albtraum
 
@@ -41,7 +41,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Beyonder-Charakteristik von (feste Beyonder)**: Justiziar-Rächer (Akt 2), Justiziar-Seelenjäger (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Bonusaktion +1, Vorteil bei Würfen auf Heimlichkeit, Resistent gegen psychischen Schaden., Übung in Einschüchtern, Vorteil bei Würfen auf Motiv erkennen
 - **Erhaltene Fähigkeiten**: Albtraumleib, In den Schlaf wiegen, Albtraum, Vorhang der Nacht
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Maske der Ruhelosen, Traumfaden-Umhang, Feder des Schlummers
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Maske der Ruhelosen, Traumfaden-Umhang, Eulenfederring
 
 ## Sequenz 6 — Seelenbesänftiger
 
@@ -52,7 +52,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Beyonder-Charakteristik von (feste Beyonder)**: Fidelian Gloommask (Akt 3), Faust Okralope (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Resistenz gegen Nekrotischen Schaden, Geübt: Religion, Vorteil bei Würfen auf Heilkunde
 - **Erhaltene Fähigkeiten**: Seelenfrieden, Seelenaufwiegelung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Requiemglocke, Beruhigende Saiten, Krummsäbel des Schläfers
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Requiem-Halskette, Lautensaitenring, Krummsäbel des Schläfers
 
 ## Sequenz 5 — Geisterschamane
 
@@ -63,7 +63,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Beyonder-Charakteristik von (feste Beyonder)**: Garret Dortmell (Akt 3), Stahlwächter (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Vorteil bei Rettungswürfen auf Weisheit, Zauberrettungs-SG +1, Geübt: Arkane Kunde, Vorteil bei Würfen auf Religion
 - **Erhaltene Fähigkeiten**: Geist rufen, Fluch des Geisterschamanen, Exorzismus
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Lederne Geistertrommel, Seelenrufende Knochenflöte, Robe des Exorzisten
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Geistertrommel-Amulett, Knochenflötenring, Robe des Exorzisten
 
 ## Sequenz 4 — Nachtwächter
 
@@ -74,7 +74,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Beyonder-Charakteristik von (feste Beyonder)**: Viconia (Priesterin Shars) (Akt 3), Banes Faust Hyrriet (Akt 3), Faust Moss (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Aktionen +1, Initiative +2, Bewegungsrate +1.5 m, Geübt: Heimlichkeit, Würfe auf Heimlichkeit +2
 - **Erhaltene Fähigkeiten**: Ewige Nacht, Nachtwache, Unsichtbares Haar, Verhängnis
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Nachtstreifen-Laterne, Schwarze Haarsträhne, Umhang der endlosen Nacht
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger des Wächters, Handschuhe der schwarzen Locken, Umhang der endlosen Nacht
 
 ## Sequenz 3 — Schreckensbischof
 
@@ -85,4 +85,4 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Beyonder-Charakteristik von (feste Beyonder)**: Merony (Akt 3), Eiserner Konsul Chadd (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Immun gegen Verängstigt, Zauberrettungs-SG +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Dunkelheit des Verderbens, Aura der Furcht, Dunkelblinzeln
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schwarze Mitra, Kugel der Finsternis des Verderbens, Schattenschritt-Schuhe
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schwarze Mitra, Ring der Verderbenskugel, Schattenschritt-Schuhe

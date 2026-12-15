@@ -19,7 +19,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Jarg (Acte 1), Vol (Acte 1)
 - **Changements corporels**: Spiritualité +6, Vitesse de déplacement +3 m, Avantage aux tests de Investigation, Maîtrise des acrobaties, Avantage aux tests de Arcanes, Faiblesse : Désavantage aux jets de sauvegarde de Force
 - **Capacités obtenues**: Polyvalence de l'Apprenti, Franchir la porte, Ouvrir la porte, Perception spirituelle
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Trousseau sans clé, Craie à dessiner les portes, Capuche grise de l'apprenti
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Trousseau sans clé, Gants du traceur de portes, Capuche grise de l'apprenti
 
 ## Séquence 8 — Maître des tours
 
@@ -30,7 +30,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Élémentaire de lave (Acte 1), Armure animée (Acte 1)
 - **Changements corporels**: Spiritualité +5, Avantage aux tests de Escamotage, Maîtrise d'Escamotage, Avantage aux tests de Représentation
 - **Capacités obtenues**: Tour, Tour : échange de places
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bracelet du voyageur, Pièce à deux faces identiques, Gants crépitants
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau du voyageur, Anneau à la pièce aux visages jumeaux, Gants crépitants
 
 ## Séquence 7 — Astrologue
 
@@ -41,7 +41,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Guerrier vétéran Ma'athal (Acte 2), Pillard vétéran Nimba'as (Acte 2)
 - **Changements corporels**: Spiritualité +6, Intelligence +1, Tests de Arcanes +4, Initiative +1, Maîtrise de la perspicacité
 - **Capacités obtenues**: Horoscope, Perturbation
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Carte céleste pliée, Cape étoilée, Anneau à éclat de météorite
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif des constellations, Cape étoilée, Anneau à éclat de météorite
 
 ## Séquence 6 — Scribe
 
@@ -52,7 +52,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Farlin (Acte 3), Poing Starrlet (Acte 3)
 - **Changements corporels**: Spiritualité +6, Intelligence +1, Avantage aux tests de Histoire, Vitesse de déplacement +1.5 m, Maîtrise de l'histoire, Tests de Investigation +2
 - **Capacités obtenues**: Registre
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Plume du scribe, Monocle d'observation, Manteau gravé de glyphes
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Gants de l'archiviste, Diadème de l'observateur, Manteau gravé de glyphes
 
 ## Séquence 5 — Voyageur
 
@@ -63,7 +63,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Pikk (Acte 3), Ménestrel Geraldus (Acte 3)
 - **Changements corporels**: Spiritualité +6, Action bonus +1, Vitesse de déplacement +3 m, Dégâts de chute réduits de moitié, Limite de poids transportable ×1.25, Maîtrise de la survie, Avantage aux tests de Perception, Faiblesse : Désavantage aux jets de sauvegarde de Constitution
 - **Capacités obtenues**: Esquive spatiale, Voyager, Clignement, Main invisible
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Boussole sans aiguille, Bottes de l'égaré, Gant vide dépareillé
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendule qui connaît la route, Bottes de l'égaré, Gant vide dépareillé
 
 ## Séquence 4 — Ensorceleur des secrets
 
@@ -74,7 +74,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Gish vétéran Ghush'ins (Acte 3), Poing de Baine Frode (Acte 3)
 - **Changements corporels**: Spiritualité +6, Actions +1, Degré de difficulté des sorts +1, Maîtrise de la nature, Tests de Arcanes +2
 - **Capacités obtenues**: Sceau spatial, Faille de l'espace, Dissimulation spatiale
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Boîte à espace plié, Épée fend-espace, Manteau aux poches sans fond
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif de l'espace plié, Épée fend-espace, Manteau aux poches sans fond
 
 ## Séquence 3 — Vagabond
 
@@ -85,4 +85,4 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Arno Appât-à-poissons (Acte 3), Gantelet noir Borri Paver (Acte 3)
 - **Changements corporels**: Spiritualité +7, Vitesse de déplacement +3 m, Immunisé : Entravé, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Errance astrale, Porte stellaire
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Clé de la Porte stellaire, Cape de poussière d'étoiles, Anneau en orbite
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Collier à clé de la porte stellaire, Cape de poussière d'étoiles, Anneau en orbite

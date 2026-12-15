@@ -19,7 +19,7 @@ Gruppe: Jäger · Assassine
 - **Beyonder-Charakteristik von (feste Beyonder)**: Goblin-Fährtenleser (Akt 1), Goblin-Fährtenleser (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Vorteil bei Würfen auf Überlebenskunst, Initiative +2, Geübt: Überleben, Vorteil bei Würfen auf Wahrnehmung, Schwäche: Nachteil bei Würfen auf Heimlichkeit
 - **Erhaltene Fähigkeiten**: Spur der Beute, Beute markieren, Falle stellen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Jagdhorn, Schlingenhandschuhe, Glutzunderbeutel
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Jagdhorn, Schlingenhandschuhe, Glut-Halskette
 
 ## Sequenz 8 — Provokateur
 
@@ -41,7 +41,7 @@ Gruppe: Jäger · Assassine
 - **Beyonder-Charakteristik von (feste Beyonder)**: Minthara (Ränke und Krieg) (Akt 1), Ch'r'ai Tska'an (Akt 2), Justiziar-Rächer (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +4, Bonusaktion +1, Resistent gegen Feuerschaden., Übung in Einschüchtern, Vorteil bei Würfen auf Athletisch
 - **Erhaltene Fähigkeiten**: Flamme schleudern, Flammenwaffe, Flammenkrähen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Verkohlte Sichelklinge, Streichholzschachtel des Pyromanen, Krähenfeder-Langbogen
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Ring der verkohlten Sense, Anhänger des Brandstifters, Krähenfeder-Langbogen
 
 ## Sequenz 6 — Verschwörer
 
@@ -52,7 +52,7 @@ Gruppe: Jäger · Assassine
 - **Beyonder-Charakteristik von (feste Beyonder)**: Soxx (Akt 3), Todeshaupt Bhaals Spaulder (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +7, Spiritualität +4, Vorteil bei Würfen auf Motiv erkennen, Initiative +1, Geübt: Täuschen, Würfe auf Motiv erkennen +2
 - **Erhaltene Fähigkeiten**: Nebel des Krieges, Kommando, Flammenspeer, Feuerwand
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Kontobuch des Verschwörers, Späher-Monokel, Geölter Umhang
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger des Ränkeschmieds, Reif des Spähers, Geölter Umhang
 
 ## Sequenz 5 — Schnitter
 
@@ -85,4 +85,4 @@ Gruppe: Jäger · Assassine
 - **Beyonder-Charakteristik von (feste Beyonder)**: Faust Creekrider (Akt 3), Eiserner Konsul Unterbiss Yoonce (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +5, Stärke +1, Bereich für Kritische Treffer +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Legionsverstärkung, Gebündelte Macht, Flammen des Krieges
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Mitra des Kriegsbischofs, Räuchergefäß des Krieges, Legionsfedermantel
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Mitra des Kriegsbischofs, Halskette des Kriegsfeuers, Legionsfedermantel

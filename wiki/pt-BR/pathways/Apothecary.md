@@ -30,7 +30,7 @@ Grupo: Cultivador · Boticário
 - **Característica Beyonder de (Beyonders fixos)**: Máscara da Servidão (Ato 1), Woad de Madeira (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Vantagem em testes de Adestrar animais, Visão no Escuro de 12 m, Proficiência em Adestrar Animais, Testes de Adestrar animais +2
 - **Habilidades obtidas**: Comando do Domador de Feras, Domar Fera
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Apito de Osso, Botas de Pele de Lobo, Luvas de Couro com Marcas de Mordida
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Colar de apito de osso, Botas de Pele de Lobo, Luvas de Couro com Marcas de Mordida
 
 ## Sequência 7 — Vampiro
 
@@ -52,7 +52,7 @@ Grupo: Cultivador · Boticário
 - **Característica Beyonder de (Beyonders fixos)**: Koll (Ato 3), Punho Malayah (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Ação bônus +1, CD para resistir magia +1, Proficiência em Arcanismo, Testes de Medicina +2
 - **Habilidades obtidas**: Arremessar Poção
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Armadura de Couro com Bandoleira de Poções, Óculos Coloridos do Professor, Medalhão de Elixir
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Armadura de Couro com Bandoleira de Poções, Diadema de vidro colorido, Medalhão de Elixir
 
 ## Sequência 5 — Erudito Escarlate
 
@@ -63,7 +63,7 @@ Grupo: Cultivador · Boticário
 - **Característica Beyonder de (Beyonders fixos)**: Máscara da Vingança (Ato 3), Punho de Bane Zana Hade (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +5, Resistência a dano Necrótico, Constituição +1, Proficiência em História, Vantagem em testes de Arcanismo
 - **Habilidades obtidas**: Definhar a Vida, Véu da Escuridão, Corpo de Luar
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Tratado em Couro Carmesim, Capa de Seda do Luar, Anel do Cálice de Sangue
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente das anotações carmesim, Capa de Seda do Luar, Anel do Cálice de Sangue
 
 ## Sequência 4 — Rei Xamã
 

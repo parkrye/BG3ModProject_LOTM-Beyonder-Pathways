@@ -19,7 +19,7 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Rastreador goblin (Acto 1), Rastreador goblin (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Ventaja en pruebas de Supervivencia, Iniciativa +2, Competencia en Supervivencia, Ventaja en pruebas de Percepción, Debilidad: Desventaja en pruebas de Sigilo
 - **Habilidades obtenidas**: Rastro de la presa, Marcar presa, Colocar trampa
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuerno de caza, Guantes de lazo, Bolsa de yesca y brasas
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuerno de caza, Guantes de lazo, Collar de brasa
 
 ## Secuencia 8 — Provocador
 
@@ -41,7 +41,7 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Minthara (Intrigas y guerra) (Acto 1), Ch'r'ai Tska'an (Acto 2), Vengador justiciero (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +4, Acción adicional +1, Resistente al daño de fuego, Competencia en Intimidación, Ventaja en pruebas de Atletismo
 - **Habilidades obtenidas**: Arrojar llamas, Arma de fuego, Cuervos de fuego
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Hoja de hoz carbonizada, Caja de cerillas del pirómano, Arco largo de plumas de cuervo
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de la guadaña calcinada, Colgante del incendiario, Arco largo de plumas de cuervo
 
 ## Secuencia 6 — Conspirador
 
@@ -52,7 +52,7 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Soxx (Acto 3), Calavera de Bhaal Spaulder (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +7, Espiritualidad +4, Ventaja en pruebas de Perspicacia, Iniciativa +1, Competencia en Engaño, Pruebas de Perspicacia +2
 - **Habilidades obtenidas**: Niebla de guerra, Mando, Lanza de fuego, Muro de fuego
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Libro de cuentas del intrigante, Monóculo de exploración, Capa aceitada
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del intrigante, Diadema del explorador, Capa aceitada
 
 ## Secuencia 5 — Segador
 
@@ -85,4 +85,4 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Puño Creekrider (Acto 3), Cónsul de hierro Yoonce el Prognato (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +12, Espiritualidad +5, Fuerza +1, Rango de crítico +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Potenciación de la legión, Poder concentrado, Llamas de la guerra
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Mitra del Obispo de la Guerra, Incensario de la guerra, Manto de plumas de la legión
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Mitra del Obispo de la Guerra, Collar del fuego de guerra, Manto de plumas de la legión

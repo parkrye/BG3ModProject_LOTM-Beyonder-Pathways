@@ -19,7 +19,7 @@ Grupo: Criminal · Prisionero
 - **Característica de Beyonder de (Beyonders fijos)**: Torgga (Acto 1), Karad (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Ventaja en pruebas de Engaño, Ventaja en las pruebas de Sigilo, Competencia con Juego de manos, Pruebas de Sigilo +2, Debilidad: Desventaja en salvaciones de Sabiduría
 - **Habilidades obtenidas**: Instinto criminal, Maestría con armas, Amenazar
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Pincho de manga, Capucha de callejón, Puño americano tachonado
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Pincho de manga, Capa del callejón, Puño americano tachonado
 
 ## Secuencia 8 — Ángel de Alas Rotas
 
@@ -52,7 +52,7 @@ Grupo: Criminal · Prisionero
 - **Característica de Beyonder de (Beyonders fijos)**: Blunt Skuncher (Acto 3), Calavera de Bhaal Blythe (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +7, Espiritualidad +4, Resistente al daño de fuego, Fuerza +1, Visión en la oscuridad 18 m, Competencia en Conocimiento arcano, Pruebas de Intimidación +2
 - **Habilidades obtenidas**: Fuego infernal, Oscuridad abisal, Lengua inmunda: Ralentizar, Forma de Diablo
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuernos de fuego infernal, Globo ocular abisal, Armadura de piel de demonio
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuernos de fuego infernal, Anillo del ojo abisal, Armadura de piel de demonio
 
 ## Secuencia 5 — Apóstol del Deseo
 
@@ -74,7 +74,7 @@ Grupo: Criminal · Prisionero
 - **Característica de Beyonder de (Beyonders fijos)**: Sarevok Anchev (Elegido de Bhaal) (Acto 3), Cambion vengativo (Acto 3), Lo que Acecha (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +10, Espiritualidad +4, Acciones +1, Resistente al daño de veneno, Rango de crítico +1, Competencia en Intimidación, Ventaja en pruebas de Perspicacia
 - **Habilidades obtenidas**: Carne del Demonio, Depravación, Dominación, Contaminación abisal
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Hacha del infernal, Vial lleno de sangre, Corona cornuda del tirano
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Hacha del infernal, Colgante de sangre, Corona cornuda del tirano
 
 ## Secuencia 3 — Farfullador
 

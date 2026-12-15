@@ -19,7 +19,7 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Gobelin Œil-perçant (Acte 1), Bellar (Acte 1)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Avantage aux tests de Intimidation, Avantage aux jets de sauvegarde de Sagesse, Maîtrise de la persuasion, Avantage aux tests de Perspicacité, Faiblesse : Désavantage aux tests de Supercherie
 - **Capacités obtenues**: Robustesse, Dignité de l'arbitre, Arbitrer, Accuser
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Brassard du médiateur, Anneau-maillet, Gants de tribunal
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif du médiateur, Anneau-maillet, Gants de tribunal
 
 ## Séquence 8 — Shérif
 
@@ -30,7 +30,7 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Capitaine de la crèche (githyanki) (Acte 1), Armure animée (Acte 1), Armure animée (Acte 1)
 - **Changements corporels**: Maximum de points de vie +5, Spiritualité +4, Charisme +1, Classe d'armure +1, Maîtrise : Investigation, Avantage aux tests de Perception
 - **Capacités obtenues**: Vigilance, Zone de juridiction
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Fouet mental, Lanterne de patrouille, Bottes du shérif
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau du fouet mental, Pendentif de l'agent de patrouille, Bottes du shérif
 
 ## Séquence 7 — Interrogateur
 
@@ -41,7 +41,7 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Guerrier vétéran Bradi'ith (Acte 2), Pillard vétéran Zunii (Acte 2)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +5, Tests de Perspicacité +4, Maîtrise : Intimidation
 - **Capacités obtenues**: Transpercer l'esprit, Fouet mental, Interroger
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Monocle de l'interrogateur, Alène perce-esprit, Menottes d'entrave
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Diadème de l'inquisiteur, Alène perce-esprit, Gantelets de contrainte
 
 ## Séquence 6 — Juge
 
@@ -52,7 +52,7 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Geôlier des Tours de Hautelune (Acte 2), Croisé justicier Nightmist (Acte 3), Poing Meadows (Acte 3)
 - **Changements corporels**: Maximum de points de vie +7, Spiritualité +5, Action bonus +1, Degré de difficulté des sorts +1, Immunisé : Charmé, Maîtrise de l'histoire, Avantage aux tests de Persuasion
 - **Capacités obtenues**: Verdict
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Robe du juge, Marteau du jugement, Parchemin d'acquittement
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Robe du juge, Marteau du jugement, Pendentif d'acquittement
 
 ## Séquence 5 — Paladin disciplinaire
 
@@ -74,7 +74,7 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Gish vétéran Zhendila (Acte 3), Poing de Baine Anouk (Acte 3)
 - **Changements corporels**: Maximum de points de vie +10, Spiritualité +5, Actions +1, Avantage aux jets de sauvegarde de Charisme, Maîtrise des Arcanes, Avantage aux tests de Histoire
 - **Capacités obtenues**: Application de la loi, Jugement collectif, Priver, Effacer la distance
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Éperons de poursuite, Fragment de code des lois, Entrave de privation, Manteau de la jurisprudence
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bottes éperonnées de poursuite, Pendentif du fragment de loi, Entrave de privation, Manteau de la jurisprudence
 
 ## Séquence 3 — Chasseur du chaos
 
@@ -85,4 +85,4 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Ch'r'ai Har'rak (Acte 3), Gantelet noir Ifran (Acte 3)
 - **Changements corporels**: Maximum de points de vie +12, Spiritualité +6, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Grande privation, Exécution du chaos, Rétablir l'ordre
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Épée à deux mains d'exécution, Cloche de l'ordre, Heaume du Chasseur du chaos
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Épée à deux mains d'exécution, Collier de l'ordre, Heaume du Chasseur du chaos

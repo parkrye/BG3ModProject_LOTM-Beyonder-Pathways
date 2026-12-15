@@ -30,7 +30,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Buthir (Acto 1), Fezzerk (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Destreza +1, Ventaja en pruebas de Engaño, Competencia en Engaño, Pruebas de Engaño +2
 - **Habilidades obtenidas**: Desviar pensamientos
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Dedo cercenado, Dados cargados, Colgante de lengua de plata
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo del dedo cortado, Anillo del dado cargado, Colgante de lengua de plata
 
 ## Secuencia 7 — Criptólogo
 
@@ -41,7 +41,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Enano maldito por las sombras (Acto 2), Humano maldito por las sombras (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Acción adicional +1, Ventaja en pruebas de Investigación, Ventaja en las pruebas de Sigilo, Competencia en Investigación, Pruebas de Investigación +2
 - **Habilidades obtenidas**: Descifrado, Doble fantasmal, Puntos débiles descifrados, Ocultación ilusoria
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anteojos de cifrado, Fragmento del espejo partido, Capa de niebla
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Diadema de cifras, Colgante de fragmento de espejo, Capa de niebla
 
 ## Secuencia 6 — Ladrón del Fuego
 
@@ -52,7 +52,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Caïros (contrabandista de los Señores de Piedra) (Acto 3), Gerringothe Thorm (encargada del peaje) (Acto 2), Arpista Sulian (Acto 3), Puño Elthira Gossen (Acto 3), Puño Togarr (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Rango de crítico +1, Velocidad de movimiento +1.5 m, Competencia en Conocimiento arcano, Ventaja en pruebas de Conocimiento arcano
 - **Habilidades obtenidas**: Robar poder, Saquear posición, Robar pasos
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Lámpara de la brasa robada, Botas de pasos prestados, Guantes marcados a fuego
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar de brasa robada, Botas de pasos prestados, Guantes marcados a fuego
 
 ## Secuencia 5 — Ladrón de Sueños
 
@@ -63,7 +63,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Olfaith Olumssdottir (Acto 3), Vigía del Fuego Infernal (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Inteligencia +1, Ventaja en salvaciones de Inteligencia, Competencia en Perspicacia, Pruebas de Sigilo +2
 - **Habilidades obtenidas**: Saqueo de dolor, Robar pensamientos, Implante onírico, Transferir el dolor
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Diadema de red de sueños, Tarro de pensamientos, Velo del olvido
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Diadema de red de sueños, Colgante de pensamientos robados, Capa del olvido
 
 ## Secuencia 4 — Parásito
 
@@ -85,4 +85,4 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Phase (Acto 3), Asesino Impío Rycke (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, Ventaja en salvaciones de Sabiduría, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Engañar a las leyes, Gran engaño, Error de juicio
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corona falsa, Balanza inclinada, Cimitarra traicionera
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corona falsa, Colgante de la balanza inclinada, Cimitarra traicionera

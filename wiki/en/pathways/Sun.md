@@ -19,7 +19,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Booyahg (Act 1), Magma Mephit (Act 1)
 - **Body changes**: Maximum Hit Points +3, Spirituality +5, Advantage on Performance checks, Resistant to Radiant Damage, Performance Proficiency, Advantage on Persuasion checks, Weakness: Disadvantage on Stealth checks
 - **Abilities gained**: Praise, Hymn, Song of Courage
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hymn Booklet, Dawnlight Ring, Choir Gloves
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hymn Pendant, Dawnlight Ring, Choir Gloves
 
 ## Sequence 8 — Light Suppliant
 
@@ -30,7 +30,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Magma Mephit (Act 1), Magma Mephit (Act 1)
 - **Body changes**: Maximum Hit Points +4, Spirituality +4, Charisma +1, Advantage on Religion checks, Religion Proficiency, Religion checks +2
 - **Abilities gained**: Light's Answer, Call Light, Purification
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Petition Lamp, Purifying Salt Pouch, Sunflower Circlet
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Necklace of Petition, Necklace of Purification, Sunflower Circlet
 
 ## Sequence 7 — Solar High Priest
 
@@ -41,7 +41,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Reconstituted Marksman (Act 2), Reconstituted Duellist (Act 2)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Advantage on Charisma saves, Armour Class +1, Medicine Proficiency, Advantage on Insight checks
 - **Abilities gained**: Fire of Radiance, Purifying Blade, Solar Halo, Sacred Oath
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sun Brooch, Golden Flame Lamp, Stole of Oaths
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sun Brooch, Golden Flame Pendant, Cloak of Oaths
 
 ## Sequence 6 — Notary
 
@@ -63,7 +63,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Fist Saunder (Act 3), Steel Watcher (Act 3)
 - **Body changes**: Maximum Hit Points +6, Spirituality +5, Resistance to Necrotic damage, Spell Save DC +1, Intimidation proficiency, Persuasion checks +2
 - **Abilities gained**: Holy Light, Purifying Light
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Holy Light Monstrance, Vestment of Radiance, Purifying Crystal Eye
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Holy Light Pendant, Vestment of Radiance, Crystal Crown of Purification
 
 ## Sequence 4 — Unshadowed
 
@@ -74,7 +74,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Air Elemental (Act 3), Fist Healer Darbonna (Act 3)
 - **Body changes**: Maximum Hit Points +8, Spirituality +5, Actions +1, Immune to Frightened, Perception Proficiency, Advantage on Perception checks
 - **Abilities gained**: Spear of Light, Domain of Light, Armour of Light, Blazing Sun
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Shadowless Cloak, Glaive of Light, Noon Sundial
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Shadowless Cloak, Glaive of Light, Noon Pendant
 
 ## Sequence 3 — Justice Mentor
 

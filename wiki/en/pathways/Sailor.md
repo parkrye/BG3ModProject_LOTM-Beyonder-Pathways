@@ -19,7 +19,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Lur Xanta (Act 1), Magma Mephit (Act 1)
 - **Body changes**: Maximum Hit Points +4, Spirituality +4, Movement speed +1.5 m, Advantage on Athletics checks, Carrying capacity ×1.25, Athletics Proficiency, Athletics checks +2, Weakness: Disadvantage on Wisdom saves
 - **Abilities gained**: Shipboard Balance, Scaled Skin, Sailor's Brawn
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Salt Rope Bracelet, Wet Deck Boots, Shanty Conch
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Salt Rope Ring, Wet Deck Boots, Shanty Conch Necklace
 
 ## Sequence 8 — Folk of Fury
 
@@ -30,7 +30,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Magma Mephit (Act 1), Magma Mephit (Act 1)
 - **Body changes**: Maximum Hit Points +5, Spirituality +3, Strength +1, Intimidation proficiency, Advantage on Intimidation checks
 - **Abilities gained**: Fury Strike, Fury
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Knuckles of Fury, Storm Earring, Brine Flask
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Knuckles of Fury, Gale-Bone Ring, Brine Pendant
 
 ## Sequence 7 — Seafarer
 
@@ -41,7 +41,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Greater Zombie (Act 2), Reconstituted Duellist (Act 2)
 - **Body changes**: Maximum Hit Points +6, Spirituality +4, Resistant to Lightning Damage, Resistant to Cold Damage, Survival Proficiency, Advantage on Perception checks
 - **Abilities gained**: Weapons of Water and Wind, Water Whip, Tailwind
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Thunder God's Roar, Navigator's Sextant, Tide Cutlass
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Thunder God's Roar, Navigator's Pendant, Tide Cutlass
 
 ## Sequence 6 — Wind-blessed
 
@@ -52,7 +52,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Fidelian Uttermask (Act 3), Fist Equidna (Act 3)
 - **Body changes**: Maximum Hit Points +7, Spirituality +4, Bonus Action +1, Jump distance ×1.5, Resistant to Thunder Damage, Acrobatics Proficiency, Advantage on Acrobatics checks
 - **Abilities gained**: Air Cushion, Ride the Wind, Wind Blade, Gust
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Wind Bell Cloak, Storm Petrel Feather, Sailcloth Vest
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Wind Bell Cloak, Stormbird Feather Cap, Sailcloth Vest
 
 ## Sequence 5 — Ocean Songster
 
@@ -74,7 +74,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Air Elemental (Act 3), Manip Nestor (Act 3)
 - **Body changes**: Maximum Hit Points +10, Spirituality +4, Actions +1, Spell Save DC +1, Nature Proficiency, Intimidation checks +2
 - **Abilities gained**: Summon Storm, Tidal Wave, Earthquake, Lava Eruption
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Storm Idol, Tsunami Trident, Shipwreck Sail Robe
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Storm Idol Pendant, Tsunami Trident, Shipwreck Sail Robe
 
 ## Sequence 3 — Sea King
 
@@ -85,4 +85,4 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Water Myrmidon (Act 3), Black Gauntlet Indora Ralston (Act 3)
 - **Body changes**: Maximum Hit Points +12, Spirituality +5, Weight class +1 (harder to push), Strength +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Forest of Lightning, Hurricane, Sonic Boom
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Crown of the Tides, Abyssal Anchor, Lightning-Struck Eye
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Crown of the Tides, Abyssal Anchor, Lightning Eye Ring

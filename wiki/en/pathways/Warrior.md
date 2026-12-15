@@ -19,7 +19,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Za'krug (Goblin Raid Captain) (Act 1), Tracker Slice (Act 1), Goblin Sharp-Eye (Act 1)
 - **Body changes**: Maximum Hit Points +6, Spirituality +4, Advantage on Athletics checks, Carrying capacity ×1.5, Athletics Proficiency, Athletics checks +2, Weakness: Disadvantage on Arcana checks, Disadvantage on Intelligence saves
 - **Abilities gained**: Combat Proficiency, Catch Breath
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Blood-Soaked Wraps, Worn Whetstone, Veteran's Helm
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Blood-Soaked Wraps, Whetstone Ring, Veteran's Helm
 
 ## Sequence 8 — Pugilist
 
@@ -30,7 +30,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Corsair Greymon (Duergar) (Act 1), Morghal (Act 1), Minotaur (Act 1)
 - **Body changes**: Maximum Hit Points +8, Spirituality +3, Strength +1, Jump distance ×1.25, Acrobatics Proficiency, Athletics checks +2
 - **Abilities gained**: Grab and Throw, Flurry
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Proof of Glory, Iron Knuckles, Arena Champion's Sash
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Proof of Glory, Iron Knuckles, Arena Champion's Necklace
 
 ## Sequence 7 — Weapon Master
 
@@ -41,7 +41,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Reconstituted Duellist (Act 2), Reconstituted Arcanist (Act 2)
 - **Body changes**: Maximum Hit Points +9, Spirituality +4, Bonus Action +1, Armour Class +1, Sleight of Hand Proficiency, Advantage on Intimidation checks
 - **Abilities gained**: Sweep, Weapon Unleash, Flow of Battle
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sheath of a Hundred Blades, Sweeping Greatsword, Duelist's Cloak
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Ring of a Hundred Sheaths, Sweeping Greatsword, Duelist's Cloak
 
 ## Sequence 6 — Dawn Paladin
 
@@ -52,7 +52,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Sentry Fredrichk (Act 3), Fist Brottor (Act 3)
 - **Body changes**: Maximum Hit Points +10, Spirituality +4, Resistant to Radiant Damage, Constitution +1, Religion Proficiency, Advantage on Persuasion checks
 - **Abilities gained**: Storm of Light, Dawn, Dawn Armour
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Dawn Scale Armour, Dawn-Imbued Hilt, Sunrise Helm
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Dawn Scale Armour, Ring of Dawn, Sunrise Helm
 
 ## Sequence 5 — Guardian
 
@@ -74,7 +74,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Veteran Raider Ly'iss (Act 3), Fist Jara (Act 3)
 - **Body changes**: Maximum Hit Points +15, Spirituality +4, Advantage on Wisdom saves, Immune to Frightened, Investigation proficiency, Perception checks +2
 - **Abilities gained**: Demon Hunter's Eye, Enchant Weapon, Spot Weakness, Concoct Medicine, Doppelganger, Mythical Form: Giant
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Demon-Slaying Silver Nail, Giant's Blood Belt, Hunter's Bandolier
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Silver Nail Ring, Giant's Blood Necklace, Demon Hunter's Cloak
 
 ## Sequence 3 — Silver Knight
 

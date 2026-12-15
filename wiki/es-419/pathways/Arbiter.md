@@ -19,7 +19,7 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Goblin ojo certero (Acto 1), Bellar (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Ventaja en pruebas de Intimidación, Ventaja en salvaciones de Sabiduría, Competencia en Persuasión, Ventaja en pruebas de Perspicacia, Debilidad: Desventaja en pruebas de Engaño
 - **Habilidades obtenidas**: Tenacidad, Dignidad del árbitro, Mediar, Acusar
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Brazal del mediador, Anillo del mazo, Guantes de tribunal
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del mediador, Anillo del mazo, Guantes de tribunal
 
 ## Secuencia 8 — Alguacil
 
@@ -30,7 +30,7 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Capitán de la "Crèche" (githyanki) (Acto 1), Armadura animada (Acto 1), Armadura animada (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +4, Carisma +1, Clase de Armadura +1, Competencia en Investigación, Ventaja en pruebas de Percepción
 - **Habilidades obtenidas**: Vigilancia, Zona de jurisdicción
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Látigo mental, Farol de patrulla, Botas del alguacil
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo del látigo mental, Colgante del patrullero, Botas del alguacil
 
 ## Secuencia 7 — Interrogador
 
@@ -41,7 +41,7 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Guerrero veterano Bradi'ith (Acto 2), Asaltante veterano Zunii (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +5, Pruebas de Perspicacia +4, Competencia en Intimidación
 - **Habilidades obtenidas**: Perforar la mente, Látigo mental, Interrogar
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Monóculo del interrogador, Punzón perforamentes, Esposas de sujeción
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Diadema del inquisidor, Punzón perforamentes, Guanteletes de sujeción
 
 ## Secuencia 6 — Juez
 
@@ -52,7 +52,7 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Carcelero de las Torres de Alzaluna (Acto 2), Cruzado Justiciero Nightmist (Acto 3), Puño Meadows (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +7, Espiritualidad +5, Acción adicional +1, CD de salvación de conjuros +1, Inmune a Hechizado, Competencia en Historia, Ventaja en pruebas de Persuasión
 - **Habilidades obtenidas**: Veredicto
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Toga del juez, Martillo del juicio, Pergamino de absolución
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Toga del juez, Martillo del juicio, Colgante de absolución
 
 ## Secuencia 5 — Caballero Disciplinario
 
@@ -74,7 +74,7 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Gish veterano Zhendila (Acto 3), Puño de Perdición Anouk (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +10, Espiritualidad +5, Acciones +1, Ventaja en salvaciones de Carisma, Competencia en Conocimiento arcano, Ventaja en pruebas de Historia
 - **Habilidades obtenidas**: Aplicación de la ley, Veredicto colectivo, Privar, Borrar la distancia
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Espuelas de persecución, Fragmento de código legal, Grillete de la privación, Manto del precedente
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Botas de persecución con espuelas, Colgante de fragmento legal, Grillete de la privación, Manto del precedente
 
 ## Secuencia 3 — Cazador del Caos
 
@@ -85,4 +85,4 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Ch'r'ai Har'rak (Acto 3), Guantelete negro Ifran (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +12, Espiritualidad +6, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Gran privación, Ejecución del caos, Restaurar el orden
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Espadón de la ejecución, Campana del orden, Yelmo del Cazador del Caos
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Espadón de la ejecución, Collar del orden, Yelmo del Cazador del Caos

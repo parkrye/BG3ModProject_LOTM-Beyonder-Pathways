@@ -19,7 +19,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Guerrero goblin (Acto 1), Devoto goblin (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +5, Ventaja en pruebas de Religión, Resistencia al daño Necrótico, Competencia en Religión, Pruebas de Religión +2, Debilidad: Desventaja en salvaciones de Sabiduría
 - **Habilidades obtenidas**: Ofrenda y revelación, Oídos habituados a los susurros, Hacer una ofrenda, Súplica de conocimiento secreto
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Petición sellada, Cuchillo de ofrenda, Venda de oración
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante de cera negra, Cuchillo de ofrenda, Capucha de oración
 
 ## Secuencia 8 — Oyente
 
@@ -30,7 +30,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Máscara de la venganza (Acto 1), Mephit de barro antiguo (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Ventaja en pruebas de Percepción, Competencia en Percepción, Ventaja en pruebas de Perspicacia
 - **Habilidades obtenidas**: Susurros secretos, Susurros de locura
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Trompetilla de latón, Fragmento de escritura garabateado, Anillo de campana sin badajo
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Diadema de la escucha, Colgante de escritura garabateada, Anillo de campana sin badajo
 
 ## Secuencia 7 — Anacoreta
 
@@ -63,7 +63,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Cambion vengativo (Acto 3), Vigilante de Acero (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Resistente al daño de veneno, Pruebas de Persuasión +2, Competencia en Trato con animales, Ventaja en pruebas de Intimidación
 - **Habilidades obtenidas**: Pastoreo de almas, Sustituto del alma, Combustión de alma, Devorar
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cayado negro del pastor, Cencerro de la oveja perdida, Máscara de boca desgarrada
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cayado negro del pastor, Collar de cencerro de oveja, Máscara de boca desgarrada
 
 ## Secuencia 4 — Caballero Negro
 
@@ -74,7 +74,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Cambion vengativo (Acto 3), Puño de Perdición Volgu Drak (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Acciones +1, Clase de Armadura +1, Fuerza +1, Competencia en Atletismo, Pruebas de Intimidación +2
 - **Habilidades obtenidas**: Juramento del Caballero Negro, Jaula de sombras, Velo de carne y sangre
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Espada larga con juramento inscrito, Farol jaula, Placas de sangre coagulada
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Espada larga con juramento inscrito, Colgante de jaula, Placas de sangre coagulada
 
 ## Secuencia 3 — Templario Tricéfalo
 
@@ -85,4 +85,4 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Godey (Acto 3), Guantelete negro Mohlen (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, Clase de Armadura +1, Inmune a Asustado, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Intercambio de sombras, Trinitización
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Relicario trino, Cimitarra bifurcada, Capa sustituta de sombra
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante de las tres reliquias, Cimitarra bifurcada, Capa sustituta de sombra

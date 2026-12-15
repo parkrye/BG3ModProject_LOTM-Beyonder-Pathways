@@ -30,7 +30,7 @@ Groupe: Cultivateur · Apothicaire
 - **Caractéristique de Beyonder (Beyonders fixes)**: Masque de servitude (Acte 1), Woad sylvestre (Acte 1)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +4, Avantage aux tests de Dressage, Vision dans le noir 12 m, Maîtrise du dressage, Tests de Dressage +2
 - **Capacités obtenues**: Commandement du dresseur, Dompter une bête
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Sifflet d'os, Bottes en peau de loup, Gants de cuir marqués de morsures
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Collier au sifflet d'os, Bottes en peau de loup, Gants de cuir marqués de morsures
 
 ## Séquence 7 — Vampire
 
@@ -52,7 +52,7 @@ Groupe: Cultivateur · Apothicaire
 - **Caractéristique de Beyonder (Beyonders fixes)**: Koll (Acte 3), Poing Malayah (Acte 3)
 - **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Action bonus +1, Degré de difficulté des sorts +1, Maîtrise des Arcanes, Tests de Médecine +2
 - **Capacités obtenues**: Lancer de potion
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cuir à cartouchière de potions, Lunettes teintées du professeur, Médaillon à élixir
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cuir à cartouchière de potions, Diadème de verre teinté, Médaillon à élixir
 
 ## Séquence 5 — Érudit écarlate
 
@@ -63,7 +63,7 @@ Groupe: Cultivateur · Apothicaire
 - **Caractéristique de Beyonder (Beyonders fixes)**: Masque de vengeance (Acte 3), Poing de Baine Zana Hade (Acte 3)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +5, Résistance aux dégâts nécrotiques, Constitution +1, Maîtrise de l'histoire, Avantage aux tests de Arcanes
 - **Capacités obtenues**: Flétrissure de vie, Voile de ténèbres, Corps de clair de lune
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Traité en cuir cramoisi, Cape de soie de lune, Anneau du calice de sang
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif des annotations pourpres, Cape de soie de lune, Anneau du calice de sang
 
 ## Séquence 4 — Roi chaman
 

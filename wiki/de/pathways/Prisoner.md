@@ -19,7 +19,7 @@ Gruppe: Verbrecher · Gefangener
 - **Beyonder-Charakteristik von (feste Beyonder)**: Morgya (Akt 1), Ältester Brithvar (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +4, Vorteil bei Rettungswürfen auf Konstitution, Immun gegen Festgesetzt, Waffenloser Schaden + ST/KON-Modifikator, Geübt: Fingerfertigkeit, Vorteil bei Würfen auf Täuschen, Schwäche: Initiative -2
 - **Erhaltene Fähigkeiten**: Unmenschlicher Körper, Preis der Begierde, Ausdauer, Resistenz gegen versiegelte Artefakte, Entfesselt, Selbstfesselung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Rostiger Fesselring, Zellenschlüssel, Decke des Gefangenen
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Rostiger Fesselring, Zellenschlüssel-Halskette, Zerlumpter Gefangenenumhang
 
 ## Sequenz 8 — Wahnsinniger
 
@@ -30,7 +30,7 @@ Gruppe: Verbrecher · Gefangener
 - **Beyonder-Charakteristik von (feste Beyonder)**: Gnoll-Reißzahn Yeenoghus (Akt 1), Gnoll-Jäger (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +3, Konstitution +1, Resistent gegen psychischen Schaden., Übung in Einschüchtern, Vorteil bei Würfen auf Athletisch
 - **Erhaltene Fähigkeiten**: Tobsucht, Ansteckender Wahnsinn, Wahnsinnsausbruch
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Gesprungener Handspiegel, Zwangsjackenriemen, Glocke der Anstalt
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger mit gesprungenem Spiegel, Zwangsjackenriemen-Handschuhe, Stationsring
 
 ## Sequenz 7 — Werwolf
 
@@ -41,7 +41,7 @@ Gruppe: Verbrecher · Gefangener
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wiederhergestellter Scharfschütze (Akt 2), Wiederhergestellter Duellant (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +4, Stärke +1, Sprungweite ×1.5, Dunkelsicht 12 m, Geübt: Überleben, Vorteil bei Würfen auf Wahrnehmung
 - **Erhaltene Fähigkeiten**: Wildheit, Wolfsverwandlung, Diener umwandeln
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Dreikantdorn, Wolfszahn-Halskette, Giftdrüsen-Handschuhe
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Trigonring, Wolfszahn-Halskette, Giftdrüsen-Handschuhe
 
 ## Sequenz 6 — Zombie
 
@@ -52,7 +52,7 @@ Gruppe: Verbrecher · Gefangener
 - **Beyonder-Charakteristik von (feste Beyonder)**: Faust Jagic (Akt 3), Faust Serrik (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +9, Spiritualität +4, Resistent gegen Giftschaden., Resistenz gegen Nekrotischen Schaden, Geübt: Religion, Vorteil bei Würfen auf Einschüchtern
 - **Erhaltene Fähigkeiten**: Unsterblicher Körper, Verderbnis, Todesfrost, Leiche erheben, Eingraben
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Grabtuch, Hand des Leichnams, Genähtes Herz
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Grabtuch, Leichenhandschuhe, Genähtes Herz
 
 ## Sequenz 5 — Grollgespenst
 
@@ -63,7 +63,7 @@ Gruppe: Verbrecher · Gefangener
 - **Beyonder-Charakteristik von (feste Beyonder)**: Faust Corlos (Akt 3), Anrufer Bhaals Grimlark (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +4, Bonusaktion +1, Resistent gegen Kälteschaden., Resistenz gegen physischen Schaden, Geübt: Heimlichkeit, Vorteil bei Würfen auf Heimlichkeit
 - **Erhaltene Fähigkeiten**: Ressentiment, Grollgespensterblinzeln, Besessenheit, Schrei des Grollgespensts
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Grollgespensterlaterne, Schwarze Spiegelscherbe, Sichel des Grolls
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger des Rachegeists, Schwarzspiegelring, Sichel des Grolls
 
 ## Sequenz 4 — Marionette
 
@@ -74,7 +74,7 @@ Gruppe: Verbrecher · Gefangener
 - **Beyonder-Charakteristik von (feste Beyonder)**: Zombie (Akt 3), Banes Faust Polandulus (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +4, Aktionen +1, Immun gegen Bezaubert, Konstitution +1, Geübt: Arkane Kunde, Vorteil bei Würfen auf Nachforschungen
 - **Erhaltene Fähigkeiten**: Fluch der Selbstverletzung, Taubheit, Zur Puppe machen, Ursprungsfluch, Objektmanipulation
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Puppenfadenspule, Fluchnagel, Holzpuppenmaske
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Marionettenfaden-Handschuhe, Fluchnagel, Holzpuppenmaske
 
 ## Sequenz 3 — Jünger der Stille
 
@@ -85,4 +85,4 @@ Gruppe: Verbrecher · Gefangener
 - **Beyonder-Charakteristik von (feste Beyonder)**: Zombie (Akt 3), Schwarzer Panzerhandschuh Tamia Holzt (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +15, Spiritualität +5, Vorteil bei Rettungswürfen auf Weisheit, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Fluch der Mutation, Quellfluch: Stille, Fluchwort
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Siegel der Stille, Fläschchen mutierender Flüssigkeit, Gitterstab-Axt
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Siegelring der Stille, Anhänger der Mutation, Gitterstab-Axt

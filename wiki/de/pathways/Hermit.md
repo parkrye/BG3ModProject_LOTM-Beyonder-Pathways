@@ -19,7 +19,7 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Goblin-Booyahg (Akt 1), Magma-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Spiritualität +6, Vorteil bei Würfen auf Arkane Kunde, Vorteil bei Würfen auf Motiv erkennen, Geübt: Arkane Kunde, Vorteil bei Würfen auf Nachforschungen, Schwäche: Nachteil bei Rettungswürfen auf Weisheit
 - **Erhaltene Fähigkeiten**: Ruf des Wissens, Arkanes Wissen, Geheimnisse erspähen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Spähende Glasscherbe, Glöckchenring der spirituellen Wahrnehmung, Tintenfleckige Handschuhe
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Spähglas-Anhänger, Glöckchenring der spirituellen Wahrnehmung, Tintenfleckige Handschuhe
 
 ## Sequenz 8 — Nahkampfgelehrter
 
@@ -30,7 +30,7 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Magma-Mephit (Akt 1), Belebte Rüstung (Akt 1)
 - **Körperliche Veränderungen**: Spiritualität +5, Bonusaktion +1, Intelligenz +1, Vorteil bei Würfen auf Athletisch, Geübt: Athletik, Würfe auf Athletisch +2
 - **Erhaltene Fähigkeiten**: Körpererforschung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Armband mit Vitalpunkt-Diagramm, Stiefel des Gelehrtenschritts, Abgenutztes Kampfhandbuch
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Armband mit Vitalpunkt-Diagramm, Stiefel des Gelehrtenschritts, Anhänger des Kämpfers
 
 ## Sequenz 7 — Hexenmeister
 
@@ -41,7 +41,7 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Gedankenschinder (Akt 2), Gedankenschinder (Akt 2)
 - **Körperliche Veränderungen**: Spiritualität +6, Zauberrettungs-SG +1, Vorteil bei Rettungswürfen auf Intelligenz, Geübt: Religion, Würfe auf Arkane Kunde +2
 - **Erhaltene Fähigkeiten**: Hexerei
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Stirn des Weisen, Stroh-Hexereipuppe, Schwarzes Stirnband
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger des Weisen, Strohzauber-Amulett, Schwarzes Stirnband
 
 ## Sequenz 6 — Professor der Schriftrollen
 
@@ -52,7 +52,7 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Ludd (Akt 3), Gewitter-Sue (Akt 3)
 - **Körperliche Veränderungen**: Spiritualität +6, Intelligenz +1, Vorteil bei Würfen auf Geschichte, Geübt: Geschichte, Würfe auf Arkane Kunde +2
 - **Erhaltene Fähigkeiten**: Schriftrolle verfassen, Hexerei, Schriftrolle zerstören
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Frost-Schriftrollenköcher, Schreiberhandschuhe, Abgetragene Professorenrobe
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Frost-Anhänger, Schreiberhandschuhe, Abgetragene Professorenrobe
 
 ## Sequenz 5 — Sterndeuter
 
@@ -63,7 +63,7 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wasserelementar (Akt 3), Tomboldt der Bleiche (Akt 3)
 - **Körperliche Veränderungen**: Spiritualität +6, Zauberrettungs-SG +1, Dunkelsicht 12 m, Geübt: Motiv erkennen, Vorteil bei Würfen auf Wahrnehmung, Schwäche: Nachteil bei Rettungswürfen auf Charisma
 - **Erhaltene Fähigkeiten**: Sternbilder, Sternenfall, Sternenlichtkäfig, Hexerei
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sternbild-Astrolabium, Streitkolben des gefallenen Sterns, Sternbild-Umhang
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sternvermessungs-Anhänger, Streitkolben des gefallenen Sterns, Sternbild-Umhang
 
 ## Sequenz 4 — Okkultist
 
@@ -85,4 +85,4 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Luft-Myrmidone (Akt 3), Stahlwächter-Titan (Akt 3)
 - **Körperliche Veränderungen**: Spiritualität +7, Zauberrettungs-SG +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Prophezeites Schicksal, Hellsicht, Sternenlichtsturm
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sonnenuhr des Schicksals, Kristallkrone des Hellsehers, Sternhaufen-Ring
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schicksalsanhänger, Kristallkrone des Hellsehers, Sternhaufen-Ring

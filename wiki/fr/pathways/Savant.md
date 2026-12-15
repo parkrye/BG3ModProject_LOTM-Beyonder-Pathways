@@ -19,7 +19,7 @@ Groupe: Fouineur de mystères · Savant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Lur Otan (Acte 1), Lur Fu (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +5, Avantage aux tests de Investigation, Avantage aux tests de Histoire, Maîtrise de l'histoire, Tests de Investigation +2, Faiblesse : Désavantage aux tests de Persuasion
 - **Capacités obtenues**: Mémoire du Savant, Pièces, Démontage, Fabriquer
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Trousse à outils portative, Carnet de recherche surchargé, Lunettes grossissantes en laiton
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Gants à outils, Pendentif du chercheur, Diadème de laiton
 
 ## Séquence 8 — Archéologue
 
@@ -30,7 +30,7 @@ Groupe: Fouineur de mystères · Savant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Danna (Acte 1), Alchimiste Argram (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +4, Limite de poids transportable ×1.25, Vision dans le noir 12 m, Maîtrise de la survie, Tests de Histoire +2
 - **Capacités obtenues**: Corps de l'Archéologue, Analyse structurelle
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bottes de fouilleur, Parchemin d'estampage ancien, Manteau d'expédition en cuir
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bottes de fouilleur, Pendentif au glyphe ancien, Manteau d'expédition en cuir
 
 ## Séquence 7 — Estimateur
 
@@ -41,7 +41,7 @@ Groupe: Fouineur de mystères · Savant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Grym (golem d'adamantine) (Acte 1), Tireur d'élite reconstitué (Acte 2), Destructeur apostat (Acte 2)
 - **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Action bonus +1, Avantage aux tests de Perspicacité, Maîtrise : Investigation, Tests de Investigation +2
 - **Capacités obtenues**: Amélioration : arme, Amélioration : armure
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Monocle de l'estimateur, Gants du graveur, Anneau-aiguille détecteur de défauts
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif de l'expert, Gants du graveur, Anneau-aiguille détecteur de défauts
 
 ## Séquence 6 — Artisan
 
@@ -63,7 +63,7 @@ Groupe: Fouineur de mystères · Savant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Rigg (Acte 3), Garde d'acier (Acte 3)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Intelligence +1, Avantage aux tests de Arcanes, Degré de difficulté des sorts +1, Maîtrise des Arcanes, Avantage aux tests de Perception
 - **Capacités obtenues**: Mécanique orbitale, Atelier : Astronome, Récupérer, Mode de comportement, Recharge
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Astrolabe en laiton, Gantelet à chaîne de rappel, Manteau des constellations
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif céleste, Gantelet à chaîne de rappel, Manteau des constellations
 
 ## Séquence 4 — Alchimiste
 
@@ -74,7 +74,7 @@ Groupe: Fouineur de mystères · Savant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Dominica Arsetz (Acte 3), Feloguard Sigurd (Acte 3)
 - **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Actions +1, Résistance aux dégâts de feu, Résistance aux dégâts d'acide, Maîtrise de la nature, Tests de Arcanes +2
 - **Capacités obtenues**: Atelier alchimique : insuffler la vie, Ordre de surcharge, Réparation de précision
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Flasque d'anima, Anneau à bobine de cuivre surchauffée, Cotte d'écailles d'argent
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif d'animation, Anneau à bobine de cuivre surchauffée, Cotte d'écailles d'argent
 
 ## Séquence 3 — Érudit des arcanes
 
@@ -85,4 +85,4 @@ Groupe: Fouineur de mystères · Savant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Myrmidon de l'eau (Acte 3), Consul de fer Moosk (Acte 3)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Entretien parfait, Arme secrète, Effondrement structurel
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Codex secret scellé, Arbalète d'arsenal caché, Anneau du diapason parfait
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Collier aux sept serrures, Arbalète d'arsenal caché, Anneau du diapason parfait

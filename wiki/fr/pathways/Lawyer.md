@@ -19,7 +19,7 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Lur Jox (Acte 1), Garde de pierre Kur (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +5, Avantage aux tests de Persuasion, Initiative +1, Maîtrise de la persuasion, Avantage aux tests de Perspicacité, Faiblesse : Désavantage aux tests de Athlétisme
 - **Capacités obtenues**: Faille dans l'ordre, Objection, Réfutation
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Plume chercheuse de failles, Épingle de cravate à langue d'argent, Anneau de plaidoirie
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif de la faille, Épingle de cravate à langue d'argent, Anneau de plaidoirie
 
 ## Séquence 8 — Barbare
 
@@ -30,7 +30,7 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Nere (Tyran) (Acte 1), Novice Grumm (Acte 1), Sergent Thrinn (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +4, Force +1, Avantage aux tests de Intimidation, Maîtrise de l'athlétisme, Tests de Intimidation +2
 - **Capacités obtenues**: Résilience barbare, Corps sauvage
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Main de la peur, Collier de crocs, Bandeau rugissant
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau de la main de terreur, Collier de crocs, Bandeau rugissant
 
 ## Séquence 7 — Corrupteur
 
@@ -41,7 +41,7 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Âme-en-peine (Acte 2), Vengeur justicier (Acte 2)
 - **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Charisme +1, Avantage aux tests de Supercherie, Maîtrise de la supercherie, Tests de Persuasion +2
 - **Capacités obtenues**: Pot-de-vin : affaiblissement, Pot-de-vin : charme, Pot-de-vin : arrogance, Pot-de-vin : lien
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pièce dorée, Registre des pots-de-vin, Gants de velours
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau à la pièce dorée, Collier de corruption, Gants de velours
 
 ## Séquence 6 — Baron de la Corruption
 
@@ -63,7 +63,7 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Cambion vengeur (Acte 3), Garde d'acier (Acte 3)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Initiative +2, Maîtrise des représentations, Tests de Supercherie +2
 - **Capacités obtenues**: Leçon de désordre, Majesté, Obéissance, Changement de règle : exposition
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bâton du désordre, Manteau de majesté, Règlement amendé
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bâton du désordre, Manteau de majesté, Pendentif de l'amendement
 
 ## Séquence 4 — Comte déchu
 
@@ -74,7 +74,7 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Cambion vengeur (Acte 3), Poing de Baine Gudrun (Acte 3)
 - **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Actions +1, Résistance aux dégâts nécrotiques, Maîtrise de l'histoire, Tests de Intimidation +2
 - **Capacités obtenues**: Exploiter, Amplifier, Fausser la mesure
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Blason du comte déchu, Gants de largesse, Monocle de mesure
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif du comte déchu, Gants de largesse, Diadème de la mesure
 
 ## Séquence 3 — Mage frénétique
 
@@ -85,4 +85,4 @@ Groupe: Avocat · Arbitre
 - **Caractéristique de Beyonder (Beyonders fixes)**: Gortash (Seigneur de la tyrannie) (Acte 3), Fossoyeur Karcen (Acte 3), Gantelet noir Uva (Acte 3)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Frénésie, Inversion des règles, Verdict des Déchus
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Tambour de frénésie, Fétiche du verdict déchu, Peau du chaman
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Amulette de frénésie, Anneau du verdict déchu, Peau du chaman

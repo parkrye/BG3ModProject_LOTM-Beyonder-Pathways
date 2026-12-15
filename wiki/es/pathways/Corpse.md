@@ -19,7 +19,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Araña de fase (Acto 1), Araña de fase (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Resistencia al daño Necrótico, Ventaja en pruebas de Medicina, Competencia en Medicina, Ventaja en pruebas de Religión, Debilidad: Desventaja en pruebas de Persuasión
 - **Habilidades obtenidas**: Aura de cadáver, Cadáveres y almas, Frío sepulcral, Recolección de cadáveres
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Guantes con hedor a cadáver, Moneda helada de tumba, Aguja de hueso
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Guantes con hedor a cadáver, Anillo de moneda funeraria, Collar de aguja de hueso
 
 ## Secuencia 8 — Sepulturero
 
@@ -30,7 +30,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Matriarca araña de fase (Acto 1), Cazador gnoll (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Resistente al daño de frío, Capacidad de carga ×1.25, Competencia en Religión, Ventaja en pruebas de Perspicacia
 - **Habilidades obtenidas**: Ojo de la Muerte, Sepultura, Guadaña de la Muerte, Comunión espiritual
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Clavo de ataúd manchado de tierra, Fragmento de epitafio desgastado, Campanilla del doliente
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de clavo de ataúd terroso, Colgante de fragmento de lápida, Anillo del doliente
 
 ## Secuencia 7 — Médium Espiritual
 
@@ -41,7 +41,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Destructor apóstata (Acto 2), Carne (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Pruebas de Religión +4, Visión en la oscuridad 12 m, Competencia en Perspicacia
 - **Habilidades obtenidas**: Informante espectral, Espíritu vengativo adherido, Maldición del espíritu vengativo, Llamar al espíritu vengativo
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Máscara del crepúsculo, Velo de sesión espiritista, Muñeco del rencor
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del crepúsculo, Capucha de sesión espiritista, Anillo del espectro vengativo
 
 ## Secuencia 6 — Mentor de los Muertos
 
@@ -52,7 +52,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Chambelán del palacio de Cazador (Acto 3), Balthazar (nigromante) (Acto 2), Calavera de Bhaal Unna (Acto 3), Puño "Tirofijo" Mibbs (Acto 3), Puño Ernestus (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Sabiduría +1, Ventaja en salvaciones de Sabiduría, Competencia en Conocimiento arcano, Ventaja en pruebas de Intimidación
 - **Habilidades obtenidas**: Alzar a los muertos, Invocar cadáver, Palabras de los muertos
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Farol guía de almas, Lengua de los muertos, Guja del pastor de muertos
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del guía, Anillo de la lengua del muerto, Guja del pastor de muertos
 
 ## Secuencia 5 — Guardián del Umbral
 
@@ -63,7 +63,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Mystic Carrion (Nigromante) (Acto 3), Ketheric Thorm (Elegido de Myrkul) (Acto 2), Avery Sonshal (Acto 3), Arpista Blaird (Acto 3), Puño Aguta (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +5, Acción adicional +1, Inmune a Asustado, CD de salvación de conjuros +1, Competencia en Percepción, Ventaja en pruebas de Percepción
 - **Habilidades obtenidas**: Puerta del Inframundo, Abrir el Inframundo, Enredaderas del Inframundo, Retirar a los muertos, Ejército de muertos vivientes
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Llave de la Puerta del Inframundo, Brazalete de enredadera del Inframundo, Placas de cerrojo
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar de llave del inframundo, Brazalete de enredadera del Inframundo, Placas de cerrojo
 
 ## Secuencia 4 — Imperecedero
 
@@ -85,4 +85,4 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Reklan (Acto 3), Lo que Guarda (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +9, Espiritualidad +6, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Mirada de la muerte, Tormenta crepuscular, Travesía por el Inframundo
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Remo del Río de los Muertos, Farol de barca del crepúsculo, Ojo que vio la muerte
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Remo del Río de los Muertos, Collar del crepúsculo, Anillo que vio la muerte

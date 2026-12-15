@@ -19,7 +19,7 @@ Groupe: Criminel · Prisonnier
 - **Caractéristique de Beyonder (Beyonders fixes)**: Morgya (Acte 1), Ancien Brithvar (Acte 1)
 - **Changements corporels**: Maximum de points de vie +5, Spiritualité +4, Avantage aux jets de sauvegarde de Constitution, Immunisé : Entravé, Dégâts à mains nues + mod. de FOR/CON, Maîtrise d'Escamotage, Avantage aux tests de Supercherie, Faiblesse : Initiative -2
 - **Capacités obtenues**: Corps inhumain, Prix du désir, Endurance, Résistance aux artefacts scellés, Délié, Auto-entrave
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau d'entrave rouillé, Clé de cellule, Couverture du prisonnier
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau d'entrave rouillé, Collier à clé de cellule, Cape en loques du prisonnier
 
 ## Séquence 8 — Aliéné
 
@@ -30,7 +30,7 @@ Groupe: Criminel · Prisonnier
 - **Caractéristique de Beyonder (Beyonders fixes)**: Croc de Yeenoghu gnoll (Acte 1), Chasseur gnoll (Acte 1)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +3, Constitution +1, Résistance aux dégâts psychiques, Maîtrise : Intimidation, Avantage aux tests de Athlétisme
 - **Capacités obtenues**: Frénésie, Contagion de folie, Explosion de folie
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Miroir à main fêlé, Sangle de camisole de force, Cloche de l'asile
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif au miroir fêlé, Gants à sangles de camisole, Anneau de l'asile
 
 ## Séquence 7 — Loup-garou
 
@@ -41,7 +41,7 @@ Groupe: Criminel · Prisonnier
 - **Caractéristique de Beyonder (Beyonders fixes)**: Tireur d'élite reconstitué (Acte 2), Duelliste reconstitué (Acte 2)
 - **Changements corporels**: Maximum de points de vie +8, Spiritualité +4, Force +1, Distance de saut ×1.5, Vision dans le noir 12 m, Maîtrise de la survie, Avantage aux tests de Perception
 - **Capacités obtenues**: Sauvagerie, Transformation en loup, Convertir en serviteur
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pointe à trois arêtes, Collier de crocs de loup, Gants à glandes venimeuses
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau trigone, Collier de crocs de loup, Gants à glandes venimeuses
 
 ## Séquence 6 — Zombie
 
@@ -52,7 +52,7 @@ Groupe: Criminel · Prisonnier
 - **Caractéristique de Beyonder (Beyonders fixes)**: Poing Jagic (Acte 3), Poing Serrik (Acte 3)
 - **Changements corporels**: Maximum de points de vie +9, Spiritualité +4, Résistance aux dégâts de poison, Résistance aux dégâts nécrotiques, Maîtrise de la religion, Avantage aux tests de Intimidation
 - **Capacités obtenues**: Corps impérissable, Corruption, Frisson de mort, Relever un cadavre, Enfouissement
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Linceul funéraire, Main de cadavre, Cœur recousu
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Linceul funéraire, Gants de main de cadavre, Cœur recousu
 
 ## Séquence 5 — Spectre
 
@@ -63,7 +63,7 @@ Groupe: Criminel · Prisonnier
 - **Caractéristique de Beyonder (Beyonders fixes)**: Poing Corlos (Acte 3), Invocateur de Bhaal Grimlark (Acte 3)
 - **Changements corporels**: Maximum de points de vie +10, Spiritualité +4, Action bonus +1, Résistance aux dégâts de froid, Résistance aux dégâts physiques, Maîtrise de la discrétion, Avantage aux tests de Discrétion
 - **Capacités obtenues**: Ressentiment, Clignement du spectre, Possession, Hurlement du spectre
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lanterne du spectre, Éclat de miroir noir, Faucille des rancunes
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif du revenant, Anneau au miroir noir, Faucille des rancunes
 
 ## Séquence 4 — Marionnette
 
@@ -74,7 +74,7 @@ Groupe: Criminel · Prisonnier
 - **Caractéristique de Beyonder (Beyonders fixes)**: Zombie (Acte 3), Poing de Baine Polandulus (Acte 3)
 - **Changements corporels**: Maximum de points de vie +12, Spiritualité +4, Actions +1, Immunisé : Charmé, Constitution +1, Maîtrise des Arcanes, Avantage aux tests de Investigation
 - **Capacités obtenues**: Malédiction d'automutilation, Insensibilité, Pantinisation, Malédiction de la source, Manipulation d'objets
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bobine de fils de pantin, Clou maudit, Masque de pantin en bois
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Gants à fils de marionnette, Clou maudit, Masque de pantin en bois
 
 ## Séquence 3 — Disciple du Silence
 
@@ -85,4 +85,4 @@ Groupe: Criminel · Prisonnier
 - **Caractéristique de Beyonder (Beyonders fixes)**: Zombie (Acte 3), Gantelet noir Tamia Holzt (Acte 3)
 - **Changements corporels**: Maximum de points de vie +15, Spiritualité +5, Avantage aux jets de sauvegarde de Sagesse, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Malédiction de mutation, Malédiction de la source : silence, Parole maudite
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Sceau du silence, Fiole de fluide mutagène, Hache à barreaux de prison
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Chevalière du silence, Pendentif de mutation, Hache à barreaux de prison

@@ -19,7 +19,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Phase Spider (Act 1), Phase Spider (Act 1)
 - **Body changes**: Maximum Hit Points +3, Spirituality +5, Resistance to Necrotic damage, Advantage on Medicine checks, Medicine Proficiency, Advantage on Religion checks, Weakness: Disadvantage on Persuasion checks
 - **Abilities gained**: Corpse Aura, Corpses and Souls, Grave Chill, Corpse Collection
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Corpse-Reeking Gloves, Grave-Chilled Coin, Bone Needle
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Corpse-Reeking Gloves, Grave Coin Ring, Bone Needle Necklace
 
 ## Sequence 8 — Gravedigger
 
@@ -30,7 +30,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Phase Spider Matriarch (Act 1), Gnoll Hunter (Act 1)
 - **Body changes**: Maximum Hit Points +4, Spirituality +4, Resistant to Cold Damage, Carrying capacity ×1.25, Religion Proficiency, Advantage on Insight checks
 - **Abilities gained**: Eye of Death, Burial, Scythe of Death, Spirit Communion
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Soiled Coffin Nail, Worn Epitaph Fragment, Mourner's Bell
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Grave-Soiled Coffin Nail Ring, Gravestone Shard Pendant, Mourner's Ring
 
 ## Sequence 7 — Spirit Medium
 
@@ -41,7 +41,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Apostate Destroyer (Act 2), Flesh (Act 2)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Religion checks +4, Darkvision 12m, Insight Proficiency
 - **Abilities gained**: Spirit Informant, Attach Vengeful Spirit, Vengeful Spirit's Curse, Call Vengeful Spirit
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Twilight Mask, Séance Veil, Grudge Doll
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Twilight Pendant, Séance Hood, Ring of the Vengeful Ghost
 
 ## Sequence 6 — Spirit Guide
 
@@ -52,7 +52,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Chamberlain of Cazador's Palace (Act 3), Balthazar (Necromancer) (Act 2), Death's Head of Bhaal Unna (Act 3), Fist 'Deadeye' Mibbs (Act 3), Fist Ernestus (Act 3)
 - **Body changes**: Maximum Hit Points +5, Spirituality +5, Wisdom +1, Advantage on Wisdom saves, Arcana Proficiency, Advantage on Intimidation checks
 - **Abilities gained**: Raise the Dead, Summon Corpse, Words of the Dead
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Soul Guiding Lantern, Tongue of the Dead, Glaive of the Dead Shepherd
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Pendant of Guidance, Dead Man's Tongue Ring, Glaive of the Dead Shepherd
 
 ## Sequence 5 — Gatekeeper
 
@@ -63,7 +63,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Mystic Carrion (Necromancer) (Act 3), Ketheric Thorm (Chosen of Myrkul) (Act 2), Avery Sonshal (Act 3), Harper Blaird (Act 3), Fist Aguta (Act 3)
 - **Body changes**: Maximum Hit Points +6, Spirituality +5, Bonus Action +1, Immune to Frightened, Spell Save DC +1, Perception Proficiency, Advantage on Perception checks
 - **Abilities gained**: Gate of the Underworld, Open the Underworld, Underworld Vines, Recall the Dead, Undead Army
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Underworld Gate Key, Underworld Vine Bracelet, Door-Bolt Plate
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Underworld Key Necklace, Underworld Vine Bracelet, Door-Bolt Plate
 
 ## Sequence 4 — Undying
 
@@ -85,4 +85,4 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Beyonder Characteristic from (fixed Beyonders)**: Reklan (Act 3), That Which Guards (Act 3)
 - **Body changes**: Maximum Hit Points +9, Spirituality +6, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Gaze of Death, Twilight Storm, Underworld Voyage
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Oar of the River of the Dead, Twilight Boat Lamp, Eye That Saw Death
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Oar of the River of the Dead, Necklace of Twilight, Ring That Saw Death

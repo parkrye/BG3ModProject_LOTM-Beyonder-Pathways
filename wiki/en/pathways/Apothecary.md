@@ -30,7 +30,7 @@ Group: Planter · Apothecary
 - **Beyonder Characteristic from (fixed Beyonders)**: Mask of Servitude (Act 1), Wood Woad (Act 1)
 - **Body changes**: Maximum Hit Points +4, Spirituality +4, Advantage on Animal Handling checks, Darkvision 12m, Animal Handling Proficiency, Animal Handling checks +2
 - **Abilities gained**: Tamer's Command, Tame Beast
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Bone Whistle, Wolf Hide Boots, Bite-Marked Leather Gloves
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Bone Whistle Necklace, Wolf Hide Boots, Bite-Marked Leather Gloves
 
 ## Sequence 7 — Vampire
 
@@ -52,7 +52,7 @@ Group: Planter · Apothecary
 - **Beyonder Characteristic from (fixed Beyonders)**: Koll (Act 3), Fist Malayah (Act 3)
 - **Body changes**: Maximum Hit Points +5, Spirituality +5, Bonus Action +1, Spell Save DC +1, Arcana Proficiency, Medicine checks +2
 - **Abilities gained**: Potion Toss
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Potion Bandolier Leathers, Professor's Tinted Spectacles, Elixir Locket
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Potion Bandolier Leathers, Tinted-Glass Circlet, Elixir Locket
 
 ## Sequence 5 — Scarlet Scholar
 
@@ -63,7 +63,7 @@ Group: Planter · Apothecary
 - **Beyonder Characteristic from (fixed Beyonders)**: Mask of Vengeance (Act 3), Fist of Bane Zana Hade (Act 3)
 - **Body changes**: Maximum Hit Points +6, Spirituality +5, Resistance to Necrotic damage, Constitution +1, History Proficiency, Advantage on Arcana checks
 - **Abilities gained**: Life Blight, Veil of Darkness, Moonlight Body
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Crimson Leather Treatise, Moonlight Silk Cloak, Blood Chalice Ring
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Crimson Annotation Pendant, Moonlight Silk Cloak, Blood Chalice Ring
 
 ## Sequence 4 — Shaman King
 

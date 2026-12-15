@@ -19,7 +19,7 @@ Group: Criminal · Prisoner
 - **Beyonder Characteristic from (fixed Beyonders)**: Torgga (Act 1), Karad (Act 1)
 - **Body changes**: Maximum Hit Points +4, Spirituality +4, Advantage on Deception checks, Advantage on Stealth Checks, Sleight of Hand Proficiency, Stealth checks +2, Weakness: Disadvantage on Wisdom saves
 - **Abilities gained**: Criminal Instinct, Weapon Mastery, Threaten
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sleeve Shiv, Back Alley Hood, Studded Knuckle Duster
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sleeve Shiv, Back-Alley Cloak, Studded Knuckle Duster
 
 ## Sequence 8 — Unwinged Angel
 
@@ -52,7 +52,7 @@ Group: Criminal · Prisoner
 - **Beyonder Characteristic from (fixed Beyonders)**: Blunt Skuncher (Act 3), Death's Head of Bhaal Blythe (Act 3)
 - **Body changes**: Maximum Hit Points +7, Spirituality +4, Resistant to Fire Damage, Strength +1, Darkvision 18 m, Arcana Proficiency, Intimidation checks +2
 - **Abilities gained**: Hellfire, Abyssal Darkness, Filthy Tongue: Slow, Devil Form
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hellfire Horns, Abyssal Eyeball, Demon Hide Armour
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hellfire Horns, Abyssal Eye Ring, Demon Hide Armour
 
 ## Sequence 5 — Desire Apostle
 
@@ -74,7 +74,7 @@ Group: Criminal · Prisoner
 - **Beyonder Characteristic from (fixed Beyonders)**: Sarevok Anchev (Chosen of Bhaal) (Act 3), Vengeful Cambion (Act 3), That Which Lurks (Act 3)
 - **Body changes**: Maximum Hit Points +10, Spirituality +4, Actions +1, Resistant to Poison Damage, Critical Hit range +1, Intimidation proficiency, Advantage on Insight checks
 - **Abilities gained**: Demon Flesh, Depravity, Domination, Abyssal Pollution
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Fiend's Axe, Blood-Filled Vial, Tyrant's Horned Crown
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Fiend's Axe, Blood Pendant, Tyrant's Horned Crown
 
 ## Sequence 3 — Blatherer
 

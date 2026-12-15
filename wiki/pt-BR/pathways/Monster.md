@@ -19,7 +19,7 @@ Grupo: Monstro
 - **Característica Beyonder de (Beyonders fixos)**: Brigão Brek (Ato 1), Goblin Devoto (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +1, Espiritualidade +10, Iniciativa +5, Vantagem em testes de Percepção, Proficiência em Percepção, Vantagem em testes de Intuição, Fraqueza: Desvantagem em salvaguardas de Força
 - **Habilidades obtidas**: Valor de Destino, Margem da Sorte, Sentir Presságios, Inspiração Anômala
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Bússola Rachada, Medalhão de Quatro Folhas, Anel de Pena de Corvo
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pêndulo do perigo, Medalhão de Quatro Folhas, Anel de Pena de Corvo
 
 ## Sequência 8 — Máquina
 
@@ -30,7 +30,7 @@ Grupo: Monstro
 - **Característica Beyonder de (Beyonders fixos)**: Minotauro (Ato 1), Minotauro (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +1, Espiritualidade +5, Ações +1, Classe de Armadura +1, Resistente a dano elétrico, Proficiência em Investigação, Vantagem em testes de Arcanismo
 - **Habilidades obtidas**: Precisão Robótica, Cálculo Preciso
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Ábaco de Latão, Monóculo de Engrenagem, Relógio de Bolso de Pêndulo
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Luvas-ábaco, Diadema de engrenagens, Pêndulo preciso
 
 ## Sequência 7 — Sortudo
 
@@ -41,7 +41,7 @@ Grupo: Monstro
 - **Característica Beyonder de (Beyonders fixos)**: Papai (Ato 2), Cachorrinho (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +6, Carisma +1, Todas as salvaguardas +1, Proficiência em Prestidigitação, Vantagem em testes de Persuasão
 - **Habilidades obtidas**: Serendipidade, Sorte Antecipada, Golpe de Sorte, Golpe de Sorte: Consumir Destino
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Dados da Probabilidade, Moeda de Prata com Duas Caras, Ferradura Invertida
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel do dado da probabilidade, Anel da moeda de duas caras, Botas de ferradura invertida
 
 ## Sequência 6 — Sacerdote da Calamidade
 
@@ -52,7 +52,7 @@ Grupo: Monstro
 - **Característica Beyonder de (Beyonders fixos)**: Funglesby (Ato 3), Punho Lochan (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +6, Ação bônus +1, CD para resistir magia +1, Proficiência em Religião, Vantagem em testes de Intimidação
 - **Habilidades obtidas**: Veredicto de Calamidade, Induzir Calamidade, Tempestade Mental
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Sino da Calamidade, Lente da Tempestade, Capa de Cacos de Espelho
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Colar do guizo funesto, Capuz da tempestade, Capa de Cacos de Espelho
 
 ## Sequência 5 — Vencedor
 
@@ -63,7 +63,7 @@ Grupo: Monstro
 - **Característica Beyonder de (Beyonders fixos)**: Punho Smithwynn (Ato 3), Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +6, Jogadas de ataque +1, Margem de Acerto crítico +1, Proficiência em Persuasão, Vantagem em testes de Preparo Físico
 - **Habilidades obtidas**: Fuga por um Triz, Distorção de Probabilidade, Distorção de Probabilidade: Automática, Partilhar Sorte
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Coroa de Louros Reluzente, Adaga Triunfal, Fio Dourado da Fortuna
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Coroa de Louros Reluzente, Adaga Triunfal, Luvas de fio de ouro
 
 ## Sequência 4 — Arcanista do Infortúnio
 
@@ -74,7 +74,7 @@ Grupo: Monstro
 - **Característica Beyonder de (Beyonders fixos)**: Katelyn Lerskin (Ato 3), Punho Curandeiro Phanellis (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +6, Carisma +1, Todas as salvaguardas +1, Proficiência em Arcanismo, Vantagem em testes de Manipulação
 - **Habilidades obtidas**: Cadeia de Infortúnios, Campo de Mau Agouro, Transferência de Infortúnio
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel de Prego de Caixão, Capa do Gato Preto, Boneco Bode Expiatório
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel de Prego de Caixão, Capa do Gato Preto, Amuleto de expiação
 
 ## Sequência 3 — Andarilho do Caos
 
@@ -85,4 +85,4 @@ Grupo: Monstro
 - **Característica Beyonder de (Beyonders fixos)**: Punho Ivarus (Ato 3), Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +7, CD para resistir magia +1, Interferência do Destino (Espiritualidade → Destino · sem ação), Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Reversão do Destino
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Dado Mutável, Ampulheta Invertida, Elmo Caleidoscópico
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel do dado mutável, Colar do refluxo, Elmo Caleidoscópico

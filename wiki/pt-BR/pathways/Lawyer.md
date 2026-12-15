@@ -19,7 +19,7 @@ Grupo: Advogado · Árbitro
 - **Característica Beyonder de (Beyonders fixos)**: Lur Jox (Ato 1), Guarda de Pedra Kur (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +5, Vantagem em testes de Persuasão, Iniciativa +1, Proficiência em Persuasão, Vantagem em testes de Intuição, Fraqueza: Desvantagem em testes de Preparo Físico
 - **Habilidades obtidas**: Brecha na Ordem, Objeção, Refutação
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pena Caçadora de Brechas, Prendedor de Gravata Língua de Prata, Anel da Alegação
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente da brecha, Prendedor de Gravata Língua de Prata, Anel da Alegação
 
 ## Sequência 8 — Bárbaro
 
@@ -30,7 +30,7 @@ Grupo: Advogado · Árbitro
 - **Característica Beyonder de (Beyonders fixos)**: Nere (Tirano) (Ato 1), Noviço Grumm (Ato 1), Sargento Thrinn (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +4, Força +1, Vantagem em testes de Intimidação, Proficiência em Preparo Físico, Testes de Intimidação +2
 - **Habilidades obtidas**: Resiliência Bárbara, Corpo Selvagem
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Mão do Medo, Colar de Presas, Faixa do Rugido
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel da mão do terror, Colar de Presas, Faixa do Rugido
 
 ## Sequência 7 — Subornador
 
@@ -41,7 +41,7 @@ Grupo: Advogado · Árbitro
 - **Característica Beyonder de (Beyonders fixos)**: Espectro (Ato 2), Vingador Justicar (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Carisma +1, Vantagem em testes de Manipulação, Proficiência em Manipulação, Testes de Persuasão +2
 - **Habilidades obtidas**: Suborno: Enfraquecer, Suborno: Encantar, Suborno: Arrogância, Suborno: Vínculo
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Moeda Dourada, Livro-Caixa de Propinas, Luvas de Veludo
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel de moeda dourada, Colar do suborno, Luvas de Veludo
 
 ## Sequência 6 — Barão da Corrupção
 
@@ -63,7 +63,7 @@ Grupo: Advogado · Árbitro
 - **Característica Beyonder de (Beyonders fixos)**: Cambion Vingativo (Ato 3), Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Iniciativa +2, Proficiência em Apresentação, Testes de Manipulação +2
 - **Habilidades obtidas**: Lição de Desordem, Majestade, Obediência, Mudança de Regra: Exposição
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Batuta da Desordem, Manto da Majestade, Regulamento Emendado
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Batuta da Desordem, Manto da Majestade, Pingente da emenda
 
 ## Sequência 4 — Conde Decaído
 
@@ -74,7 +74,7 @@ Grupo: Advogado · Árbitro
 - **Característica Beyonder de (Beyonders fixos)**: Cambion Vingativo (Ato 3), Punho de Bane Gudrun (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Ações +1, Resistência a dano Necrótico, Proficiência em História, Testes de Intimidação +2
 - **Habilidades obtidas**: Explorar, Amplificar, Distorcer Medida
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Brasão do Conde Caído, Luvas da Concessão, Monóculo de Medição
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente do conde caído, Luvas da Concessão, Diadema da medida
 
 ## Sequência 3 — Arcanista Frenético
 
@@ -85,4 +85,4 @@ Grupo: Advogado · Árbitro
 - **Característica Beyonder de (Beyonders fixos)**: Gortash (Senhor da Tirania) (Ato 3), Coveiro Karcen (Ato 3), Manopla Negra Uva (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Frenesi, Inversão de Regras, Veredito dos Caídos
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Tambor do Frenesi, Fetiche do Veredito Decaído, Pelego do Xamã
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Amuleto do frenesi, Anel do veredito caído, Pelego do Xamã

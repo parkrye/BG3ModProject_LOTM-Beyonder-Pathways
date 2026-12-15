@@ -19,7 +19,7 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Ancient Mud Mephit (Act 1), Demir (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +5, Advantage on Stealth Checks, Movement speed +1.5 m, Half fall damage, Stealth Proficiency, Advantage on Acrobatics checks, Weakness: Disadvantage on Constitution saves
 - **Abilities gained**: Bodily Transformation, Lethal Strike
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Shadow Scarf, Needle Dagger, Silent Soles
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Shadow-Steeped Cloak, Needle Dagger, Silent Boots
 
 ## Sequence 8 — Instigator
 
@@ -30,7 +30,7 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Auntie Ethel (Act 1), Mask of Terror (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +4, Dexterity +1, Advantage on Persuasion checks, Advantage on Deception checks, Persuasion Proficiency, Deception checks +2
 - **Abilities gained**: Fatal Charm, Instigate
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Slow Whip, Honeyed Locket, False Oath Ring
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Slow Whip Ring, Honeyed Locket, False Oath Ring
 
 ## Sequence 7 — Witch
 
@@ -41,7 +41,7 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Auntie Ethel (Hag) (Act 1), Shadow-Cursed Shambling Mound (Act 2), Justiciar Avenger (Act 2)
 - **Body changes**: Maximum Hit Points +3, Spirituality +5, Bonus Action +1, Resistant to Cold Damage, Jump distance ×1.5, Arcana Proficiency, Persuasion checks +2
 - **Abilities gained**: Mirror Substitute, Black Flame, Witch's Invisibility, Voodoo Doll, Whisper of Temptation, Frost Breath
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Flame Candle, Poppet Maker's Gloves, Frost Veil
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Flame Necklace, Poppet Maker's Gloves, Frost Hood
 
 ## Sequence 6 — Demoness of Pleasure
 
@@ -52,7 +52,7 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Fidelian Hyrald (Act 3), Strangler Luke (Act 3)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Charisma +1, Performance Proficiency, Persuasion checks +2
 - **Abilities gained**: Kiss of Pleasure, Lure of Revelry, Spin Web, Cocoon, Invisible Threads
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Fan of Revelry, Spider Velvet Gloves, Cocoon Silk Gown
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Pendant of Revelry, Spider Velvet Gloves, Cocoon Silk Gown
 
 ## Sequence 5 — Demoness of Affliction
 
@@ -63,7 +63,7 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Meztli (Bhaalist) (Act 3), Invoker of Bhaal Horriss (Act 3), Invoker of Bhaal Ellice (Act 3), Fist Nephel (Act 3)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Resistant to Poison Damage, Spell Save DC +1, Intimidation proficiency, Advantage on Intimidation checks
 - **Abilities gained**: Curse of Agony, Plague, Mirror World
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Thorn Corset, Plague Ring, Cracked Vanity Mirror
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Thorn Corset, Plague Ring, Mirror Pendant of Agony
 
 ## Sequence 4 — Demoness of Despair
 
@@ -74,7 +74,7 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Zombie (Act 3), That Which Watches (Act 3)
 - **Body changes**: Maximum Hit Points +5, Spirituality +5, Actions +1, Immune to Charmed, Initiative +2, Insight Proficiency, Deception checks +2
 - **Abilities gained**: Spread Despair, Germ Coating
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Veil of Despair, Plague Mist Censer, Teardrop Dagger
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Hood of Despair, Plague Mist Censer, Teardrop Dagger
 
 ## Sequence 3 — Demoness of Unaging
 
@@ -85,4 +85,4 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Zombie (Act 3), Farslayer of Bhaal Ghislev (Act 3)
 - **Body changes**: Maximum Hit Points +6, Spirituality +6, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Petrification, Semi-Immortality, Witch's Charm
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Ageless Mirror, Petrifying Gaze Circlet, Ice Rose Ring
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Ageless Mirror Pendant, Petrifying Gaze Circlet, Ice Rose Ring

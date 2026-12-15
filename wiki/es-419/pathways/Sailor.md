@@ -19,7 +19,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Lur Xanta (Acto 1), Mephit de magma (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Velocidad de movimiento +1.5 m, Ventaja en pruebas de Atletismo, Capacidad de carga ×1.25, Competencia en Atletismo, Pruebas de Atletismo +2, Debilidad: Desventaja en salvaciones de Sabiduría
 - **Habilidades obtenidas**: Equilibrio a bordo, Piel escamosa, Fuerza de marinero
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Brazalete de cuerda salada, Botas de cubierta mojada, Caracola de saloma
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de cuerda salada, Botas de cubierta mojada, Collar de caracola marinera
 
 ## Secuencia 8 — Pueblo de la Ira
 
@@ -30,7 +30,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Mephit de magma (Acto 1), Mephit de magma (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +3, Fuerza +1, Competencia en Intimidación, Ventaja en pruebas de Intimidación
 - **Habilidades obtenidas**: Golpe de cólera, Cólera
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Nudilleras de la cólera, Arete de la tormenta, Cantimplora de agua salada
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Nudilleras de la cólera, Anillo de hueso del vendaval, Colgante de agua salada
 
 ## Secuencia 7 — Navegante
 
@@ -41,7 +41,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Zombi mayor (Acto 2), Duelista reconstituido (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +4, Resistente al daño de relámpago, Resistente al daño de frío, Competencia en Supervivencia, Ventaja en pruebas de Percepción
 - **Habilidades obtenidas**: Armas de agua y viento, Látigo de agua, Viento de cola
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Rugido del dios del trueno, Sextante del navegante, Alfanje de la marea
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Rugido del dios del trueno, Colgante del navegante, Alfanje de la marea
 
 ## Secuencia 6 — Bendecido por el Viento
 
@@ -52,7 +52,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Fideliano Uttermask (Acto 3), Puño Equidna (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +7, Espiritualidad +4, Acción adicional +1, Distancia de salto ×1.5, Resistencia al daño de trueno, Competencia en Acrobacias, Ventaja en pruebas de Acrobacias
 - **Habilidades obtenidas**: Cojín de aire, Cabalgar el viento, Hoja de viento, Ráfaga
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Capa de campanillas de viento, Pluma de petrel de tormenta, Chaleco de lona de vela
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Capa de campanillas de viento, Gorro de pluma de ave de tormenta, Chaleco de lona de vela
 
 ## Secuencia 5 — Cantor del Océano
 
@@ -74,7 +74,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Elemental de aire (Acto 3), Manip Nestor (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +10, Espiritualidad +4, Acciones +1, CD de salvación de conjuros +1, Competencia en Naturaleza, Pruebas de Intimidación +2
 - **Habilidades obtenidas**: Invocar tormenta, Maremoto, Terremoto, Erupción de lava
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Ídolo de la tormenta, Tridente del maremoto, Túnica de vela de naufragio
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del ídolo de la tormenta, Tridente del maremoto, Túnica de vela de naufragio
 
 ## Secuencia 3 — Rey del Mar
 
@@ -85,4 +85,4 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Característica de Beyonder de (Beyonders fijos)**: Mirmidón de agua (Acto 3), Guantelete negro Indora Ralston (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +12, Espiritualidad +5, Categoría de peso +1 (más difícil de empujar), Fuerza +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Bosque de relámpagos, Huracán, Estampido sónico
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corona de las mareas, Ancla abisal, Ojo alcanzado por el rayo
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corona de las mareas, Ancla abisal, Anillo de ojo de rayo

@@ -19,7 +19,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Za'krug (capitaine des pillards gobelins) (Acte 1), Pisteur Slice (Acte 1), Gobelin Œil-perçant (Acte 1)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +4, Avantage aux tests de Athlétisme, Limite de poids transportable ×1.5, Maîtrise de l'athlétisme, Tests de Athlétisme +2, Faiblesse : Désavantage aux tests de Arcanes, Désavantage aux jets de sauvegarde de Intelligence
 - **Capacités obtenues**: Maîtrise du combat, Reprendre son souffle
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bandages imbibés de sang, Pierre à aiguiser usée, Heaume du vétéran
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bandages imbibés de sang, Anneau de pierre à aiguiser, Heaume du vétéran
 
 ## Séquence 8 — Pugiliste
 
@@ -30,7 +30,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Corsaire Greymon (duergar) (Acte 1), Morghal (Acte 1), Minotaure (Acte 1)
 - **Changements corporels**: Maximum de points de vie +8, Spiritualité +3, Force +1, Distance de saut ×1.25, Maîtrise des acrobaties, Tests de Athlétisme +2
 - **Capacités obtenues**: Saisir et projeter, Déluge de coups
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Preuve de gloire, Poings de fer, Écharpe du champion de l'arène
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Preuve de gloire, Poings de fer, Collier du champion de l'arène
 
 ## Séquence 7 — Maître d'armes
 
@@ -41,7 +41,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Duelliste reconstitué (Acte 2), Arcaniste reconstitué (Acte 2)
 - **Changements corporels**: Maximum de points de vie +9, Spiritualité +4, Action bonus +1, Classe d'armure +1, Maîtrise d'Escamotage, Avantage aux tests de Intimidation
 - **Capacités obtenues**: Balayage, Libération de l'arme, Flux du combat
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Fourreau aux cent lames, Épée à deux mains de balayage, Cape du duelliste
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau aux cent fourreaux, Épée à deux mains de balayage, Cape du duelliste
 
 ## Séquence 6 — Paladin de l'Aube
 
@@ -52,7 +52,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Guetteur Fredrichk (Acte 3), Poing Brottor (Acte 3)
 - **Changements corporels**: Maximum de points de vie +10, Spiritualité +4, Résistance aux dégâts radiants, Constitution +1, Maîtrise de la religion, Avantage aux tests de Persuasion
 - **Capacités obtenues**: Tempête de lumière, Aube, Armure de l'aube
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Armure d'écailles de l'aube, Garde imprégnée d'aube, Heaume du lever du jour
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Armure d'écailles de l'aube, Anneau de l'aube, Heaume du lever du jour
 
 ## Séquence 5 — Gardien
 
@@ -74,7 +74,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Pillard vétéran Ly'iss (Acte 3), Poing Jara (Acte 3)
 - **Changements corporels**: Maximum de points de vie +15, Spiritualité +4, Avantage aux jets de sauvegarde de Sagesse, Immunisé : Effrayé, Maîtrise : Investigation, Tests de Perception +2
 - **Capacités obtenues**: Œil du Chasseur de démons, Enchanter l'arme, Repérer la faiblesse, Préparer un remède, Doppelganger, Forme mythique : géant
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Clou d'argent tueur de démons, Ceinture de sang de géant, Cartouchière du chasseur
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau au clou d'argent, Collier de sang de géant, Cape du chasseur de démons
 
 ## Séquence 3 — Chevalier d'argent
 

@@ -19,7 +19,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Olodan (Acto 1), Pinta (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +5, Visión en la oscuridad 18 m, Ventaja en pruebas de Percepción, Inmune a Dormir, Competencia en Percepción, Pruebas de Percepción +2, Debilidad: Vulnerabilidad al daño de Radiante
 - **Habilidades obtenidas**: Insomnio, Sentidos nocturnos, Ojos de la noche, Vigilia, Gracia de la noche
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Vela que solo arde de noche, Párpado que no se cierra, Guantes del ocaso
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar de llama nocturna, Anillo del insomnio, Guantes del ocaso
 
 ## Secuencia 8 — Poeta de Medianoche
 
@@ -30,7 +30,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Mephit de magma (Acto 1), Mephit de magma (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Carisma +1, Ventaja en pruebas de Interpretación, Competencia en Interpretación, Pruebas de Interpretación +2
 - **Habilidades obtenidas**: Poema de medianoche: miedo, Poema de medianoche: reposo, Poema de medianoche: sueño
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cabello sereno, Plumín de medianoche, Cascabel de nana
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de cabello apacible, Anillo de medianoche, Collar del cascabel de cuna
 
 ## Secuencia 7 — Pesadilla
 
@@ -41,7 +41,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Vengador justiciero (Acto 2), Cazador de almas justiciero (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Acción adicional +1, Ventaja en las pruebas de Sigilo, Resistente al daño psíquico, Competencia en Intimidación, Ventaja en pruebas de Perspicacia
 - **Habilidades obtenidas**: Cuerpo de pesadilla, Adormecer, Pesadilla, Telón de la noche
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Máscara del desvelado, Capa de hilo onírico, Pluma del sopor
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Máscara del desvelado, Capa de hilo onírico, Anillo de pluma de búho
 
 ## Secuencia 6 — Apaciguador de Almas
 
@@ -52,7 +52,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Fideliano Gloommask (Acto 3), Puño Okralope (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Resistencia al daño Necrótico, Competencia en Religión, Ventaja en pruebas de Medicina
 - **Habilidades obtenidas**: Réquiem, Incitación del alma
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Campana de réquiem, Cuerdas sosegadoras, Cimitarra del durmiente
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar del réquiem, Anillo de cuerda de laúd, Cimitarra del durmiente
 
 ## Secuencia 5 — Chamán Espiritual
 
@@ -63,7 +63,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Garret Dortmell (Acto 3), Vigilante de Acero (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Ventaja en salvaciones de Sabiduría, CD de salvación de conjuros +1, Competencia en Conocimiento arcano, Ventaja en pruebas de Religión
 - **Habilidades obtenidas**: Llamar a un espíritu, Maldición del Chamán Espiritual, Exorcismo
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Tambor espiritual de cuero, Flauta de hueso que llama almas, Túnica del exorcista
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Amuleto del tambor de almas, Anillo de flauta de hueso, Túnica del exorcista
 
 ## Secuencia 4 — Vigilante Nocturno
 
@@ -74,7 +74,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Viconia (Sacerdotisa de Shar) (Acto 3), Puño de Perdición Hyrriet (Acto 3), Puño Moss (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Acciones +1, Iniciativa +2, Velocidad de movimiento +1.5 m, Competencia en Sigilo, Pruebas de Sigilo +2
 - **Habilidades obtenidas**: Noche eterna, Guardia nocturna, Cabello invisible, Mal agüero
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Farol de patrulla nocturna, Trenza negra, Capa de la noche interminable
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del vigía, Guantes de trenzas negras, Capa de la noche interminable
 
 ## Secuencia 3 — Obispo del Horror
 
@@ -85,4 +85,4 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Merony (Acto 3), Cónsul de Hierro Chadd (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, Inmune a Asustado, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Oscuridad de la ruina, Aura de miedo, Parpadeo oscuro
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Mitra negra, Orbe de la oscuridad de la ruina, Zapatos de paso sombrío
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Mitra negra, Anillo del orbe de la ruina, Zapatos de paso sombrío

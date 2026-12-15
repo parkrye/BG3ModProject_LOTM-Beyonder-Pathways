@@ -19,7 +19,7 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Lur Otan (Akt 1), Lur Fu (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +5, Vorteil bei Würfen auf Nachforschungen, Vorteil bei Würfen auf Geschichte, Geübt: Geschichte, Würfe auf Nachforschungen +2, Schwäche: Nachteil bei Würfen auf Überzeugen
 - **Erhaltene Fähigkeiten**: Gedächtnis des Wissenden, Teile, Zerlegen, Herstellen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Werkzeugrolle, Vollgeschriebenes Forschungsheft, Messing-Vergrößerungsbrille
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Werkzeughandschuhe, Anhänger des Forschers, Messingreif
 
 ## Sequenz 8 — Archäologe
 
@@ -30,7 +30,7 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Danna (Akt 1), Alchemist Argram (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Tragekapazität ×1.25, Dunkelsicht 12 m, Geübt: Überleben, Würfe auf Geschichte +2
 - **Erhaltene Fähigkeiten**: Körper des Archäologen, Strukturanalyse
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Ausgräberstiefel, Rolle mit antiken Abreibungen, Lederner Expeditionsmantel
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Ausgräberstiefel, Anhänger mit uraltem Zeichen, Lederner Expeditionsmantel
 
 ## Sequenz 7 — Gutachter
 
@@ -41,7 +41,7 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Grym (Adamantgolem) (Akt 1), Wiederhergestellter Scharfschütze (Akt 2), Abtrünniger Zerstörer (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Bonusaktion +1, Vorteil bei Würfen auf Motiv erkennen, Übung in Nachforschungen, Würfe auf Nachforschungen +2
 - **Erhaltene Fähigkeiten**: Verbessern: Waffe, Verbessern: Rüstung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Monokel des Gutachters, Graveurhandschuhe, Nadelring der Makelsuche
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger des Schätzers, Graveurhandschuhe, Nadelring der Makelsuche
 
 ## Sequenz 6 — Kunsthandwerker
 
@@ -63,7 +63,7 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Rigg (Akt 3), Stahlwächter (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Intelligenz +1, Vorteil bei Würfen auf Arkane Kunde, Zauberrettungs-SG +1, Geübt: Arkane Kunde, Vorteil bei Würfen auf Wahrnehmung
 - **Erhaltene Fähigkeiten**: Orbitalmechanik, Werkstatt: Astronom, Zurückholen, Verhaltensmodus, Wiederaufladen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Messing-Astrolabium, Rückholketten-Panzerhandschuh, Sternbildmantel
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Himmelsanhänger, Rückholketten-Panzerhandschuh, Sternbildmantel
 
 ## Sequenz 4 — Alchemist
 
@@ -74,7 +74,7 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Dominica Arsetz (Akt 3), Felogarde Sigurd (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Aktionen +1, Resistent gegen Feuerschaden., Resistenz gegen Säureschaden, Geübt: Naturkunde, Würfe auf Arkane Kunde +2
 - **Erhaltene Fähigkeiten**: Alchemiewerkstatt: Leben verleihen, Übertaktungsbefehl, Präzisionsreparatur
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Beseelungsflasche, Überhitzter Kupferspulenring, Silberschuppenpanzer
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger der Beseelung, Überhitzter Kupferspulenring, Silberschuppenpanzer
 
 ## Sequenz 3 — Arkaner Gelehrter
 
@@ -85,4 +85,4 @@ Gruppe: Geheimnisspäher · Wissender
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wasser-Myrmidone (Akt 3), Eiserner Konsul Moosk (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Zauberrettungs-SG +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Perfekte Wartung, Geheimwaffe, Strukturkollaps
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Versiegelter Geheimkodex, Armbrust des verborgenen Arsenals, Ring der vollkommenen Stimmgabel
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Halskette der sieben Schlösser, Armbrust des verborgenen Arsenals, Ring der vollkommenen Stimmgabel

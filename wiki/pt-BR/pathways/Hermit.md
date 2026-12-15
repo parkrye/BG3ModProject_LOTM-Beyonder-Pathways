@@ -19,7 +19,7 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Goblin Booyahg (Ato 1), Mefite de Magma (Ato 1)
 - **Mudanças no corpo**: Espiritualidade +6, Vantagem em testes de Arcanismo, Vantagem em testes de Intuição, Proficiência em Arcanismo, Vantagem em testes de Investigação, Fraqueza: Desvantagem em salvaguardas de Sabedoria
 - **Habilidades obtidas**: Chamado do Conhecimento, Saber arcano, Bisbilhotar Mistérios
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Caco de Vidro Bisbilhoteiro, Anel do Sino da Percepção Espiritual, Luvas Manchadas de Tinta
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente de vidro espião, Anel do Sino da Percepção Espiritual, Luvas Manchadas de Tinta
 
 ## Sequência 8 — Erudito do Combate
 
@@ -30,7 +30,7 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Mefite de Magma (Ato 1), Armadura Animada (Ato 1)
 - **Mudanças no corpo**: Espiritualidade +5, Ação bônus +1, Inteligência +1, Vantagem em testes de Preparo Físico, Proficiência em Preparo Físico, Testes de Preparo Físico +2
 - **Habilidades obtidas**: Estudo do Corpo
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Munhequeira do Diagrama de Pontos Vitais, Botas da Passada do Erudito, Manual de Luta Gasto
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Munhequeira do Diagrama de Pontos Vitais, Botas da Passada do Erudito, Pingente do lutador
 
 ## Sequência 7 — Bruxo
 
@@ -41,7 +41,7 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Devorador de Mentes (Ato 2), Devorador de Mentes (Ato 2)
 - **Mudanças no corpo**: Espiritualidade +6, CD para resistir magia +1, Vantagem em salvaguardas de Inteligência, Proficiência em Religião, Testes de Arcanismo +2
 - **Habilidades obtidas**: Sortilégio
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Fronte do Sapiente, Boneco de Palha do Sortilégio, Faixa de Cabeça Negra
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente do sábio, Amuleto de palha enfeitiçada, Faixa de Cabeça Negra
 
 ## Sequência 6 — Professor de Pergaminhos
 
@@ -52,7 +52,7 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Ludd (Ato 3), Sue Tempestade (Ato 3)
 - **Mudanças no corpo**: Espiritualidade +6, Inteligência +1, Vantagem em testes de História, Proficiência em História, Testes de Arcanismo +2
 - **Habilidades obtidas**: Escrever Pergaminho, Sortilégio, Destruir Pergaminho
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Estojo de Pergaminho Gélido, Luvas do Copista, Beca Gasta do Professor
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente de geada, Luvas do Copista, Beca Gasta do Professor
 
 ## Sequência 5 — Mestre das Constelações
 
@@ -63,7 +63,7 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Elemental da Água (Ato 3), Tomboldt, o Pálido (Ato 3)
 - **Mudanças no corpo**: Espiritualidade +6, CD para resistir magia +1, Visão no Escuro de 12 m, Proficiência em Intuição, Vantagem em testes de Percepção, Fraqueza: Desvantagem em salvaguardas de Carisma
 - **Habilidades obtidas**: Constelações, Chuva de Estrelas, Jaula de Luz Estelar, Sortilégio
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Astrolábio das Constelações, Maça da Estrela Cadente, Capa Constelada
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente astrométrico, Maça da Estrela Cadente, Capa Constelada
 
 ## Sequência 4 — Misticólogo
 
@@ -85,4 +85,4 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Mirmidão do Ar (Ato 3), Titã Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Espiritualidade +7, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Destino Profetizado, Clarividência, Tempestade de Luz Estelar
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Relógio de Sol do Destino, Coroa de Cristal Clarividente, Anel do Aglomerado Estelar
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente do destino, Coroa de Cristal Clarividente, Anel do Aglomerado Estelar

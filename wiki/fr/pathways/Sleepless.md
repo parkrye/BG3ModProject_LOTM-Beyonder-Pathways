@@ -19,7 +19,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Olodan (Acte 1), Pinta (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +5, Vision dans le noir 18 m, Avantage aux tests de Perception, Immunisé : Sommeil, Maîtrise de la perception, Tests de Perception +2, Faiblesse : Vulnérabilité aux dégâts de Radiants
 - **Capacités obtenues**: Insomnie, Sens nocturnes, Yeux de la nuit, Veille, Grâce de la nuit
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Chandelle qui ne brûle que la nuit, Paupière qui ne se ferme pas, Gants du crépuscule
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Collier de flamme nocturne, Anneau de l'insomnie, Gants du crépuscule
 
 ## Séquence 8 — Poète de minuit
 
@@ -30,7 +30,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Méphite de magma (Acte 1), Méphite de magma (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +4, Charisme +1, Avantage aux tests de Représentation, Maîtrise des représentations, Tests de Représentation +2
 - **Capacités obtenues**: Poème de minuit : peur, Poème de minuit : repos, Poème de minuit : sommeil
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cheveux paisibles, Plume de minuit, Clochette de berceuse
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau aux cheveux paisibles, Anneau de minuit, Collier au grelot berceur
 
 ## Séquence 7 — Cauchemar
 
@@ -41,7 +41,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Vengeur justicier (Acte 2), Chasseur d'âmes justicier (Acte 2)
 - **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Action bonus +1, Avantage aux tests de Discrétion, Résistance aux dégâts psychiques, Maîtrise : Intimidation, Avantage aux tests de Perspicacité
 - **Capacités obtenues**: Corps de cauchemar, Bercer, Cauchemar, Rideau de la nuit
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Masque de l'agité, Cape de fils de rêve, Plume du sommeil
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Masque de l'agité, Cape de fils de rêve, Anneau à plume de chouette
 
 ## Séquence 6 — Apaiseur d'âmes
 
@@ -52,7 +52,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Fidélien Gloommask (Acte 3), Poing Okralope (Acte 3)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Résistance aux dégâts nécrotiques, Maîtrise de la religion, Avantage aux tests de Médecine
 - **Capacités obtenues**: Requiem, Incitation de l'âme
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cloche de requiem, Cordes apaisantes, Cimeterre du dormeur
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Collier du requiem, Anneau de corde de luth, Cimeterre du dormeur
 
 ## Séquence 5 — Occultiste des esprits
 
@@ -63,7 +63,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Garret Dortmell (Acte 3), Garde d'acier (Acte 3)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Avantage aux jets de sauvegarde de Sagesse, Degré de difficulté des sorts +1, Maîtrise des Arcanes, Avantage aux tests de Religion
 - **Capacités obtenues**: Appeler un esprit, Malédiction de l'Occultiste des esprits, Exorcisme
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Tambour spirituel en cuir, Flûte d'os appelle-âme, Robe d'exorciste
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Amulette du tambour des âmes, Anneau de flûte d'os, Robe d'exorciste
 
 ## Séquence 4 — Veilleur de nuit
 
@@ -74,7 +74,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Viconia (Prêtresse de Shar) (Acte 3), Poing de Baine Hyrriet (Acte 3), Poing Moss (Acte 3)
 - **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Actions +1, Initiative +2, Vitesse de déplacement +1.5 m, Maîtrise de la discrétion, Tests de Discrétion +2
 - **Capacités obtenues**: Nuit éternelle, Garde de nuit, Cheveux invisibles, Mauvais sort
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lanterne de patrouille nocturne, Tresse noire, Cape de la nuit sans fin
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif du veilleur, Gants aux tresses noires, Cape de la nuit sans fin
 
 ## Séquence 3 — Évêque de l'effroi
 
@@ -85,4 +85,4 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Merony (Acte 3), Consul de fer Chadd (Acte 3)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, Immunisé : Effrayé, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Ténèbres de la ruine, Aura de peur, Clignement des ténèbres
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Mitre noire, Orbe des ténèbres de la ruine, Chaussures de pas d'ombre
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Mitre noire, Anneau de l'orbe de ruine, Chaussures de pas d'ombre

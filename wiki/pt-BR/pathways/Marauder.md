@@ -30,7 +30,7 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Característica Beyonder de (Beyonders fixos)**: Buthir (Ato 1), Fezzerk (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +4, Destreza +1, Vantagem em testes de Manipulação, Proficiência em Manipulação, Testes de Manipulação +2
 - **Habilidades obtidas**: Desviar Pensamentos
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Dedo Decepado, Dados Viciados, Pingente de Língua de Prata
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel do dedo decepado, Anel do dado viciado, Pingente de Língua de Prata
 
 ## Sequência 7 — Criptólogo
 
@@ -41,7 +41,7 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Característica Beyonder de (Beyonders fixos)**: Anão Malsombrado (Ato 2), Humano Malsombrado (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Ação bônus +1, Vantagem em testes de Investigação, Vantagem em testes de Furtividade, Proficiência em Investigação, Testes de Investigação +2
 - **Habilidades obtidas**: Decifração, Duplo Fantasma, Pontos Fracos Decifrados, Ocultação Ilusória
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Óculos de Cifra, Caco de Espelho Partido, Capa de Neblina
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Diadema de cifras, Pingente de caco de espelho, Capa de Neblina
 
 ## Sequência 6 — Ladrão do Fogo
 
@@ -52,7 +52,7 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Característica Beyonder de (Beyonders fixos)**: Caïros (Contrabandista do Senhor das Pedras) (Ato 3), Gerringothe Thorm (Dona do Pedágio) (Ato 2), Harpista Sulian (Ato 3), Punho Elthira Gossen (Ato 3), Punho Togarr (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Margem de Acerto crítico +1, Velocidade de movimento +1.5 m, Proficiência em Arcanismo, Vantagem em testes de Arcanismo
 - **Habilidades obtidas**: Roubar Poder, Pilhar Posição, Roubar Passos
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Lamparina da Brasa Roubada, Botas de Passos Alheios, Luvas Marcadas a Ferro
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Colar de brasa roubada, Botas de Passos Alheios, Luvas Marcadas a Ferro
 
 ## Sequência 5 — Ladrão de Sonhos
 
@@ -63,7 +63,7 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Característica Beyonder de (Beyonders fixos)**: Olfaith Olumssdottir (Ato 3), Vigia do Fogo Infernal (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Inteligência +1, Vantagem em salvaguardas de Inteligência, Proficiência em Intuição, Testes de Furtividade +2
 - **Habilidades obtidas**: Pilhagem de Dor, Roubar Pensamentos, Implantar Sonho, Transferir a Dor
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Diadema da Rede de Sonhos, Frasco de Pensamentos, Véu do Esquecimento
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Diadema da Rede de Sonhos, Pingente de pensamentos roubados, Manto do esquecimento
 
 ## Sequência 4 — Parasita
 
@@ -85,4 +85,4 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Característica Beyonder de (Beyonders fixos)**: Phase (Ato 3), Assassino Profano Rycke (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, Vantagem em salvaguardas de Sabedoria, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Enganar as Leis, Grande Engano, Erro de Julgamento
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Coroa Falsa, Balança Inclinada, Cimitarra Traiçoeira
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Coroa Falsa, Pingente da balança inclinada, Cimitarra Traiçoeira

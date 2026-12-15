@@ -19,7 +19,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Za'krug (capitán de la incursión goblin) (Acto 1), Rastreador Slice (Acto 1), Goblin ojo certero (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +4, Ventaja en pruebas de Atletismo, Capacidad de carga ×1.5, Competencia en Atletismo, Pruebas de Atletismo +2, Debilidad: Desventaja en pruebas de Conocimiento arcano, Desventaja en salvaciones de Inteligencia
 - **Habilidades obtenidas**: Competencia en combate, Recuperar el aliento
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Vendas empapadas de sangre, Piedra de afilar desgastada, Yelmo del veterano
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Vendas empapadas de sangre, Anillo de piedra de afilar, Yelmo del veterano
 
 ## Secuencia 8 — Luchador
 
@@ -30,7 +30,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Corsario Greymon (duergar) (Acto 1), Morghal (Acto 1), Minotauro (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +8, Espiritualidad +3, Fuerza +1, Distancia de salto ×1.25, Competencia en Acrobacias, Pruebas de Atletismo +2
 - **Habilidades obtenidas**: Agarrar y lanzar, Ráfaga de golpes
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Prueba de gloria, Nudilleras de hierro, Fajín del campeón de la arena
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Prueba de gloria, Nudilleras de hierro, Collar del campeón de la arena
 
 ## Secuencia 7 — Maestro de Armas
 
@@ -41,7 +41,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Duelista reconstituido (Acto 2), Arcanista reconstituido (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +9, Espiritualidad +4, Acción adicional +1, Clase de Armadura +1, Competencia con Juego de manos, Ventaja en pruebas de Intimidación
 - **Habilidades obtenidas**: Barrido, Liberación del arma, Flujo de la batalla
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Vaina de las cien espadas, Espadón arrollador, Capa del duelista
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de cien vainas, Espadón arrollador, Capa del duelista
 
 ## Secuencia 6 — Caballero del Alba
 
@@ -52,7 +52,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Centinela Fredrichk (Acto 3), Puño Brottor (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +10, Espiritualidad +4, Resistente al daño radiante, Constitución +1, Competencia en Religión, Ventaja en pruebas de Persuasión
 - **Habilidades obtenidas**: Tormenta de luz, Alba, Armadura del alba
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Armadura de escamas del alba, Empuñadura imbuida del alba, Yelmo del amanecer
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Armadura de escamas del alba, Anillo del alba, Yelmo del amanecer
 
 ## Secuencia 5 — Guardián
 
@@ -74,7 +74,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Característica de Beyonder de (Beyonders fijos)**: Saqueador veterano Ly'iss (Acto 3), Puño Jara (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +15, Espiritualidad +4, Ventaja en salvaciones de Sabiduría, Inmune a Asustado, Competencia en Investigación, Pruebas de Percepción +2
 - **Habilidades obtenidas**: Ojo del Cazador de Demonios, Encantar arma, Detectar debilidad, Preparar medicina, Doppelganger, Forma mítica: gigante
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Clavo de plata matademonios, Cinturón de sangre de gigante, Bandolera del cazador
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de clavo de plata, Collar de sangre de gigante, Capa del cazador de demonios
 
 ## Secuencia 3 — Caballero de Plata
 

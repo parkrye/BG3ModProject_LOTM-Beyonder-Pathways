@@ -19,7 +19,7 @@ Grupo: Criminoso · Prisioneiro
 - **Característica Beyonder de (Beyonders fixos)**: Morgya (Ato 1), Ancião Brithvar (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +4, Vantagem em salvaguardas de Constituição, Imune a Restrição, Dano desarmado + mod. de Força/Constituição, Proficiência em Prestidigitação, Vantagem em testes de Manipulação, Fraqueza: Iniciativa -2
 - **Habilidades obtidas**: Corpo Inumano, Preço do Desejo, Perseverança, Resistência a Artefatos Selados, Desamarrado, Autoamarração
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel de Grilhão Enferrujado, Chave da Cela, Cobertor do Prisioneiro
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel de Grilhão Enferrujado, Colar com chave de cela, Manto esfarrapado do prisioneiro
 
 ## Sequência 8 — Demente
 
@@ -30,7 +30,7 @@ Grupo: Criminoso · Prisioneiro
 - **Característica Beyonder de (Beyonders fixos)**: Presa de Yeenoghu Gnoll (Ato 1), Caçador Gnoll (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +3, Constituição +1, Resistente a dano psíquico, Proficiência em Intimidação, Vantagem em testes de Preparo Físico
 - **Habilidades obtidas**: Frenesi, Contágio da Loucura, Explosão de Loucura
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Espelho de Mão Rachado, Correia de Camisa de Força, Sino do Manicômio
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente de espelho rachado, Luvas de tiras de camisa de força, Anel da ala
 
 ## Sequência 7 — Lobisomem
 
@@ -41,7 +41,7 @@ Grupo: Criminoso · Prisioneiro
 - **Característica Beyonder de (Beyonders fixos)**: Atirador Reconstituído (Ato 2), Duelista Reconstituído (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +4, Força +1, Distância de salto ×1.5, Visão no Escuro de 12 m, Proficiência em Sobrevivência, Vantagem em testes de Percepção
 - **Habilidades obtidas**: Selvageria, Transformação em Lobo, Converter Lacaio
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Estilete de Três Gumes, Colar de Presas de Lobo, Luvas de Glândula de Veneno
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel trígono, Colar de Presas de Lobo, Luvas de Glândula de Veneno
 
 ## Sequência 6 — Zumbi
 
@@ -52,7 +52,7 @@ Grupo: Criminoso · Prisioneiro
 - **Característica Beyonder de (Beyonders fixos)**: Punho Jagic (Ato 3), Punho Serrik (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +9, Espiritualidade +4, Resistente a dano de veneno, Resistência a dano Necrótico, Proficiência em Religião, Vantagem em testes de Intimidação
 - **Habilidades obtidas**: Corpo Imperecível, Corrupção, Frio da Morte, Erguer Cadáver, Sob a Terra
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Mortalha Sepulcral, Mão de Cadáver, Coração Costurado
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Mortalha Sepulcral, Luvas de mão de cadáver, Coração Costurado
 
 ## Sequência 5 — Espírito Rancoroso
 
@@ -63,7 +63,7 @@ Grupo: Criminoso · Prisioneiro
 - **Característica Beyonder de (Beyonders fixos)**: Punho Corlos (Ato 3), Invocador de Bhaal Grimlark (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +4, Ação bônus +1, Resistente a dano de frio, Resistência a dano físico, Proficiência em Furtividade, Vantagem em testes de Furtividade
 - **Habilidades obtidas**: Ressentimento, Lampejo do Espírito Rancoroso, Possessão, Grito do Espírito Rancoroso
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Lanterna do Espírito Rancoroso, Caco de Espelho Negro, Foice dos Rancores
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente do espectro, Anel de espelho negro, Foice dos Rancores
 
 ## Sequência 4 — Marionete
 
@@ -74,7 +74,7 @@ Grupo: Criminoso · Prisioneiro
 - **Característica Beyonder de (Beyonders fixos)**: Zumbi (Ato 3), Punho de Bane Polandulus (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +4, Ações +1, Imune a Feitiço, Constituição +1, Proficiência em Arcanismo, Vantagem em testes de Investigação
 - **Habilidades obtidas**: Maldição da Automutilação, Insensibilidade, Fantochização, Maldição da Origem, Manipulação de Objetos
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Carretel de Fios de Fantoche, Prego Amaldiçoado, Máscara de Boneco de Madeira
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Luvas de fios de marionete, Prego Amaldiçoado, Máscara de Boneco de Madeira
 
 ## Sequência 3 — Discípulo do Silêncio
 
@@ -85,4 +85,4 @@ Grupo: Criminoso · Prisioneiro
 - **Característica Beyonder de (Beyonders fixos)**: Zumbi (Ato 3), Manopla Negra Tamia Holzt (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +15, Espiritualidade +5, Vantagem em salvaguardas de Sabedoria, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Maldição da Mutação, Maldição da Fonte: Silêncio, Palavra de Maldição
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Selo do Silêncio, Frasco de Fluido Mutagênico, Machado de Barra de Cela
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel-sinete do silêncio, Pingente da mutação, Machado de Barra de Cela

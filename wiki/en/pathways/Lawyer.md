@@ -19,7 +19,7 @@ Group: Lawyer · Arbiter
 - **Beyonder Characteristic from (fixed Beyonders)**: Lur Jox (Act 1), Stone Guard Kur (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +5, Advantage on Persuasion checks, Initiative +1, Persuasion Proficiency, Advantage on Insight checks, Weakness: Disadvantage on Athletics checks
 - **Abilities gained**: Loophole in Order, Objection, Refutation
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Loophole-Seeking Quill, Silver Tongue Tiepin, Ring of Pleading
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Loophole Pendant, Silver Tongue Tiepin, Ring of Pleading
 
 ## Sequence 8 — Barbarian
 
@@ -30,7 +30,7 @@ Group: Lawyer · Arbiter
 - **Beyonder Characteristic from (fixed Beyonders)**: Nere (Tyrant) (Act 1), Novice Grumm (Act 1), Sergeant Thrinn (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +4, Strength +1, Advantage on Intimidation checks, Athletics Proficiency, Intimidation checks +2
 - **Abilities gained**: Barbaric Resilience, Savage Body
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hand of Fear, Fang Necklace, Roaring Headband
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Ring of the Fearful Hand, Fang Necklace, Roaring Headband
 
 ## Sequence 7 — Briber
 
@@ -41,7 +41,7 @@ Group: Lawyer · Arbiter
 - **Beyonder Characteristic from (fixed Beyonders)**: Wraith (Act 2), Justiciar Avenger (Act 2)
 - **Body changes**: Maximum Hit Points +3, Spirituality +5, Charisma +1, Advantage on Deception checks, Deception Proficiency, Persuasion checks +2
 - **Abilities gained**: Bribe: Weaken, Bribe: Charm, Bribe: Arrogance, Bribe: Link
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Gilded Coin, Bribe Ledger, Velvet Gloves
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Gilded Coin Ring, Necklace of Bribery, Velvet Gloves
 
 ## Sequence 6 — Baron of Corruption
 
@@ -63,7 +63,7 @@ Group: Lawyer · Arbiter
 - **Beyonder Characteristic from (fixed Beyonders)**: Vengeful Cambion (Act 3), Steel Watcher (Act 3)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Initiative +2, Performance Proficiency, Deception checks +2
 - **Abilities gained**: Lesson in Disorder, Majesty, Obedience, Rule Change: Exposure
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Baton of Disorder, Mantle of Majesty, Amended Rulebook
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Baton of Disorder, Mantle of Majesty, Pendant of Amendment
 
 ## Sequence 4 — Earl of the Fallen
 
@@ -74,7 +74,7 @@ Group: Lawyer · Arbiter
 - **Beyonder Characteristic from (fixed Beyonders)**: Vengeful Cambion (Act 3), Fist of Bane Gudrun (Act 3)
 - **Body changes**: Maximum Hit Points +5, Spirituality +5, Actions +1, Resistance to Necrotic damage, History Proficiency, Intimidation checks +2
 - **Abilities gained**: Exploit, Amplify, Distort Measure
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Crest of the Fallen Earl, Gloves of Bestowal, Measuring Monocle
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Fallen Earl's Pendant, Gloves of Bestowal, Circlet of Measure
 
 ## Sequence 3 — Frenzied Mage
 
@@ -85,4 +85,4 @@ Group: Lawyer · Arbiter
 - **Beyonder Characteristic from (fixed Beyonders)**: Gortash (Lord of Tyranny) (Act 3), Gravedigger Karcen (Act 3), Black Gauntlet Uva (Act 3)
 - **Body changes**: Maximum Hit Points +6, Spirituality +6, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Frenzy, Rule Reversal, Verdict of the Fallen
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Drum of Frenzy, Fetish of the Fallen Verdict, Shaman's Pelt
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Charm of Frenzy, Ring of the Fallen Verdict, Shaman's Pelt

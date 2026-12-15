@@ -19,7 +19,7 @@ Gruppe: Anwalt · Schlichter
 - **Beyonder-Charakteristik von (feste Beyonder)**: Lur Jox (Akt 1), Steinwächter Kur (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +5, Vorteil bei Würfen auf Überzeugen, Initiative +1, Geübt: Überzeugen, Vorteil bei Würfen auf Motiv erkennen, Schwäche: Nachteil bei Würfen auf Athletisch
 - **Erhaltene Fähigkeiten**: Lücke in der Ordnung, Einspruch, Widerlegung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Feder der Gesetzeslücken, Krawattennadel der Silberzunge, Ring des Plädoyers
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schlupfloch-Anhänger, Krawattennadel der Silberzunge, Ring des Plädoyers
 
 ## Sequenz 8 — Barbar
 
@@ -30,7 +30,7 @@ Gruppe: Anwalt · Schlichter
 - **Beyonder-Charakteristik von (feste Beyonder)**: Nere (Tyrann) (Akt 1), Novize Grumm (Akt 1), Feldwebel Thrinn (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Stärke +1, Vorteil bei Würfen auf Einschüchtern, Geübt: Athletik, Würfe auf Einschüchtern +2
 - **Erhaltene Fähigkeiten**: Barbarische Zähigkeit, Barbarischer Körper
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Hand der Furcht, Reißzahn-Halskette, Stirnband des Gebrülls
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Ring der Schreckenshand, Reißzahn-Halskette, Stirnband des Gebrülls
 
 ## Sequenz 7 — Bestecher
 
@@ -41,7 +41,7 @@ Gruppe: Anwalt · Schlichter
 - **Beyonder-Charakteristik von (feste Beyonder)**: Todesalb (Akt 2), Justiziar-Rächer (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Charisma +1, Vorteil bei Würfen auf Täuschen, Geübt: Täuschen, Würfe auf Überzeugen +2
 - **Erhaltene Fähigkeiten**: Bestechung: Schwächen, Bestechung: Betören, Bestechung: Hochmut, Bestechung: Verbindung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Vergoldete Münze, Bestechungsbuch, Samthandschuhe
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Ring der vergoldeten Münze, Halskette der Bestechung, Samthandschuhe
 
 ## Sequenz 6 — Baron der Verderbnis
 
@@ -63,7 +63,7 @@ Gruppe: Anwalt · Schlichter
 - **Beyonder-Charakteristik von (feste Beyonder)**: Rachsüchtiger Cambion (Akt 3), Stahlwächter (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Initiative +2, Geübt: Auftreten, Würfe auf Täuschen +2
 - **Erhaltene Fähigkeiten**: Lektion in Unordnung, Majestät, Gehorsam, Regeländerung: Entblößung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Taktstock der Unordnung, Mantel der Majestät, Umgeschriebenes Regelbuch
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Taktstock der Unordnung, Mantel der Majestät, Anhänger der Abänderung
 
 ## Sequenz 4 — Graf der Gefallenen
 
@@ -74,7 +74,7 @@ Gruppe: Anwalt · Schlichter
 - **Beyonder-Charakteristik von (feste Beyonder)**: Rachsüchtiger Cambion (Akt 3), Banes Faust Gudrun (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Aktionen +1, Resistenz gegen Nekrotischen Schaden, Geübt: Geschichte, Würfe auf Einschüchtern +2
 - **Erhaltene Fähigkeiten**: Ausnutzen, Verstärken, Maß verzerren
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Wappen des Grafen der Gefallenen, Handschuhe der Gabe, Maßstab-Monokel
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger des gefallenen Grafen, Handschuhe der Gabe, Reif des Maßes
 
 ## Sequenz 3 — Rasender Magier
 
@@ -85,4 +85,4 @@ Gruppe: Anwalt · Schlichter
 - **Beyonder-Charakteristik von (feste Beyonder)**: Gortash (Herr der Tyrannei) (Akt 3), Totengräber Karcen (Akt 3), Schwarzer Panzerhandschuh Uva (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Zauberrettungs-SG +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Tobsucht, Regelumkehr, Urteil der Gefallenen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Rasende Trommel, Talisman des gefallenen Urteils, Fell des Schamanen
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Amulett der Raserei, Ring des verderbten Urteils, Fell des Schamanen

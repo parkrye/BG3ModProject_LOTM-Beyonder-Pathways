@@ -19,7 +19,7 @@ Group: Mystery Pryer · Savant
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Booyahg (Act 1), Magma Mephit (Act 1)
 - **Body changes**: Spirituality +6, Advantage on Arcana checks, Advantage on Insight checks, Arcana Proficiency, Advantage on Investigation checks, Weakness: Disadvantage on Wisdom saves
 - **Abilities gained**: Call of Knowledge, Arcane Learning, Pry into Mysteries
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Prying Glass Shard, Spiritual Perception Bell Ring, Ink-Stained Gloves
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Peeping Glass Pendant, Spiritual Perception Bell Ring, Ink-Stained Gloves
 
 ## Sequence 8 — Melee Scholar
 
@@ -30,7 +30,7 @@ Group: Mystery Pryer · Savant
 - **Beyonder Characteristic from (fixed Beyonders)**: Magma Mephit (Act 1), Animated Armour (Act 1)
 - **Body changes**: Spirituality +5, Bonus Action +1, Intelligence +1, Advantage on Athletics checks, Athletics Proficiency, Athletics checks +2
 - **Abilities gained**: Body Lore
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Vitals Diagram Wristband, Scholar's Stride Boots, Worn Combat Manual
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Vitals Diagram Wristband, Scholar's Stride Boots, Brawler's Pendant
 
 ## Sequence 7 — Warlock
 
@@ -41,7 +41,7 @@ Group: Mystery Pryer · Savant
 - **Beyonder Characteristic from (fixed Beyonders)**: Mind Flayer (Act 2), Mind Flayer (Act 2)
 - **Body changes**: Spirituality +6, Spell Save DC +1, Advantage on Intelligence saves, Religion Proficiency, Arcana checks +2
 - **Abilities gained**: Hexcraft
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sage's Brow, Straw Hex Doll, Black Headband
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sage's Pendant, Straw Hex Charm, Black Headband
 
 ## Sequence 6 — Scrolls Professor
 
@@ -52,7 +52,7 @@ Group: Mystery Pryer · Savant
 - **Beyonder Characteristic from (fixed Beyonders)**: Ludd (Act 3), Thunderstorm Sue (Act 3)
 - **Body changes**: Spirituality +6, Intelligence +1, Advantage on History checks, History Proficiency, Arcana checks +2
 - **Abilities gained**: Write Scroll, Hexcraft, Burn Scroll
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Frost Scroll Case, Scribe's Gloves, Professor's Worn Gown
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Frost Pendant, Scribe's Gloves, Professor's Worn Gown
 
 ## Sequence 5 — Constellations Master
 
@@ -63,7 +63,7 @@ Group: Mystery Pryer · Savant
 - **Beyonder Characteristic from (fixed Beyonders)**: Water Elemental (Act 3), Tomboldt the Pallid (Act 3)
 - **Body changes**: Spirituality +6, Spell Save DC +1, Darkvision 12m, Insight Proficiency, Advantage on Perception checks, Weakness: Disadvantage on Charisma saves
 - **Abilities gained**: Constellations, Starfall, Starlight Cage, Hexcraft
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Constellation Astrolabe, Fallen Star Mace, Constellation Cloak
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Star-Measuring Pendant, Fallen Star Mace, Constellation Cloak
 
 ## Sequence 4 — Mysticologist
 
@@ -85,4 +85,4 @@ Group: Mystery Pryer · Savant
 - **Beyonder Characteristic from (fixed Beyonders)**: Air Myrmidon (Act 3), Steel Watcher Titan (Act 3)
 - **Body changes**: Spirituality +7, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Prophesied Fate, Clairvoyance, Starlight Storm
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sundial of Fate, Clairvoyant Crystal Crown, Star Cluster Ring
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Pendant of Fate, Clairvoyant Crystal Crown, Star Cluster Ring

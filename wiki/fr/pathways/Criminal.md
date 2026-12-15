@@ -19,7 +19,7 @@ Groupe: Criminel · Prisonnier
 - **Caractéristique de Beyonder (Beyonders fixes)**: Torgga (Acte 1), Karad (Acte 1)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +4, Avantage aux tests de Supercherie, Avantage aux tests de Discrétion, Maîtrise d'Escamotage, Tests de Discrétion +2, Faiblesse : Désavantage aux jets de sauvegarde de Sagesse
 - **Capacités obtenues**: Instinct criminel, Maîtrise des armes, Menacer
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Surin de manche, Capuche de ruelle, Coup-de-poing clouté
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Surin de manche, Cape des ruelles, Coup-de-poing clouté
 
 ## Séquence 8 — Ange aux ailes brisées
 
@@ -52,7 +52,7 @@ Groupe: Criminel · Prisonnier
 - **Caractéristique de Beyonder (Beyonders fixes)**: Blunt Skuncher (Acte 3), Tête de mort de Bhaal Blythe (Acte 3)
 - **Changements corporels**: Maximum de points de vie +7, Spiritualité +4, Résistance aux dégâts de feu, Force +1, Vision dans le noir 18 m, Maîtrise des Arcanes, Tests de Intimidation +2
 - **Capacités obtenues**: Feu infernal, Ténèbres abyssales, Langue de l'ordure : lenteur, Forme de Diable
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cornes de feu infernal, Globe oculaire abyssal, Armure en peau de démon
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cornes de feu infernal, Anneau à l'œil abyssal, Armure en peau de démon
 
 ## Séquence 5 — Apôtre du désir
 
@@ -74,7 +74,7 @@ Groupe: Criminel · Prisonnier
 - **Caractéristique de Beyonder (Beyonders fixes)**: Sarevok Anchev (Élu de Bhaal) (Acte 3), Cambion vengeur (Acte 3), Ce qui rôde (Acte 3)
 - **Changements corporels**: Maximum de points de vie +10, Spiritualité +4, Actions +1, Résistance aux dégâts de poison, Plage de coup critique +1, Maîtrise : Intimidation, Avantage aux tests de Perspicacité
 - **Capacités obtenues**: Chair du Démon, Dépravation, Domination, Souillure abyssale
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Hache du démon, Fiole remplie de sang, Couronne cornue du tyran
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Hache du démon, Pendentif de sang, Couronne cornue du tyran
 
 ## Séquence 3 — Radoteur
 

@@ -30,7 +30,7 @@ Grupo: Cultivador · Boticario
 - **Característica de Beyonder de (Beyonders fijos)**: Máscara de servidumbre (Acto 1), Woad de madera (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Ventaja en pruebas de Trato con animales, Visión en la oscuridad 12 m, Competencia en Trato con animales, Pruebas de Trato con animales +2
 - **Habilidades obtenidas**: Mando del Domador de Bestias, Domar bestia
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Silbato de hueso, Botas de piel de lobo, Guantes de cuero con marcas de mordiscos
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar de silbato de hueso, Botas de piel de lobo, Guantes de cuero con marcas de mordiscos
 
 ## Secuencia 7 — Vampiro
 
@@ -52,7 +52,7 @@ Grupo: Cultivador · Boticario
 - **Característica de Beyonder de (Beyonders fijos)**: Koll (Acto 3), Puño Malayah (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Acción adicional +1, CD de salvación de conjuros +1, Competencia en Conocimiento arcano, Pruebas de Medicina +2
 - **Habilidades obtenidas**: Lanzar poción
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuero con bandolera de pociones, Anteojos tintados del profesor, Relicario de elixir
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuero con bandolera de pociones, Diadema de cristal tintado, Relicario de elixir
 
 ## Secuencia 5 — Erudito Carmesí
 
@@ -63,7 +63,7 @@ Grupo: Cultivador · Boticario
 - **Característica de Beyonder de (Beyonders fijos)**: Máscara de la venganza (Acto 3), Puño de Perdición Zana Hade (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +5, Resistencia al daño Necrótico, Constitución +1, Competencia en Historia, Ventaja en pruebas de Conocimiento arcano
 - **Habilidades obtenidas**: Marchitar la vida, Velo de oscuridad, Cuerpo de luz de luna
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Tratado de cuero carmesí, Capa de seda lunar, Anillo del cáliz de sangre
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante de anotaciones carmesí, Capa de seda lunar, Anillo del cáliz de sangre
 
 ## Secuencia 4 — Rey Chamán
 

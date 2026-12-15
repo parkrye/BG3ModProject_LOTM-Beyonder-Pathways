@@ -19,7 +19,7 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Booyahg goblin (Acto 1), Mephit de magma (Acto 1)
 - **Cambios corporales**: Espiritualidad +6, Ventaja en pruebas de Conocimiento arcano, Ventaja en pruebas de Perspicacia, Competencia en Conocimiento arcano, Ventaja en pruebas de Investigación, Debilidad: Desventaja en salvaciones de Sabiduría
 - **Habilidades obtenidas**: Llamada del conocimiento, Saber arcano, Fisgonear misterios
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Fragmento de cristal fisgón, Anillo de cascabel de percepción espiritual, Guantes manchados de tinta
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante de cristal fisgón, Anillo de cascabel de percepción espiritual, Guantes manchados de tinta
 
 ## Secuencia 8 — Erudito del Combate
 
@@ -30,7 +30,7 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Mephit de magma (Acto 1), Armadura animada (Acto 1)
 - **Cambios corporales**: Espiritualidad +5, Acción adicional +1, Inteligencia +1, Ventaja en pruebas de Atletismo, Competencia en Atletismo, Pruebas de Atletismo +2
 - **Habilidades obtenidas**: Exploración del cuerpo
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Muñequera con diagrama de puntos vitales, Botas de zancada del erudito, Manual de combate gastado
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Muñequera con diagrama de puntos vitales, Botas de zancada del erudito, Colgante del luchador
 
 ## Secuencia 7 — Embrujador
 
@@ -41,7 +41,7 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Azotamentes (Acto 2), Azotamentes (Acto 2)
 - **Cambios corporales**: Espiritualidad +6, CD de salvación de conjuros +1, Ventaja en salvaciones de Inteligencia, Competencia en Religión, Pruebas de Conocimiento arcano +2
 - **Habilidades obtenidas**: Embrujo
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Frente del sabio, Muñeco de paja embrujado, Cinta negra para la frente
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del sabio, Amuleto de paja embrujada, Cinta negra para la frente
 
 ## Secuencia 6 — Profesor de Pergaminos
 
@@ -52,7 +52,7 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Ludd (Acto 3), Sue la Tormenta (Acto 3)
 - **Cambios corporales**: Espiritualidad +6, Inteligencia +1, Ventaja en pruebas de Historia, Competencia en Historia, Pruebas de Conocimiento arcano +2
 - **Habilidades obtenidas**: Escribir pergamino, Embrujo, Destruir pergamino
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Estuche de pergaminos de escarcha, Guantes del copista, Toga gastada del profesor
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante de escarcha, Guantes del copista, Toga gastada del profesor
 
 ## Secuencia 5 — Maestro de Constelaciones
 
@@ -63,7 +63,7 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Elemental de agua (Acto 3), Tomboldt el Pálido (Acto 3)
 - **Cambios corporales**: Espiritualidad +6, CD de salvación de conjuros +1, Visión en la oscuridad 12 m, Competencia en Perspicacia, Ventaja en pruebas de Percepción, Debilidad: Desventaja en salvaciones de Carisma
 - **Habilidades obtenidas**: Constelaciones, Lluvia de estrellas, Jaula de luz estelar, Embrujo
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Astrolabio de constelaciones, Maza de estrella caída, Capa de constelaciones
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante astrométrico, Maza de estrella caída, Capa de constelaciones
 
 ## Secuencia 4 — Misticólogo
 
@@ -85,4 +85,4 @@ Grupo: Fisgón de Misterios · Sabio
 - **Característica de Beyonder de (Beyonders fijos)**: Mirmidón de aire (Acto 3), Titán de la Guardia de Acero (Acto 3)
 - **Cambios corporales**: Espiritualidad +7, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Destino profetizado, Clarividencia, Tormenta de luz estelar
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Reloj de sol del destino, Corona de cristal clarividente, Anillo de cúmulo estelar
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del destino, Corona de cristal clarividente, Anillo de cúmulo estelar

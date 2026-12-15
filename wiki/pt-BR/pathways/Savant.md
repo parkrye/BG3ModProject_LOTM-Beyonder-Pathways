@@ -19,7 +19,7 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Lur Otan (Ato 1), Lur Fu (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +5, Vantagem em testes de Investigação, Vantagem em testes de História, Proficiência em História, Testes de Investigação +2, Fraqueza: Desvantagem em testes de Persuasão
 - **Habilidades obtidas**: Memória do Sábio, Peças, Desmontar, Criar
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Estojo de Ferramentas Portátil, Caderno de Pesquisa Abarrotado, Óculos de Aumento de Latão
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Luvas de ferramentas, Pingente do pesquisador, Diadema de latão
 
 ## Sequência 8 — Arqueólogo
 
@@ -30,7 +30,7 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Danna (Ato 1), Alquimista Argram (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +4, Capacidade de carga ×1.25, Visão no Escuro de 12 m, Proficiência em Sobrevivência, Testes de História +2
 - **Habilidades obtidas**: Corpo de Arqueólogo, Análise Estrutural
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Botas de Escavador, Pergaminho de Decalque Antigo, Casaco de Couro de Expedição
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Botas de Escavador, Pingente de glifo antigo, Casaco de Couro de Expedição
 
 ## Sequência 7 — Avaliador
 
@@ -41,7 +41,7 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Grym (Golem de Adamantina) (Ato 1), Atirador Reconstituído (Ato 2), Destruidor Apóstata (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Ação bônus +1, Vantagem em testes de Intuição, Proficiência em Investigação, Testes de Investigação +2
 - **Habilidades obtidas**: Aprimorar: Arma, Aprimorar: Armadura
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Monóculo do Avaliador, Luvas do Gravador, Anel de Agulha Caçadora de Falhas
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente do avaliador, Luvas do Gravador, Anel de Agulha Caçadora de Falhas
 
 ## Sequência 6 — Artesão
 
@@ -63,7 +63,7 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Rigg (Ato 3), Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Inteligência +1, Vantagem em testes de Arcanismo, CD para resistir magia +1, Proficiência em Arcanismo, Vantagem em testes de Percepção
 - **Habilidades obtidas**: Mecânica Orbital, Oficina: Astrônomo, Recolher, Modo de Comportamento, Recarregar
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Astrolábio de Latão, Manopla da Corrente de Retorno, Casaco das Constelações
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente celeste, Manopla da Corrente de Retorno, Casaco das Constelações
 
 ## Sequência 4 — Alquimista
 
@@ -74,7 +74,7 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Dominica Arsetz (Ato 3), Feloguard Sigurd (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Ações +1, Resistente a dano de fogo, Resistência a dano de Ácido, Proficiência em Natureza, Testes de Arcanismo +2
 - **Habilidades obtidas**: Oficina Alquímica: Conceder Vida, Comando de Overclock, Reparo de Precisão
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Frasco Anima, Anel de Bobina de Cobre Superaquecida, Cota de Escamas Prateadas
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente de animação, Anel de Bobina de Cobre Superaquecida, Cota de Escamas Prateadas
 
 ## Sequência 3 — Erudito Arcano
 
@@ -85,4 +85,4 @@ Grupo: Bisbilhoteiro de Mistérios · Sábio
 - **Característica Beyonder de (Beyonders fixos)**: Mirmidão da Água (Ato 3), Cônsul de Ferro Moosk (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Manutenção Perfeita, Arma Secreta, Colapso Estrutural
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Códice Secreto Selado, Balestra do Arsenal Oculto, Anel do Diapasão Perfeito
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Colar das sete fechaduras, Balestra do Arsenal Oculto, Anel do Diapasão Perfeito

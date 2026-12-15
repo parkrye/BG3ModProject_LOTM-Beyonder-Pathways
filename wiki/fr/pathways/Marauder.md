@@ -30,7 +30,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Buthir (Acte 1), Fezzerk (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +4, Dextérité +1, Avantage aux tests de Supercherie, Maîtrise de la supercherie, Tests de Supercherie +2
 - **Capacités obtenues**: Égarer les pensées
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Doigt tranché, Dés pipés, Pendentif à langue d'argent
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau du doigt tranché, Anneau au dé pipé, Pendentif à langue d'argent
 
 ## Séquence 7 — Cryptologue
 
@@ -41,7 +41,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Nain maudit par l'ombre (Acte 2), Humain maudit par l'ombre (Acte 2)
 - **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Action bonus +1, Avantage aux tests de Investigation, Avantage aux tests de Discrétion, Maîtrise : Investigation, Tests de Investigation +2
 - **Capacités obtenues**: Déchiffrement, Double fantôme, Déchiffrement des failles, Dissimulation illusoire
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lunettes de chiffrement, Éclat de miroir fendu, Cape de brume
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Diadème à chiffres, Pendentif à éclat de miroir, Cape de brume
 
 ## Séquence 6 — Prométhée
 
@@ -52,7 +52,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Caïros (contrebandier des Seigneurs de pierre) (Acte 3), Gerringothe Thorm (tenancière du péage) (Acte 2), Ménestrel Sulian (Acte 3), Poing Elthira Gossen (Acte 3), Poing Togarr (Acte 3)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Plage de coup critique +1, Vitesse de déplacement +1.5 m, Maîtrise des Arcanes, Avantage aux tests de Arcanes
 - **Capacités obtenues**: Voler un pouvoir, Piller la position, Voler des pas
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lampe à braise volée, Bottes aux pas empruntés, Gants marqués au fer
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Collier à braise volée, Bottes aux pas empruntés, Gants marqués au fer
 
 ## Séquence 5 — Voleur de rêves
 
@@ -63,7 +63,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Olfaith Olumssdottir (Acte 3), Garde d'acier du feu infernal (Acte 3)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Intelligence +1, Avantage aux jets de sauvegarde de Intelligence, Maîtrise de la perspicacité, Tests de Discrétion +2
 - **Capacités obtenues**: Pillage de douleur, Voler des pensées, Implantation de rêve, Transfert de douleur
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Diadème filet à rêves, Bocal à pensées, Voile de l'oubli
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Diadème filet à rêves, Pendentif des pensées volées, Cape de l'oubli
 
 ## Séquence 4 — Parasite
 
@@ -85,4 +85,4 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Caractéristique de Beyonder (Beyonders fixes)**: Phase (Acte 3), Assassin impie Rycke (Acte 3)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, Avantage aux jets de sauvegarde de Sagesse, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Tromper les lois, Grande tromperie, Erreur de jugement
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Fausse couronne, Balance inclinée, Cimeterre qui mord dans le dos
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Fausse couronne, Pendentif à la balance penchée, Cimeterre qui mord dans le dos

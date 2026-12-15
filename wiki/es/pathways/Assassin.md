@@ -19,7 +19,7 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Mephit de barro antiguo (Acto 1), Demir (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +5, Ventaja en las pruebas de Sigilo, Velocidad de movimiento +1.5 m, Mitad de daño por caída, Competencia en Sigilo, Ventaja en pruebas de Acrobacias, Debilidad: Desventaja en salvaciones de Constitución
 - **Habilidades obtenidas**: Transformación corporal, Golpe letal
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Bufanda sombría, Daga aguja, Suelas silenciosas
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Capa impregnada de sombra, Daga aguja, Botas silenciosas
 
 ## Secuencia 8 — Instigador
 
@@ -30,7 +30,7 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Tita Ethel (Acto 1), Máscara del terror (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Destreza +1, Ventaja en pruebas de Persuasión, Ventaja en pruebas de Engaño, Competencia en Persuasión, Pruebas de Engaño +2
 - **Habilidades obtenidas**: Encanto fatal, Instigar
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Látigo lento, Guardapelo enmielado, Anillo del falso juramento
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo del látigo lento, Guardapelo enmielado, Anillo del falso juramento
 
 ## Secuencia 7 — Bruja
 
@@ -41,7 +41,7 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Tita Ethel (Saga) (Acto 1), Montículo errante maldito por las sombras (Acto 2), Vengador justiciero (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Acción adicional +1, Resistente al daño de frío, Distancia de salto ×1.5, Competencia en Conocimiento arcano, Pruebas de Persuasión +2
 - **Habilidades obtenidas**: Sustituto de espejo, Llama negra, Invisibilidad de la Bruja, Muñeco vudú, Susurro de tentación, Aliento de escarcha
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Vela de llama negra, Guantes del fabricante de muñecos, Velo de escarcha
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar de llama negra, Guantes del fabricante de muñecos, Capucha de escarcha
 
 ## Secuencia 6 — Demonesa del Placer
 
@@ -52,7 +52,7 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Fideliano Hyrald (Acto 3), Luke el Estrangulador (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Carisma +1, Competencia en Interpretación, Pruebas de Persuasión +2
 - **Habilidades obtenidas**: Beso del placer, Señuelo del jolgorio, Tejer telaraña, Capullo, Hilos invisibles
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Abanico del jolgorio, Guantes de terciopelo de araña, Vestido de seda de capullo
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del jolgorio, Guantes de terciopelo de araña, Vestido de seda de capullo
 
 ## Secuencia 5 — Demonesa de la Aflicción
 
@@ -63,7 +63,7 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Meztli (fiel de Bhaal) (Acto 3), Invocador de Bhaal Horriss (Acto 3), Invocador de Bhaal Ellice (Acto 3), Puño Nephel (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Resistente al daño de veneno, CD de salvación de conjuros +1, Competencia en Intimidación, Ventaja en pruebas de Intimidación
 - **Habilidades obtenidas**: Maldición de agonía, Peste, Mundo del espejo
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corsé de espinas, Anillo de la plaga, Espejo de tocador agrietado
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corsé de espinas, Anillo de la plaga, Colgante espejo de la agonía
 
 ## Secuencia 4 — Demonesa de la Desesperación
 
@@ -74,7 +74,7 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Zombi (Acto 3), Lo que Vigila (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Acciones +1, Inmune a Hechizado, Iniciativa +2, Competencia en Perspicacia, Pruebas de Engaño +2
 - **Habilidades obtenidas**: Propagar la desesperación, Impregnar con gérmenes
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Velo negro de la desesperación, Incensario de niebla pestilente, Daga lágrima
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Capucha negra de la desesperación, Incensario de niebla pestilente, Daga lágrima
 
 ## Secuencia 3 — Demonesa de la Eterna Juventud
 
@@ -85,4 +85,4 @@ Grupo: Cazador · Asesino
 - **Característica de Beyonder de (Beyonders fijos)**: Zombi (Acto 3), Matador lejano de Bhaal Ghislev (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Petrificación, Semiinmortalidad, Encanto de la Bruja
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Espejo sin edad, Diadema de la mirada petrificadora, Anillo de rosa de hielo
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante espejo sin edad, Diadema de la mirada petrificadora, Anillo de rosa de hielo

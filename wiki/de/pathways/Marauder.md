@@ -30,7 +30,7 @@ Gruppe: Seher · Lehrling · Dieb
 - **Beyonder-Charakteristik von (feste Beyonder)**: Buthir (Akt 1), Fezzerk (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Geschicklichkeit +1, Vorteil bei Würfen auf Täuschen, Geübt: Täuschen, Würfe auf Täuschen +2
 - **Erhaltene Fähigkeiten**: Gedanken fehlleiten
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Abgetrennter Finger, Gezinkte Würfel, Zungenförmiger Silberanhänger
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Ring des abgetrennten Fingers, Ring des gezinkten Würfels, Zungenförmiger Silberanhänger
 
 ## Sequenz 7 — Kryptologe
 
@@ -41,7 +41,7 @@ Gruppe: Seher · Lehrling · Dieb
 - **Beyonder-Charakteristik von (feste Beyonder)**: Schattenverfluchter Zwerg (Akt 2), Schattenverfluchter Mensch (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Bonusaktion +1, Vorteil bei Würfen auf Nachforschungen, Vorteil bei Würfen auf Heimlichkeit, Übung in Nachforschungen, Würfe auf Nachforschungen +2
 - **Erhaltene Fähigkeiten**: Entschlüsselung, Phantomdoppelgänger, Blößen entschlüsselt, Illusionäre Tarnung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Chiffrierbrille, Gespaltene Spiegelscherbe, Nebelumhang
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Chiffrenreif, Spiegelsplitter-Anhänger, Nebelumhang
 
 ## Sequenz 6 — Feuerdieb
 
@@ -52,7 +52,7 @@ Gruppe: Seher · Lehrling · Dieb
 - **Beyonder-Charakteristik von (feste Beyonder)**: Caïros (Schmuggler des Steinfürsten) (Akt 3), Gerringothe Thorm (Zöllnerin) (Akt 2), Harfner Sulian (Akt 3), Faust Elthira Gossen (Akt 3), Faust Togarr (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Bereich für Kritische Treffer +1, Bewegungsrate +1.5 m, Geübt: Arkane Kunde, Vorteil bei Würfen auf Arkane Kunde
 - **Erhaltene Fähigkeiten**: Macht stehlen, Position rauben, Schritte stehlen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Lampe der gestohlenen Glut, Stiefel der fremden Schritte, Gebrandmarkte Handschuhe
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Halskette der gestohlenen Glut, Stiefel der fremden Schritte, Gebrandmarkte Handschuhe
 
 ## Sequenz 5 — Traumdieb
 
@@ -63,7 +63,7 @@ Gruppe: Seher · Lehrling · Dieb
 - **Beyonder-Charakteristik von (feste Beyonder)**: Olfaith Olumssdottir (Akt 3), Höllenfeuer-Wächter (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Intelligenz +1, Vorteil bei Rettungswürfen auf Intelligenz, Geübt: Motiv erkennen, Würfe auf Heimlichkeit +2
 - **Erhaltene Fähigkeiten**: Qualraub, Gedanken stehlen, Traumeinpflanzung, Qual abwälzen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumnetz-Stirnreif, Gedankenglas, Schleier des Vergessens
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumnetz-Stirnreif, Anhänger gestohlener Gedanken, Umhang des Vergessens
 
 ## Sequenz 4 — Parasit
 
@@ -85,4 +85,4 @@ Gruppe: Seher · Lehrling · Dieb
 - **Beyonder-Charakteristik von (feste Beyonder)**: Phase (Akt 3), Unheiliger Assassine Rycke (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Vorteil bei Rettungswürfen auf Weisheit, Zauberrettungs-SG +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Gesetze täuschen, Große Täuschung, Fehleinschätzung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Falsche Krone, Schiefe Waage, Rückbeißender Krummsäbel
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Falsche Krone, Anhänger der schiefen Waage, Rückbeißender Krummsäbel

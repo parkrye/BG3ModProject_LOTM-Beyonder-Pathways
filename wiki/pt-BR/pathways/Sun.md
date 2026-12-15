@@ -19,7 +19,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Goblin Booyahg (Ato 1), Mefite de Magma (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Vantagem em testes de Apresentação, Resistente a dano radiante, Proficiência em Apresentação, Vantagem em testes de Persuasão, Fraqueza: Desvantagem em testes de Furtividade
 - **Habilidades obtidas**: Louvor, Hino, Canção da Coragem
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Livreto de Hinos, Anel da Luz da Alvorada, Luvas do Coral
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente dos hinos, Anel da Luz da Alvorada, Luvas do Coral
 
 ## Sequência 8 — Suplicante da Luz
 
@@ -30,7 +30,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Mefite de Magma (Ato 1), Mefite de Magma (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Carisma +1, Vantagem em testes de Religião, Proficiência em Religião, Testes de Religião +2
 - **Habilidades obtidas**: Resposta da Luz, Chamar a Luz, Purificação
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Lamparina da Súplica, Bolsa de Sal Purificador, Diadema de Girassóis
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Colar da petição, Colar da purificação, Diadema de Girassóis
 
 ## Sequência 7 — Sumo Sacerdote Solar
 
@@ -41,7 +41,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Atirador Reconstituído (Ato 2), Duelista Reconstituído (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Vantagem em salvaguardas de Carisma, Classe de Armadura +1, Proficiência em Medicina, Vantagem em testes de Intuição
 - **Habilidades obtidas**: Fogo da Radiância, Lâmina Purificadora, Halo Solar, Juramento Sagrado
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Broche Solar, Lamparina da Chama Dourada, Estola dos Juramentos
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Broche Solar, Pingente de chama dourada, Manto dos juramentos
 
 ## Sequência 6 — Notário
 
@@ -63,7 +63,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Punho Saunder (Ato 3), Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +5, Resistência a dano Necrótico, CD para resistir magia +1, Proficiência em Intimidação, Testes de Persuasão +2
 - **Habilidades obtidas**: Luz Sagrada, Luz Purificadora
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Ostensório da Luz Sagrada, Paramento da Radiância, Olho de Cristal Purificador
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente de luz sagrada, Paramento da Radiância, Coroa de cristal purificadora
 
 ## Sequência 4 — Sem Trevas
 
@@ -74,7 +74,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Elemental do Ar (Ato 3), Punho Curandeiro Darbonna (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +5, Ações +1, Imune a Medo, Proficiência em Percepção, Vantagem em testes de Percepção
 - **Habilidades obtidas**: Lança de Luz, Domínio da Luz, Armadura de Luz, Sol Escaldante
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Capa sem Sombra, Glaive de Luz, Relógio de Sol do Meio-Dia
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Capa sem Sombra, Glaive de Luz, Pingente do meio-dia
 
 ## Sequência 3 — Mentor da Justiça
 

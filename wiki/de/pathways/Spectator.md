@@ -19,7 +19,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Salazon (Akt 1), Haseid (Akt 1)
 - **Körperliche Veränderungen**: Spiritualität +6, Vorteil bei Würfen auf Motiv erkennen, Vorteil bei Würfen auf Wahrnehmung, Würfe auf Überzeugen +2, Würfe auf Täuschen +2, Würfe auf Einschüchtern +2, Geübt: Motiv erkennen, Würfe auf Wahrnehmung +2, Schwäche: Nachteil bei Rettungswürfen auf Stärke
 - **Erhaltene Fähigkeiten**: Auge des Zuschauers, Beobachten
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Opernglas, Zerrissene Theaterkarte, Graue Zuschauerhandschuhe
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Reif des Zuschauers, Anhänger des Zuschauers, Graue Zuschauerhandschuhe
 
 ## Sequenz 8 — Telepath
 
@@ -30,7 +30,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Magma-Mephit (Akt 1), Magma-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Spiritualität +5, Weisheit +1, Vorteil bei Rettungswürfen auf Weisheit, Übung in Nachforschungen, Würfe auf Motiv erkennen +2
 - **Erhaltene Fähigkeiten**: Gedankenlesen, Vorhersage, Gedanken anregen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Muschel der inneren Stimme, Spiegelpupillen-Ring, Gedankenweckende Silberglocke
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Muschelhalskette, Spiegelpupillen-Ring, Halskette des Erwachens
 
 ## Sequenz 7 — Psychiater
 
@@ -41,7 +41,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Kressa Bonedaughter (Herrin der Seelen) (Akt 2), Justiziar-Rächer (Akt 2), Justiziar-Rächer (Akt 2)
 - **Körperliche Veränderungen**: Spiritualität +6, Resistent gegen psychischen Schaden., Vorteil bei Würfen auf Heilkunde, Geübt: Heilkunde, Vorteil bei Würfen auf Überzeugen
 - **Erhaltene Fähigkeiten**: Majestät des Drachen, Manieausbruch, Psychologische Suggestion, Psychotherapie, Geistesheilung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumfeder, Fallnotizbuch, Pendel der Manie
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumfederring, Anhänger der Geständnisse, Ring des Wahns
 
 ## Sequenz 6 — Hypnotiseur
 
@@ -52,7 +52,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Fidelian Gydd (Akt 3), Faust Rockbothem (Akt 3)
 - **Körperliche Veränderungen**: Spiritualität +6, Bonusaktion +1, Zauberrettungs-SG +1, Würfe auf Überzeugen +2, Geübt: Auftreten, Vorteil bei Würfen auf Täuschen
 - **Erhaltene Fähigkeiten**: Schuppenhaut, Hypnose, Posthypnotische Suggestion, Psychologische Unsichtbarkeit
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Stehengebliebene Taschenuhr, Schleier der Gleichgültigkeit, Halbschlafender Patientenkittel
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Hypnosependel, Umhang der Gleichgültigkeit, Halbschlafender Patientenkittel
 
 ## Sequenz 5 — Traumwandler
 
@@ -63,7 +63,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Podd (Akt 3), Stahlwächter (Akt 3)
 - **Körperliche Veränderungen**: Spiritualität +6, Weisheit +1, Vorteil bei Rettungswürfen auf Charisma, Geübt: Arkane Kunde, Vorteil bei Würfen auf Heimlichkeit, Schwäche: Nachteil bei Rettungswürfen auf Konstitution
 - **Erhaltene Fähigkeiten**: Traumreise, Traumerosion, Traumeindringen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumpfad-Laterne, Albtraumdorn, Traumseiden-Umhang
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumpfad-Anhänger, Albtraumdorn, Traumseiden-Umhang
 
 ## Sequenz 4 — Manipulator
 
@@ -85,4 +85,4 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Der Imperator (Herrscher des Geistes) (Akt 3), Eiserner Konsul Nuff (Akt 3), Eiserner Konsul Malik der Grausame (Akt 3), Faust-Magier Hartlebury (Akt 3)
 - **Körperliche Veränderungen**: Spiritualität +7, Immun gegen Bezaubert, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Virtuelle Persona: Doppelgänger, Flüchtiger Traum, Gewobener Traum, Gewobener Traum: Weiterweben, Persönlichkeitsspaltung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumwebstuhl-Schiffchen, Ring des gespaltenen Spiegels, Krone des Glaubens
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumwebstuhl-Anhänger, Ring des gespaltenen Spiegels, Krone des Glaubens

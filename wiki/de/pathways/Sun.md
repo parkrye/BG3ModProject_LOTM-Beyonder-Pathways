@@ -19,7 +19,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Goblin-Booyahg (Akt 1), Magma-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Vorteil bei Würfen auf Auftreten, Resistent gegen gleißenden Schaden., Geübt: Auftreten, Vorteil bei Würfen auf Überzeugen, Schwäche: Nachteil bei Würfen auf Heimlichkeit
 - **Erhaltene Fähigkeiten**: Lobpreis, Hymne, Lied des Mutes
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Hymnenheft, Morgenlichtring, Chorhandschuhe
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Hymnen-Anhänger, Morgenlichtring, Chorhandschuhe
 
 ## Sequenz 8 — Lichtbittsteller
 
@@ -30,7 +30,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Magma-Mephit (Akt 1), Magma-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Charisma +1, Vorteil bei Würfen auf Religion, Geübt: Religion, Würfe auf Religion +2
 - **Erhaltene Fähigkeiten**: Antwort des Lichts, Licht rufen, Reinigung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Bittlampe, Läuterungssalz-Beutel, Sonnenblumenkranz
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Halskette der Bitte, Halskette der Läuterung, Sonnenblumenkranz
 
 ## Sequenz 7 — Sonnen-Hohepriester
 
@@ -41,7 +41,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wiederhergestellter Scharfschütze (Akt 2), Wiederhergestellter Duellant (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Vorteil bei Rettungswürfen auf Charisma, Rüstungsklasse +1, Geübt: Heilkunde, Vorteil bei Würfen auf Motiv erkennen
 - **Erhaltene Fähigkeiten**: Feuer des Glanzes, Klinge der Reinigung, Sonnenhalo, Heiliger Eid
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sonnenbrosche, Goldflammenlampe, Stola der Eide
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sonnenbrosche, Goldflammen-Anhänger, Umhang der Schwüre
 
 ## Sequenz 6 — Notar
 
@@ -63,7 +63,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Faust Saunder (Akt 3), Stahlwächter (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +5, Resistenz gegen Nekrotischen Schaden, Zauberrettungs-SG +1, Übung in Einschüchtern, Würfe auf Überzeugen +2
 - **Erhaltene Fähigkeiten**: Heiliges Licht, Reinigendes Licht
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Monstranz des heiligen Lichts, Gleißendes Gewand, Läuterndes Kristallauge
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger des heiligen Lichts, Gleißendes Gewand, Kristallkrone der Läuterung
 
 ## Sequenz 4 — Schattenloser
 
@@ -74,7 +74,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Luftelementar (Akt 3), Faust-Heiler Darbonna (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +5, Aktionen +1, Immun gegen Verängstigt, Geübt: Wahrnehmung, Vorteil bei Würfen auf Wahrnehmung
 - **Erhaltene Fähigkeiten**: Lichtspeer, Domäne des Lichts, Rüstung des Lichts, Lodernde Sonne
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schattenloser Umhang, Gleve des Lichts, Mittagssonnenuhr
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schattenloser Umhang, Gleve des Lichts, Mittagsanhänger
 
 ## Sequenz 3 — Mentor der Gerechtigkeit
 

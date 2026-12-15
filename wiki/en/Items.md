@@ -10,472 +10,472 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 
 ## Sealed Artifacts
 
-Sealed Artifacts are not sold. Beyonder enemies of that pathway and sequence carry them, or you craft one in the Mystic Workshop from a Sequence 5 Characteristic. While equipped, an artifact lets you use the abilities of its pathway and sequence (each once per Short Rest, no Spirituality; passives instead when that sequence has no active abilities), and inflicts one madness. The madness ends when you take it off.
+Sealed Artifacts are not sold. Beyonder enemies of that pathway and sequence carry them, or you craft one in the Mystic Workshop from a Sequence 5 Characteristic. While equipped, an artifact lets you use some of the abilities of its pathway and sequence (artifacts of the same sequence split them between them; each once per Short Rest, no Spirituality; passives instead when that sequence has no active abilities), and inflicts one madness. The madness ends when you take it off.
 
 | Pathway | Seq | Name | Slot | Abilities gained | Madness while equipped |
 |---|---|---|---|---|---|
-| Seer | 9 | Crystal Divination Pendulum | Amulet | Divination, Spirit Vision, Dream Divination | Hysteria |
-| Seer | 9 | Dog-Eared Tarot Deck | Ring | Divination, Spirit Vision, Dream Divination | Panic |
-| Seer | 9 | Prophetic Dream Nightcap | Helmet | Divination, Spirit Vision, Dream Divination | Rigidity |
-| Seer | 8 | Gargoyle Spectacles | Amulet | Paper Dagger, Antics | Hysteria |
-| Seer | 8 | Jester's Red Nose | Helmet | Paper Dagger, Antics | Frenzy |
-| Seer | 8 | Paper-Edge Gloves | Gloves | Paper Dagger, Antics | Psychogenic Visual Impairment |
-| Seer | 7 | Magician's Silk Top Hat | Helmet | Flame Jump, Air Bullet, Magician's Props, Flame Control, Wound Transfer | Violent Impulses |
-| Seer | 7 | Stand-In Rag Doll | Amulet | Flame Jump, Air Bullet, Magician's Props, Flame Control, Wound Transfer | Number Compulsion |
-| Seer | 7 | Hidden Ember Gloves | Gloves | Flame Jump, Air Bullet, Magician's Props, Flame Control, Wound Transfer | Nyctophobia |
+| Seer | 9 | Crystal Divination Pendulum | Amulet | Divination | Hysteria |
+| Seer | 9 | Tarot Ring | Ring | Spirit Vision | Panic |
+| Seer | 9 | Prophetic Dream Nightcap | Helmet | Dream Divination | Rigidity |
+| Seer | 8 | Gargoyle Pendant | Amulet | Paper Dagger | Hysteria |
+| Seer | 8 | Jester's Red Cap | Helmet | Antics | Frenzy |
+| Seer | 8 | Paper-Edge Gloves | Gloves | Paper Dagger | Psychogenic Visual Impairment |
+| Seer | 7 | Magician's Silk Top Hat | Helmet | Flame Jump, Flame Control | Violent Impulses |
+| Seer | 7 | Proxy Charm | Amulet | Air Bullet, Wound Transfer | Number Compulsion |
+| Seer | 7 | Hidden Ember Gloves | Gloves | Magician's Props | Nyctophobia |
 | Seer | 6 | Featureless Mask | Helmet | Face Change | Estrangement |
 | Seer | 6 | Borrowed Hand Gloves | Gloves | Face Change | Estrangement |
-| Seer | 6 | Trail-Seeking Compass | Amulet | Face Change | Memory Gaps |
-| Seer | 5 | Spool of Spirit Body Threads | Gloves | Spirit Body Thread Control: Marionettization, Spirit Body Thread Control: Total Incapacitation, Command of Threads, See Spirit Body Threads | Homicidal Urge |
-| Seer | 5 | Marionette Control Bar | Amulet | Spirit Body Thread Control: Marionettization, Spirit Body Thread Control: Total Incapacitation, Command of Threads, See Spirit Body Threads | Homicidal Urge |
-| Seer | 5 | Threaded Tailcoat | body:ARM_Robe_Body | Spirit Body Thread Control: Marionettization, Spirit Body Thread Control: Total Incapacitation, Command of Threads, See Spirit Body Threads | Rigidity |
-| Seer | 4 | Backward Pocket Watch | Amulet | Marionette Swap, Bizarro Sorcery, Implant Soul Worms, Shapeshift: Animal | Bodily Estrangement |
-| Seer | 4 | Wriggling Worm Ring | Ring | Marionette Swap, Bizarro Sorcery, Implant Soul Worms, Shapeshift: Animal | Estrangement |
-| Seer | 4 | Twisted Beast Hide | Cloak | Marionette Swap, Bizarro Sorcery, Implant Soul Worms, Shapeshift: Animal | Frenzy |
-| Seer | 3 | Faded Chronicle | Amulet | Past Self, Historical Projection | Homicidal Urge |
-| Seer | 3 | Yesterday's Portrait Locket | Amulet | Past Self, Historical Projection | Dissociative Amnesia |
-| Seer | 3 | Coat of History's Gaps | Cloak | Past Self, Historical Projection | Rigidity |
+| Seer | 6 | Tracking Pendulum | Amulet | Face Change | Memory Gaps |
+| Seer | 5 | Spirit Thread Gloves | Gloves | Spirit Body Thread Control: Marionettization, See Spirit Body Threads | Homicidal Urge |
+| Seer | 5 | Marionette Cross Pendant | Amulet | Spirit Body Thread Control: Total Incapacitation | Homicidal Urge |
+| Seer | 5 | Threaded Tailcoat | body:ARM_Robe_Body | Command of Threads | Rigidity |
+| Seer | 4 | Necklace of Reversal | Amulet | Marionette Swap, Shapeshift: Animal | Bodily Estrangement |
+| Seer | 4 | Wriggling Worm Ring | Ring | Bizarro Sorcery | Estrangement |
+| Seer | 4 | Twisted Beast Hide | Cloak | Implant Soul Worms | Frenzy |
+| Seer | 3 | Necklace of a Forgotten Age | Amulet | Past Self | Homicidal Urge |
+| Seer | 3 | Yesterday's Portrait Locket | Amulet | Historical Projection | Dissociative Amnesia |
+| Seer | 3 | Coat of History's Gaps | Cloak | Past Self | Rigidity |
 | Marauder | 9 | Pickpocket Gloves | Gloves | Plunder | Trembling Hands |
 | Marauder | 9 | Soundless Shoes | Boots | Plunder | Rigidity |
 | Marauder | 9 | Ring of Unknown Owner | Ring | Plunder | Rigidity |
-| Marauder | 8 | Severed Finger | Ring | Mislead Thoughts | Trembling Hands |
-| Marauder | 8 | Loaded Dice | Ring | Mislead Thoughts | Rigidity |
+| Marauder | 8 | Severed Finger Ring | Ring | Mislead Thoughts | Trembling Hands |
+| Marauder | 8 | Loaded Die Ring | Ring | Mislead Thoughts | Rigidity |
 | Marauder | 8 | Silver Tongue Pendant | Amulet | Mislead Thoughts | Trembling Hands |
-| Marauder | 7 | Cipher Spectacles | Helmet | Phantom Double, Flaw Decoding, Illusory Concealment | Chronic Paranoia |
-| Marauder | 7 | Split Mirror Shard | Amulet | Phantom Double, Flaw Decoding, Illusory Concealment | Near Fainting |
-| Marauder | 7 | Fog Cloak | Cloak | Phantom Double, Flaw Decoding, Illusory Concealment | Near Fainting |
-| Marauder | 6 | Stolen Ember Lamp | Amulet | Steal Power, Plunder Position, Steal Steps | Memory Gaps |
-| Marauder | 6 | Borrowed Step Boots | Boots | Steal Power, Plunder Position, Steal Steps | Memory Gaps |
-| Marauder | 6 | Branded Gloves | Gloves | Steal Power, Plunder Position, Steal Steps | Estrangement |
-| Marauder | 5 | Dream Net Circlet | Helmet | Steal Thoughts, Dream Implant, Pain Shift | Insomnia |
-| Marauder | 5 | Thought Jar | Amulet | Steal Thoughts, Dream Implant, Pain Shift | Religious Delusion |
-| Marauder | 5 | Veil of Oblivion | Cloak | Steal Thoughts, Dream Implant, Pain Shift | Dissociative Amnesia |
-| Marauder | 4 | Leech Ring | Ring | Body Theft, Parasitize, Parasitize Foe | Insomnia |
-| Marauder | 4 | Borrowed Face Mask | Helmet | Body Theft, Parasitize, Parasitize Foe | Estrangement |
-| Marauder | 4 | Spine-Breathing Leathers | body:ARM_Leather_Body | Body Theft, Parasitize, Parasitize Foe | Frenzy |
-| Marauder | 3 | False Crown | Helmet | Deceive Laws, Grand Deception, Misjudgement | Dissociative Amnesia |
-| Marauder | 3 | Tilted Scales | Amulet | Deceive Laws, Grand Deception, Misjudgement | Chronic Paranoia |
-| Marauder | 3 | Backbiting Scimitar | weapon:WPN_Scimitar | Deceive Laws, Grand Deception, Misjudgement | Chronic Paranoia |
-| Apprentice | 9 | Keyless Key Ring | Ring | Pass Through Door, Open Door, Spiritual Perception | Hysteria |
-| Apprentice | 9 | Door-Drawing Chalk | Gloves | Pass Through Door, Open Door, Spiritual Perception | Self-Harm Urge |
-| Apprentice | 9 | Apprentice's Grey Hood | Helmet | Pass Through Door, Open Door, Spiritual Perception | Trembling Hands |
-| Apprentice | 8 | Traveler's Bracelet | Ring | Trick, Trick: Swap Places | Psychogenic Visual Impairment |
-| Apprentice | 8 | Double-Headed Coin | Ring | Trick, Trick: Swap Places | Suspicion |
-| Apprentice | 8 | Sparking Gloves | Gloves | Trick, Trick: Swap Places | Trembling Hands |
-| Apprentice | 7 | Folded Star Chart | Amulet | Disruption | Near Fainting |
+| Marauder | 7 | Cipher Circlet | Helmet | Phantom Double | Chronic Paranoia |
+| Marauder | 7 | Mirror Shard Pendant | Amulet | Flaw Decoding | Near Fainting |
+| Marauder | 7 | Fog Cloak | Cloak | Illusory Concealment | Near Fainting |
+| Marauder | 6 | Stolen Ember Necklace | Amulet | Steal Power | Memory Gaps |
+| Marauder | 6 | Borrowed Step Boots | Boots | Plunder Position | Memory Gaps |
+| Marauder | 6 | Branded Gloves | Gloves | Steal Steps | Estrangement |
+| Marauder | 5 | Dream Net Circlet | Helmet | Steal Thoughts | Insomnia |
+| Marauder | 5 | Stolen Thought Pendant | Amulet | Dream Implant | Religious Delusion |
+| Marauder | 5 | Cloak of Oblivion | Cloak | Pain Shift | Dissociative Amnesia |
+| Marauder | 4 | Leech Ring | Ring | Body Theft | Insomnia |
+| Marauder | 4 | Borrowed Face Mask | Helmet | Parasitize | Estrangement |
+| Marauder | 4 | Spine-Breathing Leathers | body:ARM_Leather_Body | Parasitize Foe | Frenzy |
+| Marauder | 3 | False Crown | Helmet | Deceive Laws | Dissociative Amnesia |
+| Marauder | 3 | Tilted Scale Pendant | Amulet | Grand Deception | Chronic Paranoia |
+| Marauder | 3 | Backbiting Scimitar | weapon:WPN_Scimitar | Misjudgement | Chronic Paranoia |
+| Apprentice | 9 | Keyless Key Ring | Ring | Pass Through Door | Hysteria |
+| Apprentice | 9 | Doordrawer's Gloves | Gloves | Open Door | Self-Harm Urge |
+| Apprentice | 9 | Apprentice's Grey Hood | Helmet | Spiritual Perception | Trembling Hands |
+| Apprentice | 8 | Traveler's Ring | Ring | Trick | Psychogenic Visual Impairment |
+| Apprentice | 8 | Same-Faced Coin Ring | Ring | Trick: Swap Places | Suspicion |
+| Apprentice | 8 | Sparking Gloves | Gloves | Trick | Trembling Hands |
+| Apprentice | 7 | Constellation Pendant | Amulet | Disruption | Near Fainting |
 | Apprentice | 7 | Starlit Cloak | Cloak | Disruption | Memory Gaps |
 | Apprentice | 7 | Meteorite Fragment Ring | Ring | Disruption | Nyctophobia |
-| Apprentice | 6 | Scribe's Quill | Gloves | Sequence 6: Scribe | Estrangement |
-| Apprentice | 6 | Observation Monocle | Helmet | Sequence 6: Scribe | Hemophobia |
+| Apprentice | 6 | Archivist's Gloves | Gloves | Sequence 6: Scribe | Estrangement |
+| Apprentice | 6 | Observer's Circlet | Helmet | Sequence 6: Scribe | Hemophobia |
 | Apprentice | 6 | Glyph-Carved Coat | body:ARM_StuddedLeather_Body | Sequence 6: Scribe | Dissociative Amnesia |
-| Apprentice | 5 | Needleless Compass | Amulet | Travel, Blink, Invisible Hand | Insomnia |
-| Apprentice | 5 | Boots of the Lost | Boots | Travel, Blink, Invisible Hand | Visual Hallucinations |
-| Apprentice | 5 | Single Empty Glove | Gloves | Travel, Blink, Invisible Hand | Trembling Hands |
-| Apprentice | 4 | Folded Space Box | Amulet | Space Seal, Spatial Rift, Space Concealment | Visual Hallucinations |
-| Apprentice | 4 | Space-Rending Sword | weapon:WPN_Shortsword | Space Seal, Spatial Rift, Space Concealment | Religious Delusion |
-| Apprentice | 4 | Bottomless Pocket Coat | body:ARM_Leather_Body | Space Seal, Spatial Rift, Space Concealment | Chronic Paranoia |
-| Apprentice | 3 | Star Gate Key | Amulet | Astral Wandering, Star Gate | Homicidal Urge |
-| Apprentice | 3 | Stardust Cloak | Cloak | Astral Wandering, Star Gate | Dissociative Amnesia |
-| Apprentice | 3 | Orbiting Ring | Ring | Astral Wandering, Star Gate | Near Fainting |
-| Spectator | 9 | Opera Glasses | Helmet | Observe | Trembling Hands |
-| Spectator | 9 | Torn Theatre Ticket | Amulet | Observe | Trembling Hands |
+| Apprentice | 5 | Wayfinding Pendulum | Amulet | Travel | Insomnia |
+| Apprentice | 5 | Boots of the Lost | Boots | Blink | Visual Hallucinations |
+| Apprentice | 5 | Single Empty Glove | Gloves | Invisible Hand | Trembling Hands |
+| Apprentice | 4 | Pendant of Folded Space | Amulet | Space Seal | Visual Hallucinations |
+| Apprentice | 4 | Space-Rending Sword | weapon:WPN_Shortsword | Spatial Rift | Religious Delusion |
+| Apprentice | 4 | Bottomless Pocket Coat | body:ARM_Leather_Body | Space Concealment | Chronic Paranoia |
+| Apprentice | 3 | Star Gate Key Necklace | Amulet | Astral Wandering | Homicidal Urge |
+| Apprentice | 3 | Stardust Cloak | Cloak | Star Gate | Dissociative Amnesia |
+| Apprentice | 3 | Orbiting Ring | Ring | Astral Wandering | Near Fainting |
+| Spectator | 9 | Audience Circlet | Helmet | Observe | Trembling Hands |
+| Spectator | 9 | Spectator's Pendant | Amulet | Observe | Trembling Hands |
 | Spectator | 9 | Grey Audience Gloves | Gloves | Observe | Trembling Hands |
-| Spectator | 8 | Inner Voice Conch | Amulet | Prediction, Stir Thoughts | Hysteria |
-| Spectator | 8 | Mirror Pupil Ring | Ring | Prediction, Stir Thoughts | Self-Harm Urge |
-| Spectator | 8 | Thought-Stirring Silver Bell | Amulet | Prediction, Stir Thoughts | Self-Harm Urge |
-| Spectator | 7 | Dreamlike Quill | Ring | Burst of Mania, Psychological Suggestion, Psychotherapy, Mind Cure | Number Compulsion |
-| Spectator | 7 | Case Notebook | Amulet | Burst of Mania, Psychological Suggestion, Psychotherapy, Mind Cure | Number Compulsion |
-| Spectator | 7 | Pendulum of Mania | Ring | Burst of Mania, Psychological Suggestion, Psychotherapy, Mind Cure | Number Compulsion |
-| Spectator | 6 | Stopped Pocket Watch | Amulet | Hypnosis, Post-Hypnotic Suggestion, Psychological Invisibility | Nyctophobia |
-| Spectator | 6 | Veil of Indifference | Cloak | Hypnosis, Post-Hypnotic Suggestion, Psychological Invisibility | Estrangement |
-| Spectator | 6 | Half-Asleep Patient Gown | body:ARM_Robe_Body | Hypnosis, Post-Hypnotic Suggestion, Psychological Invisibility | Estrangement |
-| Spectator | 5 | Dreampath Lantern | Amulet | Dream Erosion, Dream Invasion | Religious Delusion |
-| Spectator | 5 | Nightmare Thorn | weapon:WPN_Dagger | Dream Erosion, Dream Invasion | Dissociative Amnesia |
-| Spectator | 5 | Dream Silk Cloak | Cloak | Dream Erosion, Dream Invasion | Auditory Hallucinations |
-| Spectator | 4 | Consciousness Thread Gloves | Gloves | Consciousness Control, Virtual Persona, Dragon's Breath | Religious Delusion |
-| Spectator | 4 | Mind Plague Mask | Helmet | Consciousness Control, Virtual Persona, Dragon's Breath | Chronic Paranoia |
-| Spectator | 4 | Blank Face Ring | Ring | Consciousness Control, Virtual Persona, Dragon's Breath | Estrangement |
-| Spectator | 3 | Dream Loom Shuttle | Amulet | Woven Dream, Woven Dream: Weave Onward, Personality Split | Religious Delusion |
-| Spectator | 3 | Split Mirror Ring | Ring | Woven Dream, Woven Dream: Weave Onward, Personality Split | Dissociative Amnesia |
-| Spectator | 3 | Crown of Belief | Helmet | Woven Dream, Woven Dream: Weave Onward, Personality Split | Hysteria |
-| Secrets Suppliant | 9 | Sealed Petition | Amulet | Make Offering, Secret Knowledge Plea | Psychogenic Visual Impairment |
-| Secrets Suppliant | 9 | Offering Knife | weapon:WPN_Dagger | Make Offering, Secret Knowledge Plea | Self-Harm Urge |
-| Secrets Suppliant | 9 | Prayer Blindfold | Helmet | Make Offering, Secret Knowledge Plea | Self-Harm Urge |
-| Secrets Suppliant | 8 | Brass Ear Trumpet | Helmet | Whispers of Madness | Frenzy |
-| Secrets Suppliant | 8 | Scribbled Scripture Fragment | Amulet | Whispers of Madness | Rigidity |
+| Spectator | 8 | Conch Necklace | Amulet | Prediction | Hysteria |
+| Spectator | 8 | Mirror Pupil Ring | Ring | Stir Thoughts | Self-Harm Urge |
+| Spectator | 8 | Necklace of Awakening | Amulet | Prediction | Self-Harm Urge |
+| Spectator | 7 | Dream Quill Ring | Ring | Burst of Mania, Mind Cure | Number Compulsion |
+| Spectator | 7 | Pendant of Confessions | Amulet | Psychological Suggestion | Number Compulsion |
+| Spectator | 7 | Ring of Mania | Ring | Psychotherapy | Number Compulsion |
+| Spectator | 6 | Hypnotic Pendulum | Amulet | Hypnosis | Nyctophobia |
+| Spectator | 6 | Cloak of Indifference | Cloak | Post-Hypnotic Suggestion | Estrangement |
+| Spectator | 6 | Half-Asleep Patient Gown | body:ARM_Robe_Body | Psychological Invisibility | Estrangement |
+| Spectator | 5 | Dreampath Pendant | Amulet | Dream Erosion | Religious Delusion |
+| Spectator | 5 | Nightmare Thorn | weapon:WPN_Dagger | Dream Invasion | Dissociative Amnesia |
+| Spectator | 5 | Dream Silk Cloak | Cloak | Dream Erosion | Auditory Hallucinations |
+| Spectator | 4 | Consciousness Thread Gloves | Gloves | Consciousness Control | Religious Delusion |
+| Spectator | 4 | Mind Plague Mask | Helmet | Virtual Persona | Chronic Paranoia |
+| Spectator | 4 | Blank Face Ring | Ring | Dragon's Breath | Estrangement |
+| Spectator | 3 | Dream Loom Pendant | Amulet | Woven Dream | Religious Delusion |
+| Spectator | 3 | Split Mirror Ring | Ring | Woven Dream: Weave Onward | Dissociative Amnesia |
+| Spectator | 3 | Crown of Belief | Helmet | Personality Split | Hysteria |
+| Secrets Suppliant | 9 | Black Wax Pendant | Amulet | Make Offering | Psychogenic Visual Impairment |
+| Secrets Suppliant | 9 | Offering Knife | weapon:WPN_Dagger | Secret Knowledge Plea | Self-Harm Urge |
+| Secrets Suppliant | 9 | Prayer Hood | Helmet | Make Offering | Self-Harm Urge |
+| Secrets Suppliant | 8 | Circlet of Listening | Helmet | Whispers of Madness | Frenzy |
+| Secrets Suppliant | 8 | Scribbled Scripture Pendant | Amulet | Whispers of Madness | Rigidity |
 | Secrets Suppliant | 8 | Tongueless Bell Ring | Ring | Whispers of Madness | Self-Harm Urge |
-| Secrets Suppliant | 7 | Blood Flower | Amulet | Shadow Concealment, Shadow Glide | Number Compulsion |
-| Secrets Suppliant | 7 | Shadow-Woven Cloak | Cloak | Shadow Concealment, Shadow Glide | Violent Impulses |
-| Secrets Suppliant | 7 | Shadow Hilt | weapon:WPN_Dagger | Shadow Concealment, Shadow Glide | Number Compulsion |
-| Secrets Suppliant | 6 | Flesh Rose Brooch | Amulet | Flesh Regrowth, Flesh Hide | Near Fainting |
-| Secrets Suppliant | 6 | Inner Thorn Gloves | Gloves | Flesh Regrowth, Flesh Hide | Chronic Paranoia |
-| Secrets Suppliant | 6 | Patched Skin Robe | body:ARM_Robe_Body | Flesh Regrowth, Flesh Hide | Estrangement |
-| Secrets Suppliant | 5 | Black Shepherd's Crook | weapon:WPN_Quarterstaff | Soul Burn, Devour | Visual Hallucinations |
-| Secrets Suppliant | 5 | Lost Sheep Bell | Amulet | Soul Burn, Devour | Bodily Estrangement |
-| Secrets Suppliant | 5 | Torn Mouth Mask | Helmet | Soul Burn, Devour | Frenzy |
-| Secrets Suppliant | 4 | Oath-Inscribed Longsword | weapon:WPN_Longsword | Black Knight's Oath, Shadow Cage, Veil of Flesh and Blood | Homicidal Urge |
-| Secrets Suppliant | 4 | Cage Lantern | Amulet | Black Knight's Oath, Shadow Cage, Veil of Flesh and Blood | Dissociative Amnesia |
-| Secrets Suppliant | 4 | Blood-Clotted Plate | body:ARM_Plate_Body | Black Knight's Oath, Shadow Cage, Veil of Flesh and Blood | Near Fainting |
-| Secrets Suppliant | 3 | Triune Reliquary | Amulet | Shadow Swap, Trinitization | Auditory Hallucinations |
-| Secrets Suppliant | 3 | Forked Scimitar | weapon:WPN_Glaive | Shadow Swap, Trinitization | Dissociative Amnesia |
-| Secrets Suppliant | 3 | Shadow Stand-In Cloak | Cloak | Shadow Swap, Trinitization | Estrangement |
-| Bard | 9 | Hymn Booklet | Amulet | Hymn, Song of Courage | Frenzy |
-| Bard | 9 | Dawnlight Ring | Ring | Hymn, Song of Courage | Hysteria |
-| Bard | 9 | Choir Gloves | Gloves | Hymn, Song of Courage | Trembling Hands |
-| Bard | 8 | Petition Lamp | Amulet | Call Light, Purification | Hysteria |
-| Bard | 8 | Purifying Salt Pouch | Amulet | Call Light, Purification | Panic |
-| Bard | 8 | Sunflower Circlet | Helmet | Call Light, Purification | Psychogenic Visual Impairment |
-| Bard | 7 | Sun Brooch | Amulet | Fire of Radiance, Purifying Blade, Solar Halo, Sacred Oath | Number Compulsion |
-| Bard | 7 | Golden Flame Lamp | Amulet | Fire of Radiance, Purifying Blade, Solar Halo, Sacred Oath | Hemophobia |
-| Bard | 7 | Stole of Oaths | Cloak | Fire of Radiance, Purifying Blade, Solar Halo, Sacred Oath | Number Compulsion |
-| Bard | 6 | Notary Seal Ring | Ring | Declare Valid, Declare Invalid | Violent Impulses |
-| Bard | 6 | Gold Nib Gloves | Gloves | Declare Valid, Declare Invalid | Number Compulsion |
-| Bard | 6 | Mace of Validity | weapon:WPN_Mace | Declare Valid, Declare Invalid | Violent Impulses |
-| Bard | 5 | Holy Light Monstrance | Amulet | Holy Light, Purifying Light | Insomnia |
-| Bard | 5 | Vestment of Radiance | body:ARM_Robe_Body | Holy Light, Purifying Light | Dissociative Amnesia |
-| Bard | 5 | Purifying Crystal Eye | Helmet | Holy Light, Purifying Light | Psychogenic Visual Impairment |
-| Bard | 4 | Shadowless Cloak | Cloak | Spear of Light, Domain of Light, Armour of Light, Blazing Sun | Estrangement |
-| Bard | 4 | Glaive of Light | weapon:WPN_Glaive | Spear of Light, Domain of Light, Armour of Light, Blazing Sun | Religious Delusion |
-| Bard | 4 | Noon Sundial | Amulet | Spear of Light, Domain of Light, Armour of Light, Blazing Sun | Auditory Hallucinations |
-| Bard | 3 | Weight of Justice | Amulet | Light of Justice, Declaration of Justice, Condemnation | Religious Delusion |
-| Bard | 3 | Gauntlet of Condemnation | Gloves | Light of Justice, Declaration of Justice, Condemnation | Violent Impulses |
-| Bard | 3 | Zenith Crown | Helmet | Light of Justice, Declaration of Justice, Condemnation | Auditory Hallucinations |
-| Sailor | 9 | Salt Rope Bracelet | Ring | Shipboard Balance, Scaled Skin, Sailor's Brawn | Panic |
-| Sailor | 9 | Wet Deck Boots | Boots | Shipboard Balance, Scaled Skin, Sailor's Brawn | Suspicion |
-| Sailor | 9 | Shanty Conch | Amulet | Shipboard Balance, Scaled Skin, Sailor's Brawn | Frenzy |
+| Secrets Suppliant | 7 | Blood Flower | Amulet | Shadow Concealment | Number Compulsion |
+| Secrets Suppliant | 7 | Shadow-Woven Cloak | Cloak | Shadow Glide | Violent Impulses |
+| Secrets Suppliant | 7 | Shadow Hilt | weapon:WPN_Dagger | Shadow Concealment | Number Compulsion |
+| Secrets Suppliant | 6 | Flesh Rose Brooch | Amulet | Flesh Regrowth | Near Fainting |
+| Secrets Suppliant | 6 | Inner Thorn Gloves | Gloves | Flesh Hide | Chronic Paranoia |
+| Secrets Suppliant | 6 | Patched Skin Robe | body:ARM_Robe_Body | Flesh Regrowth | Estrangement |
+| Secrets Suppliant | 5 | Black Shepherd's Crook | weapon:WPN_Quarterstaff | Soul Burn | Visual Hallucinations |
+| Secrets Suppliant | 5 | Sheep Bell Necklace | Amulet | Devour | Bodily Estrangement |
+| Secrets Suppliant | 5 | Torn Mouth Mask | Helmet | Soul Burn | Frenzy |
+| Secrets Suppliant | 4 | Oath-Inscribed Longsword | weapon:WPN_Longsword | Black Knight's Oath | Homicidal Urge |
+| Secrets Suppliant | 4 | Birdcage Pendant | Amulet | Shadow Cage | Dissociative Amnesia |
+| Secrets Suppliant | 4 | Blood-Clotted Plate | body:ARM_Plate_Body | Veil of Flesh and Blood | Near Fainting |
+| Secrets Suppliant | 3 | Triune Relic Pendant | Amulet | Shadow Swap | Auditory Hallucinations |
+| Secrets Suppliant | 3 | Forked Scimitar | weapon:WPN_Glaive | Trinitization | Dissociative Amnesia |
+| Secrets Suppliant | 3 | Shadow Stand-In Cloak | Cloak | Shadow Swap | Estrangement |
+| Bard | 9 | Hymn Pendant | Amulet | Hymn | Frenzy |
+| Bard | 9 | Dawnlight Ring | Ring | Song of Courage | Hysteria |
+| Bard | 9 | Choir Gloves | Gloves | Hymn | Trembling Hands |
+| Bard | 8 | Necklace of Petition | Amulet | Call Light | Hysteria |
+| Bard | 8 | Necklace of Purification | Amulet | Purification | Panic |
+| Bard | 8 | Sunflower Circlet | Helmet | Call Light | Psychogenic Visual Impairment |
+| Bard | 7 | Sun Brooch | Amulet | Fire of Radiance, Sacred Oath | Number Compulsion |
+| Bard | 7 | Golden Flame Pendant | Amulet | Purifying Blade | Hemophobia |
+| Bard | 7 | Cloak of Oaths | Cloak | Solar Halo | Number Compulsion |
+| Bard | 6 | Notary Seal Ring | Ring | Declare Valid | Violent Impulses |
+| Bard | 6 | Gold Nib Gloves | Gloves | Declare Invalid | Number Compulsion |
+| Bard | 6 | Mace of Validity | weapon:WPN_Mace | Declare Valid | Violent Impulses |
+| Bard | 5 | Holy Light Pendant | Amulet | Holy Light | Insomnia |
+| Bard | 5 | Vestment of Radiance | body:ARM_Robe_Body | Purifying Light | Dissociative Amnesia |
+| Bard | 5 | Crystal Crown of Purification | Helmet | Holy Light | Psychogenic Visual Impairment |
+| Bard | 4 | Shadowless Cloak | Cloak | Spear of Light, Blazing Sun | Estrangement |
+| Bard | 4 | Glaive of Light | weapon:WPN_Glaive | Domain of Light | Religious Delusion |
+| Bard | 4 | Noon Pendant | Amulet | Armour of Light | Auditory Hallucinations |
+| Bard | 3 | Weight of Justice | Amulet | Light of Justice | Religious Delusion |
+| Bard | 3 | Gauntlet of Condemnation | Gloves | Declaration of Justice | Violent Impulses |
+| Bard | 3 | Zenith Crown | Helmet | Condemnation | Auditory Hallucinations |
+| Sailor | 9 | Salt Rope Ring | Ring | Shipboard Balance | Panic |
+| Sailor | 9 | Wet Deck Boots | Boots | Scaled Skin | Suspicion |
+| Sailor | 9 | Shanty Conch Necklace | Amulet | Sailor's Brawn | Frenzy |
 | Sailor | 8 | Knuckles of Fury | Gloves | Fury | Trembling Hands |
-| Sailor | 8 | Storm Earring | Ring | Fury | Self-Harm Urge |
-| Sailor | 8 | Brine Flask | Amulet | Fury | Frenzy |
-| Sailor | 7 | Thunder God's Roar | Amulet | Water Whip, Tailwind | Number Compulsion |
-| Sailor | 7 | Navigator's Sextant | Amulet | Water Whip, Tailwind | Hemophobia |
-| Sailor | 7 | Tide Cutlass | weapon:WPN_Scimitar | Water Whip, Tailwind | Nyctophobia |
-| Sailor | 6 | Wind Bell Cloak | Cloak | Ride the Wind, Wind Blade, Gust | Near Fainting |
-| Sailor | 6 | Storm Petrel Feather | Helmet | Ride the Wind, Wind Blade, Gust | Near Fainting |
-| Sailor | 6 | Sailcloth Vest | body:ARM_Leather_Body | Ride the Wind, Wind Blade, Gust | Auditory Hallucinations |
-| Sailor | 5 | Songster's Harp String | Amulet | Call Lightning, Thunderous Roar, Song of Alacrity, Song of the Sea | Homicidal Urge |
-| Sailor | 5 | Thunder Drumstick | weapon:WPN_Mace | Call Lightning, Thunderous Roar, Song of Alacrity, Song of the Sea | Homicidal Urge |
-| Sailor | 5 | Coral Crown | Helmet | Call Lightning, Thunderous Roar, Song of Alacrity, Song of the Sea | Auditory Hallucinations |
-| Sailor | 4 | Storm Idol | Amulet | Summon Storm, Tidal Wave, Earthquake, Lava Eruption | Bodily Estrangement |
-| Sailor | 4 | Tsunami Trident | weapon:WPN_Trident | Summon Storm, Tidal Wave, Earthquake, Lava Eruption | Visual Hallucinations |
-| Sailor | 4 | Shipwreck Sail Robe | body:ARM_Robe_Body | Summon Storm, Tidal Wave, Earthquake, Lava Eruption | Panic |
-| Sailor | 3 | Crown of the Tides | Helmet | Forest of Lightning, Hurricane, Sonic Boom | Chronic Paranoia |
-| Sailor | 3 | Abyssal Anchor | weapon:WPN_Warhammer | Forest of Lightning, Hurricane, Sonic Boom | Religious Delusion |
-| Sailor | 3 | Lightning-Struck Eye | Ring | Forest of Lightning, Hurricane, Sonic Boom | Frenzy |
-| Reader | 9 | Speed-Reading Lens | Amulet | Speed Reading | Self-Harm Urge |
-| Reader | 9 | Marginalia Nib | Ring | Speed Reading | Suspicion |
-| Reader | 9 | Weakness Index Card | Gloves | Speed Reading | Hysteria |
-| Reader | 8 | Scholar's Bookmark | Amulet | Deduce, Scrutiny, Advice | Psychogenic Visual Impairment |
-| Reader | 8 | Empty Thinking Pipe | Amulet | Deduce, Scrutiny, Advice | Self-Harm Urge |
-| Reader | 8 | Clue Notebook | Ring | Deduce, Scrutiny, Advice | Frenzy |
+| Sailor | 8 | Gale-Bone Ring | Ring | Fury | Self-Harm Urge |
+| Sailor | 8 | Brine Pendant | Amulet | Fury | Frenzy |
+| Sailor | 7 | Thunder God's Roar | Amulet | Water Whip | Number Compulsion |
+| Sailor | 7 | Navigator's Pendant | Amulet | Tailwind | Hemophobia |
+| Sailor | 7 | Tide Cutlass | weapon:WPN_Scimitar | Water Whip | Nyctophobia |
+| Sailor | 6 | Wind Bell Cloak | Cloak | Ride the Wind | Near Fainting |
+| Sailor | 6 | Stormbird Feather Cap | Helmet | Wind Blade | Near Fainting |
+| Sailor | 6 | Sailcloth Vest | body:ARM_Leather_Body | Gust | Auditory Hallucinations |
+| Sailor | 5 | Songster's Harp String | Amulet | Call Lightning, Song of the Sea | Homicidal Urge |
+| Sailor | 5 | Thunder Drumstick | weapon:WPN_Mace | Thunderous Roar | Homicidal Urge |
+| Sailor | 5 | Coral Crown | Helmet | Song of Alacrity | Auditory Hallucinations |
+| Sailor | 4 | Storm Idol Pendant | Amulet | Summon Storm, Lava Eruption | Bodily Estrangement |
+| Sailor | 4 | Tsunami Trident | weapon:WPN_Trident | Tidal Wave | Visual Hallucinations |
+| Sailor | 4 | Shipwreck Sail Robe | body:ARM_Robe_Body | Earthquake | Panic |
+| Sailor | 3 | Crown of the Tides | Helmet | Forest of Lightning | Chronic Paranoia |
+| Sailor | 3 | Abyssal Anchor | weapon:WPN_Warhammer | Hurricane | Religious Delusion |
+| Sailor | 3 | Lightning Eye Ring | Ring | Sonic Boom | Frenzy |
+| Reader | 9 | Pendant of Swift Reading | Amulet | Speed Reading | Self-Harm Urge |
+| Reader | 9 | Marginalia Ring | Ring | Speed Reading | Suspicion |
+| Reader | 9 | Weakness Index Gloves | Gloves | Speed Reading | Hysteria |
+| Reader | 8 | Scholar's Pendant | Amulet | Deduce | Psychogenic Visual Impairment |
+| Reader | 8 | Pendant of Contemplation | Amulet | Scrutiny | Self-Harm Urge |
+| Reader | 8 | Ring of Clues | Ring | Advice | Frenzy |
 | Reader | 7 | Iron-Bound Tome | weapon:WPN_Mace | Detective's Martial Arts | Chronic Paranoia |
-| Reader | 7 | Forbidden Archive Key | Amulet | Detective's Martial Arts | Number Compulsion |
+| Reader | 7 | Forbidden Archive Key Necklace | Amulet | Detective's Martial Arts | Number Compulsion |
 | Reader | 7 | Librarian's Grey Cloak | Cloak | Detective's Martial Arts | Nyctophobia |
-| Reader | 6 | Multifocal Glasses | Helmet | Analysis | Number Compulsion |
-| Reader | 6 | Endless Chalk | Gloves | Analysis | Violent Impulses |
+| Reader | 6 | Multifocal Circlet | Helmet | Analysis | Number Compulsion |
+| Reader | 6 | Chalk Gloves | Gloves | Analysis | Violent Impulses |
 | Reader | 6 | Errata Ring | Ring | Analysis | Near Fainting |
-| Reader | 5 | Chained Primer | Amulet | Arcane Art: Knowledge Burst, Arcane Art: Concept Lock, Arcane Art: Mana Chains | Visual Hallucinations |
-| Reader | 5 | Sealing Ink Gloves | Gloves | Arcane Art: Knowledge Burst, Arcane Art: Concept Lock, Arcane Art: Mana Chains | Bodily Estrangement |
-| Reader | 5 | Loose-Leaf Cloak | Cloak | Arcane Art: Knowledge Burst, Arcane Art: Concept Lock, Arcane Art: Mana Chains | Auditory Hallucinations |
-| Reader | 4 | Prophecy Scroll | Amulet | Prophecy, Future Sight, Ominous Prophecy | Bodily Estrangement |
-| Reader | 4 | Doom-Writing Quill | Gloves | Prophecy, Future Sight, Ominous Prophecy | Dissociative Amnesia |
-| Reader | 4 | Rewinding Hourglass Ring | Ring | Prophecy, Future Sight, Ominous Prophecy | Dissociative Amnesia |
-| Reader | 3 | Glass Eye of Cognition | Helmet | Cognition: All Weaknesses, Lever of the World, Perceive Laws | Insomnia |
-| Reader | 3 | Codex of Laws | Amulet | Cognition: All Weaknesses, Lever of the World, Perceive Laws | Estrangement |
-| Reader | 3 | Lever Ring | Ring | Cognition: All Weaknesses, Lever of the World, Perceive Laws | Trembling Hands |
-| Monster | 9 | Cracked Compass | Amulet | Range of Luck, Omen Sense | Frenzy |
-| Monster | 9 | Four-Leaf Locket | Amulet | Range of Luck, Omen Sense | Trembling Hands |
-| Monster | 9 | Crow Feather Ring | Ring | Range of Luck, Omen Sense | Frenzy |
-| Monster | 8 | Brass Abacus | Gloves | Precise Calculation | Self-Harm Urge |
-| Monster | 8 | Gear Monocle | Helmet | Precise Calculation | Panic |
-| Monster | 8 | Pendulum Pocket Watch | Amulet | Precise Calculation | Psychogenic Visual Impairment |
-| Monster | 7 | Probability Dice | Ring | Luck in Advance, Lucky Strike, Lucky Strike: Spend Fate | Near Fainting |
-| Monster | 7 | Two-Headed Silver Coin | Ring | Luck in Advance, Lucky Strike, Lucky Strike: Spend Fate | Estrangement |
-| Monster | 7 | Inverted Horseshoe | Boots | Luck in Advance, Lucky Strike, Lucky Strike: Spend Fate | Chronic Paranoia |
-| Monster | 6 | Bell of Calamity | Amulet | Calamity Verdict, Induce Calamity, Mind Storm | Hemophobia |
-| Monster | 6 | Storm Lens | Helmet | Calamity Verdict, Induce Calamity, Mind Storm | Violent Impulses |
-| Monster | 6 | Mirror Shard Cloak | Cloak | Calamity Verdict, Induce Calamity, Mind Storm | Chronic Paranoia |
+| Reader | 5 | Chained Pendant | Amulet | Arcane Art: Knowledge Burst | Visual Hallucinations |
+| Reader | 5 | Sealing Ink Gloves | Gloves | Arcane Art: Concept Lock | Bodily Estrangement |
+| Reader | 5 | Loose-Leaf Cloak | Cloak | Arcane Art: Mana Chains | Auditory Hallucinations |
+| Reader | 4 | Pendant of Prophecy | Amulet | Prophecy | Bodily Estrangement |
+| Reader | 4 | Doomwriter Gloves | Gloves | Future Sight | Dissociative Amnesia |
+| Reader | 4 | Rewinding Hourglass Ring | Ring | Ominous Prophecy | Dissociative Amnesia |
+| Reader | 3 | Circlet of Cognition | Helmet | Cognition: All Weaknesses | Insomnia |
+| Reader | 3 | Pendant of Laws | Amulet | Lever of the World | Estrangement |
+| Reader | 3 | Lever Ring | Ring | Perceive Laws | Trembling Hands |
+| Monster | 9 | Pendulum of Peril | Amulet | Range of Luck | Frenzy |
+| Monster | 9 | Four-Leaf Locket | Amulet | Omen Sense | Trembling Hands |
+| Monster | 9 | Crow Feather Ring | Ring | Range of Luck | Frenzy |
+| Monster | 8 | Abacus Gloves | Gloves | Precise Calculation | Self-Harm Urge |
+| Monster | 8 | Cogwheel Circlet | Helmet | Precise Calculation | Panic |
+| Monster | 8 | Precise Pendulum | Amulet | Precise Calculation | Psychogenic Visual Impairment |
+| Monster | 7 | Probability Die Ring | Ring | Luck in Advance | Near Fainting |
+| Monster | 7 | Two-Headed Coin Ring | Ring | Lucky Strike | Estrangement |
+| Monster | 7 | Upturned Horseshoe Boots | Boots | Lucky Strike: Spend Fate | Chronic Paranoia |
+| Monster | 6 | Doom Bell Necklace | Amulet | Calamity Verdict | Hemophobia |
+| Monster | 6 | Storm Hood | Helmet | Induce Calamity | Violent Impulses |
+| Monster | 6 | Mirror Shard Cloak | Cloak | Mind Storm | Chronic Paranoia |
 | Monster | 5 | Shining Laurel Crown | Helmet | Share Luck | Bodily Estrangement |
 | Monster | 5 | Triumphal Dagger | weapon:WPN_Shortsword | Share Luck | Frenzy |
-| Monster | 5 | Golden Thread of Fortune | Gloves | Share Luck | Homicidal Urge |
-| Monster | 4 | Coffin Nail Ring | Ring | Chain of Misfortune, Field of Ill Fate, Misfortune Transfer | Homicidal Urge |
-| Monster | 4 | Black Cat Cloak | Cloak | Chain of Misfortune, Field of Ill Fate, Misfortune Transfer | Trembling Hands |
-| Monster | 4 | Scapegoat Doll | Amulet | Chain of Misfortune, Field of Ill Fate, Misfortune Transfer | Insomnia |
-| Monster | 3 | Shifting Die | Ring | Fate Reversal | Hysteria |
-| Monster | 3 | Inverted Hourglass | Amulet | Fate Reversal | Visual Hallucinations |
+| Monster | 5 | Golden Thread Gloves | Gloves | Share Luck | Homicidal Urge |
+| Monster | 4 | Coffin Nail Ring | Ring | Chain of Misfortune | Homicidal Urge |
+| Monster | 4 | Black Cat Cloak | Cloak | Field of Ill Fate | Trembling Hands |
+| Monster | 4 | Charm of Atonement | Amulet | Misfortune Transfer | Insomnia |
+| Monster | 3 | Shifting Die Ring | Ring | Fate Reversal | Hysteria |
+| Monster | 3 | Necklace of Backflow | Amulet | Fate Reversal | Visual Hallucinations |
 | Monster | 3 | Kaleidoscope Helm | Helmet | Fate Reversal | Frenzy |
 | Corpse Collector | 9 | Corpse-Reeking Gloves | Gloves | Corpse Collection | Self-Harm Urge |
-| Corpse Collector | 9 | Grave-Chilled Coin | Ring | Corpse Collection | Psychogenic Visual Impairment |
-| Corpse Collector | 9 | Bone Needle | Amulet | Corpse Collection | Frenzy |
-| Corpse Collector | 8 | Soiled Coffin Nail | Ring | Spirit Communion | Trembling Hands |
-| Corpse Collector | 8 | Worn Epitaph Fragment | Amulet | Spirit Communion | Auditory Hallucinations |
-| Corpse Collector | 8 | Mourner's Bell | Ring | Spirit Communion | Self-Harm Urge |
-| Corpse Collector | 7 | Twilight Mask | Amulet | Attach Vengeful Spirit, Vengeful Spirit's Curse, Call Vengeful Spirit | Auditory Hallucinations |
-| Corpse Collector | 7 | Séance Veil | Helmet | Attach Vengeful Spirit, Vengeful Spirit's Curse, Call Vengeful Spirit | Nyctophobia |
-| Corpse Collector | 7 | Grudge Doll | Ring | Attach Vengeful Spirit, Vengeful Spirit's Curse, Call Vengeful Spirit | Memory Gaps |
-| Corpse Collector | 6 | Soul Guiding Lantern | Amulet | Raise the Dead, Summon Corpse, Words of the Dead | Memory Gaps |
-| Corpse Collector | 6 | Tongue of the Dead | Ring | Raise the Dead, Summon Corpse, Words of the Dead | Auditory Hallucinations |
-| Corpse Collector | 6 | Glaive of the Dead Shepherd | weapon:WPN_Glaive | Raise the Dead, Summon Corpse, Words of the Dead | Number Compulsion |
-| Corpse Collector | 5 | Underworld Gate Key | Amulet | Gate of the Underworld, Open the Underworld, Underworld Vines, Recall the Dead, Undead Army | Insomnia |
-| Corpse Collector | 5 | Underworld Vine Bracelet | Gloves | Gate of the Underworld, Open the Underworld, Underworld Vines, Recall the Dead, Undead Army | Insomnia |
-| Corpse Collector | 5 | Door-Bolt Plate | body:ARM_HalfPlate_Body | Gate of the Underworld, Open the Underworld, Underworld Vines, Recall the Dead, Undead Army | Rigidity |
-| Corpse Collector | 4 | Stilled Heart | Amulet | Spirit Form, Spirit World Travel | Estrangement |
-| Corpse Collector | 4 | Reaper's Ring | Ring | Spirit Form, Spirit World Travel | Homicidal Urge |
-| Corpse Collector | 4 | Spirit Body Shroud | Cloak | Spirit Form, Spirit World Travel | Visual Hallucinations |
-| Corpse Collector | 3 | Oar of the River of the Dead | weapon:WPN_Quarterstaff | Gaze of Death, Twilight Storm, Underworld Voyage | Dissociative Amnesia |
-| Corpse Collector | 3 | Twilight Boat Lamp | Amulet | Gaze of Death, Twilight Storm, Underworld Voyage | Auditory Hallucinations |
-| Corpse Collector | 3 | Eye That Saw Death | Ring | Gaze of Death, Twilight Storm, Underworld Voyage | Psychogenic Visual Impairment |
-| Sleepless | 9 | Night-Burning Candle | Amulet | Vigil, Night's Grace | Trembling Hands |
-| Sleepless | 9 | Unclosing Eyelid | Ring | Vigil, Night's Grace | Psychogenic Visual Impairment |
-| Sleepless | 9 | Dusk Gloves | Gloves | Vigil, Night's Grace | Frenzy |
-| Sleepless | 8 | Peaceful Hair | Ring | Midnight Poem: Fear, Midnight Poem: Repose, Midnight Poem: Sleep | Hysteria |
-| Sleepless | 8 | Midnight Nib | Ring | Midnight Poem: Fear, Midnight Poem: Repose, Midnight Poem: Sleep | Auditory Hallucinations |
-| Sleepless | 8 | Lullaby Bell | Amulet | Midnight Poem: Fear, Midnight Poem: Repose, Midnight Poem: Sleep | Hysteria |
-| Sleepless | 7 | Mask of the Restless | Helmet | Lull to Sleep, Nightmare, Curtain of Night | Memory Gaps |
-| Sleepless | 7 | Dream Thread Cloak | Cloak | Lull to Sleep, Nightmare, Curtain of Night | Violent Impulses |
-| Sleepless | 7 | Feather of Slumber | Ring | Lull to Sleep, Nightmare, Curtain of Night | Number Compulsion |
-| Sleepless | 6 | Requiem Bell | Amulet | Requiem, Soul Incitement | Near Fainting |
-| Sleepless | 6 | Soothing Strings | Ring | Requiem, Soul Incitement | Auditory Hallucinations |
-| Sleepless | 6 | Sleeper's Scimitar | weapon:WPN_Scimitar | Requiem, Soul Incitement | Chronic Paranoia |
-| Sleepless | 5 | Leather Spirit Drum | Amulet | Call Spirit, Spirit Warlock's Curse, Exorcism | Visual Hallucinations |
-| Sleepless | 5 | Soul-Calling Bone Pipe | Ring | Call Spirit, Spirit Warlock's Curse, Exorcism | Religious Delusion |
-| Sleepless | 5 | Exorcist's Robe | body:ARM_Robe_Body | Call Spirit, Spirit Warlock's Curse, Exorcism | Chronic Paranoia |
-| Sleepless | 4 | Night Patrol Lantern | Amulet | Night Watch, Invisible Hair, Ill Fate | Homicidal Urge |
-| Sleepless | 4 | Black Tress | Gloves | Night Watch, Invisible Hair, Ill Fate | Insomnia |
-| Sleepless | 4 | Cloak of Endless Night | Cloak | Night Watch, Invisible Hair, Ill Fate | Psychogenic Visual Impairment |
-| Sleepless | 3 | Black Mitre | Helmet | Darkness of Ruin, Aura of Fear, Darkness Blink | Visual Hallucinations |
-| Sleepless | 3 | Orb of Darkness of Ruin | Ring | Darkness of Ruin, Aura of Fear, Darkness Blink | Religious Delusion |
-| Sleepless | 3 | Shadowstep Shoes | Boots | Darkness of Ruin, Aura of Fear, Darkness Blink | Dissociative Amnesia |
+| Corpse Collector | 9 | Grave Coin Ring | Ring | Corpse Collection | Psychogenic Visual Impairment |
+| Corpse Collector | 9 | Bone Needle Necklace | Amulet | Corpse Collection | Frenzy |
+| Corpse Collector | 8 | Grave-Soiled Coffin Nail Ring | Ring | Spirit Communion | Trembling Hands |
+| Corpse Collector | 8 | Gravestone Shard Pendant | Amulet | Spirit Communion | Auditory Hallucinations |
+| Corpse Collector | 8 | Mourner's Ring | Ring | Spirit Communion | Self-Harm Urge |
+| Corpse Collector | 7 | Twilight Pendant | Amulet | Attach Vengeful Spirit | Auditory Hallucinations |
+| Corpse Collector | 7 | Séance Hood | Helmet | Vengeful Spirit's Curse | Nyctophobia |
+| Corpse Collector | 7 | Ring of the Vengeful Ghost | Ring | Call Vengeful Spirit | Memory Gaps |
+| Corpse Collector | 6 | Pendant of Guidance | Amulet | Raise the Dead | Memory Gaps |
+| Corpse Collector | 6 | Dead Man's Tongue Ring | Ring | Summon Corpse | Auditory Hallucinations |
+| Corpse Collector | 6 | Glaive of the Dead Shepherd | weapon:WPN_Glaive | Words of the Dead | Number Compulsion |
+| Corpse Collector | 5 | Underworld Key Necklace | Amulet | Gate of the Underworld, Recall the Dead | Insomnia |
+| Corpse Collector | 5 | Underworld Vine Bracelet | Gloves | Open the Underworld, Undead Army | Insomnia |
+| Corpse Collector | 5 | Door-Bolt Plate | body:ARM_HalfPlate_Body | Underworld Vines | Rigidity |
+| Corpse Collector | 4 | Stilled Heart | Amulet | Spirit Form | Estrangement |
+| Corpse Collector | 4 | Reaper's Ring | Ring | Spirit World Travel | Homicidal Urge |
+| Corpse Collector | 4 | Spirit Body Shroud | Cloak | Spirit Form | Visual Hallucinations |
+| Corpse Collector | 3 | Oar of the River of the Dead | weapon:WPN_Quarterstaff | Gaze of Death | Dissociative Amnesia |
+| Corpse Collector | 3 | Necklace of Twilight | Amulet | Twilight Storm | Auditory Hallucinations |
+| Corpse Collector | 3 | Ring That Saw Death | Ring | Underworld Voyage | Psychogenic Visual Impairment |
+| Sleepless | 9 | Nightflame Necklace | Amulet | Vigil | Trembling Hands |
+| Sleepless | 9 | Ring of Sleeplessness | Ring | Night's Grace | Psychogenic Visual Impairment |
+| Sleepless | 9 | Dusk Gloves | Gloves | Vigil | Frenzy |
+| Sleepless | 8 | Peaceful Hair Ring | Ring | Midnight Poem: Fear | Hysteria |
+| Sleepless | 8 | Midnight Ring | Ring | Midnight Poem: Repose | Auditory Hallucinations |
+| Sleepless | 8 | Lullaby Bell Necklace | Amulet | Midnight Poem: Sleep | Hysteria |
+| Sleepless | 7 | Mask of the Restless | Helmet | Lull to Sleep | Memory Gaps |
+| Sleepless | 7 | Dream Thread Cloak | Cloak | Nightmare | Violent Impulses |
+| Sleepless | 7 | Owl Feather Ring | Ring | Curtain of Night | Number Compulsion |
+| Sleepless | 6 | Requiem Necklace | Amulet | Requiem | Near Fainting |
+| Sleepless | 6 | Lute String Ring | Ring | Soul Incitement | Auditory Hallucinations |
+| Sleepless | 6 | Sleeper's Scimitar | weapon:WPN_Scimitar | Requiem | Chronic Paranoia |
+| Sleepless | 5 | Spirit Drum Charm | Amulet | Call Spirit | Visual Hallucinations |
+| Sleepless | 5 | Bone Pipe Ring | Ring | Spirit Warlock's Curse | Religious Delusion |
+| Sleepless | 5 | Exorcist's Robe | body:ARM_Robe_Body | Exorcism | Chronic Paranoia |
+| Sleepless | 4 | Watcher's Pendant | Amulet | Night Watch | Homicidal Urge |
+| Sleepless | 4 | Black-Tress Gloves | Gloves | Invisible Hair | Insomnia |
+| Sleepless | 4 | Cloak of Endless Night | Cloak | Ill Fate | Psychogenic Visual Impairment |
+| Sleepless | 3 | Black Mitre | Helmet | Darkness of Ruin | Visual Hallucinations |
+| Sleepless | 3 | Ring of the Ruinous Orb | Ring | Aura of Fear | Religious Delusion |
+| Sleepless | 3 | Shadowstep Shoes | Boots | Darkness Blink | Dissociative Amnesia |
 | Warrior | 9 | Blood-Soaked Wraps | Gloves | Catch Breath | Trembling Hands |
-| Warrior | 9 | Worn Whetstone | Ring | Catch Breath | Hysteria |
+| Warrior | 9 | Whetstone Ring | Ring | Catch Breath | Hysteria |
 | Warrior | 9 | Veteran's Helm | Helmet | Catch Breath | Auditory Hallucinations |
 | Warrior | 8 | Proof of Glory | Amulet | Flurry | Violent Impulses |
 | Warrior | 8 | Iron Knuckles | Gloves | Flurry | Panic |
-| Warrior | 8 | Arena Champion's Sash | Amulet | Flurry | Self-Harm Urge |
-| Warrior | 7 | Sheath of a Hundred Blades | Ring | Weapon Unleash, Flow of Battle | Chronic Paranoia |
-| Warrior | 7 | Sweeping Greatsword | weapon:WPN_Greatsword | Weapon Unleash, Flow of Battle | Hemophobia |
-| Warrior | 7 | Duelist's Cloak | Cloak | Weapon Unleash, Flow of Battle | Number Compulsion |
-| Warrior | 6 | Dawn Scale Armour | body:ARM_ScaleMail_Body | Storm of Light, Dawn, Dawn Armour | Memory Gaps |
-| Warrior | 6 | Dawn-Imbued Hilt | Ring | Storm of Light, Dawn, Dawn Armour | Hemophobia |
-| Warrior | 6 | Sunrise Helm | Helmet | Storm of Light, Dawn, Dawn Armour | Violent Impulses |
-| Warrior | 5 | Guardian's Shield Boss | Amulet | Oath of Protection, Guard Stance | Insomnia |
-| Warrior | 5 | Ring of Oaths | Ring | Oath of Protection, Guard Stance | Religious Delusion |
-| Warrior | 5 | Boots of the Steadfast | Boots | Oath of Protection, Guard Stance | Rigidity |
-| Warrior | 4 | Demon-Slaying Silver Nail | Ring | Enchant Weapon, Spot Weakness, Concoct Medicine, Doppelganger, Mythical Form: Giant | Bodily Estrangement |
-| Warrior | 4 | Giant's Blood Belt | Amulet | Enchant Weapon, Spot Weakness, Concoct Medicine, Doppelganger, Mythical Form: Giant | Insomnia |
-| Warrior | 4 | Hunter's Bandolier | Cloak | Enchant Weapon, Spot Weakness, Concoct Medicine, Doppelganger, Mythical Form: Giant | Chronic Paranoia |
-| Warrior | 3 | Mercury Longsword | weapon:WPN_Longsword | Silver Blade, Mercury Form, Light Concealment | Visual Hallucinations |
-| Warrior | 3 | Mercury Heart | Amulet | Silver Blade, Mercury Form, Light Concealment | Trembling Hands |
-| Warrior | 3 | Silver Scale Cuirass | body:ARM_HalfPlate_Body | Silver Blade, Mercury Form, Light Concealment | Violent Impulses |
+| Warrior | 8 | Arena Champion's Necklace | Amulet | Flurry | Self-Harm Urge |
+| Warrior | 7 | Ring of a Hundred Sheaths | Ring | Weapon Unleash | Chronic Paranoia |
+| Warrior | 7 | Sweeping Greatsword | weapon:WPN_Greatsword | Flow of Battle | Hemophobia |
+| Warrior | 7 | Duelist's Cloak | Cloak | Weapon Unleash | Number Compulsion |
+| Warrior | 6 | Dawn Scale Armour | body:ARM_ScaleMail_Body | Storm of Light | Memory Gaps |
+| Warrior | 6 | Ring of Dawn | Ring | Dawn | Hemophobia |
+| Warrior | 6 | Sunrise Helm | Helmet | Dawn Armour | Violent Impulses |
+| Warrior | 5 | Guardian's Shield Boss | Amulet | Oath of Protection | Insomnia |
+| Warrior | 5 | Ring of Oaths | Ring | Guard Stance | Religious Delusion |
+| Warrior | 5 | Boots of the Steadfast | Boots | Oath of Protection | Rigidity |
+| Warrior | 4 | Silver Nail Ring | Ring | Enchant Weapon, Doppelganger | Bodily Estrangement |
+| Warrior | 4 | Giant's Blood Necklace | Amulet | Spot Weakness, Mythical Form: Giant | Insomnia |
+| Warrior | 4 | Demon Hunter's Cloak | Cloak | Concoct Medicine | Chronic Paranoia |
+| Warrior | 3 | Mercury Longsword | weapon:WPN_Longsword | Silver Blade | Visual Hallucinations |
+| Warrior | 3 | Mercury Heart | Amulet | Mercury Form | Trembling Hands |
+| Warrior | 3 | Silver Scale Cuirass | body:ARM_HalfPlate_Body | Light Concealment | Violent Impulses |
 | Apothecary | 9 | Brass Mortar and Pestle | Amulet | Compound | Trembling Hands |
 | Apothecary | 9 | Poison Herb Gloves | Gloves | Compound | Suspicion |
 | Apothecary | 9 | Bitter Root Ring | Ring | Compound | Hysteria |
-| Apothecary | 8 | Bone Whistle | Amulet | Tame Beast | Psychogenic Visual Impairment |
+| Apothecary | 8 | Bone Whistle Necklace | Amulet | Tame Beast | Psychogenic Visual Impairment |
 | Apothecary | 8 | Wolf Hide Boots | Boots | Tame Beast | Trembling Hands |
 | Apothecary | 8 | Bite-Marked Leather Gloves | Gloves | Tame Beast | Trembling Hands |
-| Apothecary | 7 | Ring of the Crimson Moon | Ring | Vampiric Form, Blood Drain, Vampiric Enthrallment, Dark Arts | Nyctophobia |
-| Apothecary | 7 | Fang Dagger | weapon:WPN_Dagger | Vampiric Form, Blood Drain, Vampiric Enthrallment, Dark Arts | Nyctophobia |
-| Apothecary | 7 | Bat Wing Cloak | Cloak | Vampiric Form, Blood Drain, Vampiric Enthrallment, Dark Arts | Hemophobia |
+| Apothecary | 7 | Ring of the Crimson Moon | Ring | Vampiric Form, Dark Arts | Nyctophobia |
+| Apothecary | 7 | Fang Dagger | weapon:WPN_Dagger | Blood Drain | Nyctophobia |
+| Apothecary | 7 | Bat Wing Cloak | Cloak | Vampiric Enthrallment | Hemophobia |
 | Apothecary | 6 | Potion Bandolier Leathers | body:ARM_Leather_Body | Potion Toss | Hemophobia |
-| Apothecary | 6 | Professor's Tinted Spectacles | Helmet | Potion Toss | Number Compulsion |
+| Apothecary | 6 | Tinted-Glass Circlet | Helmet | Potion Toss | Number Compulsion |
 | Apothecary | 6 | Elixir Locket | Amulet | Potion Toss | Trembling Hands |
-| Apothecary | 5 | Crimson Leather Treatise | Amulet | Life Blight, Veil of Darkness, Moonlight Body | Visual Hallucinations |
-| Apothecary | 5 | Moonlight Silk Cloak | Cloak | Life Blight, Veil of Darkness, Moonlight Body | Insomnia |
-| Apothecary | 5 | Blood Chalice Ring | Ring | Life Blight, Veil of Darkness, Moonlight Body | Violent Impulses |
-| Apothecary | 4 | Black Crown of Thorns | Helmet | Blood Moon Descent, Shaman King's Hexcraft | Chronic Paranoia |
-| Apothecary | 4 | Blood Moon Pendant | Amulet | Blood Moon Descent, Shaman King's Hexcraft | Dissociative Amnesia |
-| Apothecary | 4 | Earl's Signet Ring | Ring | Blood Moon Descent, Shaman King's Hexcraft | Auditory Hallucinations |
-| Apothecary | 3 | Spirit World Summoning Silver Chain | Amulet | Wings of Darkness, Moon's Curse, Spirit World Summoning | Dissociative Amnesia |
-| Apothecary | 3 | Dark Wings Cloak | Cloak | Wings of Darkness, Moon's Curse, Spirit World Summoning | Dissociative Amnesia |
-| Apothecary | 3 | Moon-Cursed Dagger | weapon:WPN_Dagger | Wings of Darkness, Moon's Curse, Spirit World Summoning | Frenzy |
-| Planter | 9 | Damp Soil Seed Pouch | Amulet | Growth Seed, Thornvine Weapon | Frenzy |
-| Planter | 9 | Weathered Straw Hat | Helmet | Growth Seed, Thornvine Weapon | Suspicion |
-| Planter | 9 | Thornvine Gloves | Gloves | Growth Seed, Thornvine Weapon | Auditory Hallucinations |
-| Planter | 8 | Green Ring | Ring | Spore Seed, Cure Disease | Rigidity |
-| Planter | 8 | Listening Reed Tube | Amulet | Spore Seed, Cure Disease | Self-Harm Urge |
-| Planter | 8 | Silver Suture Needle | Gloves | Spore Seed, Cure Disease | Psychogenic Visual Impairment |
-| Planter | 7 | Crescent Reaping Sickle | weapon:WPN_Sickle | Fruit Seed, Rapid Growth, Blessing of the Land | Violent Impulses |
-| Planter | 7 | First Sheaf | Amulet | Fruit Seed, Rapid Growth, Blessing of the Land | Estrangement |
-| Planter | 7 | Rooted Boots | Boots | Fruit Seed, Rapid Growth, Blessing of the Land | Hemophobia |
-| Planter | 6 | Grafting Knife | weapon:WPN_Dagger | Seed Combination, Hybridisation | Chronic Paranoia |
-| Planter | 6 | Wriggling Specimen Jar | Amulet | Seed Combination, Hybridisation | Estrangement |
-| Planter | 6 | Damp Moss Cloak | Cloak | Seed Combination, Hybridisation | Estrangement |
-| Planter | 5 | Old Bear Pelt | Cloak | Beastification, Black Poison Gas, Earthcraft | Insomnia |
-| Planter | 5 | Mistletoe Staff | weapon:WPN_Quarterstaff | Beastification, Black Poison Gas, Earthcraft | Homicidal Urge |
-| Planter | 5 | Black Spore Censer | Amulet | Beastification, Black Poison Gas, Earthcraft | Near Fainting |
-| Planter | 4 | Alembic of Life | Amulet | Control Lesser Creature, Life Seed, Flood of Life, Create Life, Mutagenesis | Insomnia |
-| Planter | 4 | Gloves of Mutation | Gloves | Control Lesser Creature, Life Seed, Flood of Life, Create Life, Mutagenesis | Estrangement |
-| Planter | 4 | Antler Ring | Ring | Control Lesser Creature, Life Seed, Flood of Life, Create Life, Mutagenesis | Chronic Paranoia |
-| Planter | 3 | Funeral Procession Lantern | Amulet | Life Drain, Cycle of Life, Funeral Procession | Bodily Estrangement |
-| Planter | 3 | Withered Flower Sickle | weapon:WPN_Sickle | Life Drain, Cycle of Life, Funeral Procession | Religious Delusion |
-| Planter | 3 | Seed of the Cycle | Ring | Life Drain, Cycle of Life, Funeral Procession | Rigidity |
-| Arbiter | 9 | Mediator's Armband | Amulet | Mediate, Accuse | Panic |
-| Arbiter | 9 | Gavel Ring | Ring | Mediate, Accuse | Auditory Hallucinations |
-| Arbiter | 9 | Courtroom Gloves | Gloves | Mediate, Accuse | Frenzy |
-| Arbiter | 8 | Mind Whip | Ring | Jurisdiction Zone | Frenzy |
-| Arbiter | 8 | Patrol Lantern | Amulet | Jurisdiction Zone | Rigidity |
+| Apothecary | 5 | Crimson Annotation Pendant | Amulet | Life Blight | Visual Hallucinations |
+| Apothecary | 5 | Moonlight Silk Cloak | Cloak | Veil of Darkness | Insomnia |
+| Apothecary | 5 | Blood Chalice Ring | Ring | Moonlight Body | Violent Impulses |
+| Apothecary | 4 | Black Crown of Thorns | Helmet | Blood Moon Descent | Chronic Paranoia |
+| Apothecary | 4 | Blood Moon Pendant | Amulet | Shaman King's Hexcraft | Dissociative Amnesia |
+| Apothecary | 4 | Earl's Signet Ring | Ring | Blood Moon Descent | Auditory Hallucinations |
+| Apothecary | 3 | Spirit World Summoning Silver Chain | Amulet | Wings of Darkness | Dissociative Amnesia |
+| Apothecary | 3 | Dark Wings Cloak | Cloak | Moon's Curse | Dissociative Amnesia |
+| Apothecary | 3 | Moon-Cursed Dagger | weapon:WPN_Dagger | Spirit World Summoning | Frenzy |
+| Planter | 9 | Seed Necklace | Amulet | Growth Seed | Frenzy |
+| Planter | 9 | Weathered Straw Hat | Helmet | Thornvine Weapon | Suspicion |
+| Planter | 9 | Thornvine Gloves | Gloves | Growth Seed | Auditory Hallucinations |
+| Planter | 8 | Green Ring | Ring | Spore Seed | Rigidity |
+| Planter | 8 | Auscultation Pendant | Amulet | Cure Disease | Self-Harm Urge |
+| Planter | 8 | Silver Suturing Gloves | Gloves | Spore Seed | Psychogenic Visual Impairment |
+| Planter | 7 | Crescent Reaping Sickle | weapon:WPN_Sickle | Fruit Seed | Violent Impulses |
+| Planter | 7 | First Sheaf | Amulet | Rapid Growth | Estrangement |
+| Planter | 7 | Rooted Boots | Boots | Blessing of the Land | Hemophobia |
+| Planter | 6 | Grafting Knife | weapon:WPN_Dagger | Seed Combination | Chronic Paranoia |
+| Planter | 6 | Specimen Pendant | Amulet | Hybridisation | Estrangement |
+| Planter | 6 | Damp Moss Cloak | Cloak | Seed Combination | Estrangement |
+| Planter | 5 | Old Bear Pelt | Cloak | Beastification | Insomnia |
+| Planter | 5 | Mistletoe Staff | weapon:WPN_Quarterstaff | Black Poison Gas | Homicidal Urge |
+| Planter | 5 | Black Spore Necklace | Amulet | Earthcraft | Near Fainting |
+| Planter | 4 | Necklace of Life | Amulet | Control Lesser Creature, Create Life | Insomnia |
+| Planter | 4 | Gloves of Mutation | Gloves | Life Seed, Mutagenesis | Estrangement |
+| Planter | 4 | Antler Ring | Ring | Flood of Life | Chronic Paranoia |
+| Planter | 3 | Funeral Procession Pendant | Amulet | Life Drain | Bodily Estrangement |
+| Planter | 3 | Withered Flower Sickle | weapon:WPN_Sickle | Cycle of Life | Religious Delusion |
+| Planter | 3 | Ring of the Cycling Seed | Ring | Funeral Procession | Rigidity |
+| Arbiter | 9 | Mediator's Pendant | Amulet | Mediate | Panic |
+| Arbiter | 9 | Gavel Ring | Ring | Accuse | Auditory Hallucinations |
+| Arbiter | 9 | Courtroom Gloves | Gloves | Mediate | Frenzy |
+| Arbiter | 8 | Mind Whip Ring | Ring | Jurisdiction Zone | Frenzy |
+| Arbiter | 8 | Patrol Officer's Pendant | Amulet | Jurisdiction Zone | Rigidity |
 | Arbiter | 8 | Sheriff's Boots | Boots | Jurisdiction Zone | Panic |
-| Arbiter | 7 | Interrogator's Monocle | Helmet | Mind Pierce, Mind Whip, Interrogate | Hemophobia |
-| Arbiter | 7 | Mind-Piercing Awl | weapon:WPN_Dagger | Mind Pierce, Mind Whip, Interrogate | Nyctophobia |
-| Arbiter | 7 | Binding Manacles | Gloves | Mind Pierce, Mind Whip, Interrogate | Hemophobia |
+| Arbiter | 7 | Inquisitor's Circlet | Helmet | Mind Pierce | Hemophobia |
+| Arbiter | 7 | Mind-Piercing Awl | weapon:WPN_Dagger | Mind Whip | Nyctophobia |
+| Arbiter | 7 | Gauntlets of Restraint | Gloves | Interrogate | Hemophobia |
 | Arbiter | 6 | Judge's Robe | body:ARM_Robe_Body | Verdict | Nyctophobia |
 | Arbiter | 6 | Hammer of Judgment | weapon:WPN_Warhammer | Verdict | Violent Impulses |
-| Arbiter | 6 | Acquittal Scroll | Amulet | Verdict | Dissociative Amnesia |
-| Arbiter | 5 | Gauntlet of Discipline | Gloves | Discipline, Pursuing Discipline | Visual Hallucinations |
-| Arbiter | 5 | Disciplinary Paladin's Cuirass | body:ARM_HalfPlate_Body | Discipline, Pursuing Discipline | Auditory Hallucinations |
-| Arbiter | 4 | Pursuit Spurs | Boots | Law Enforcement, Mass Judgment, Deprive, Erase Distance | Visual Hallucinations |
-| Arbiter | 4 | Law Code Fragment | Amulet | Law Enforcement, Mass Judgment, Deprive, Erase Distance | Dissociative Amnesia |
-| Arbiter | 4 | Shackle of Deprivation | Ring | Law Enforcement, Mass Judgment, Deprive, Erase Distance | Visual Hallucinations |
-| Arbiter | 4 | Mantle of Precedent | Cloak | Law Enforcement, Mass Judgment, Deprive, Erase Distance | Rigidity |
-| Arbiter | 3 | Greatsword of Execution | weapon:WPN_Greatsword | Grand Deprivation, Chaos Execution, Restore Order | Religious Delusion |
-| Arbiter | 3 | Bell of Order | Amulet | Grand Deprivation, Chaos Execution, Restore Order | Auditory Hallucinations |
-| Arbiter | 3 | Chaos Hunter's Helm | Helmet | Grand Deprivation, Chaos Execution, Restore Order | Chronic Paranoia |
-| Lawyer | 9 | Loophole-Seeking Quill | Amulet | Refutation | Panic |
+| Arbiter | 6 | Pendant of Acquittal | Amulet | Verdict | Dissociative Amnesia |
+| Arbiter | 5 | Gauntlet of Discipline | Gloves | Discipline | Visual Hallucinations |
+| Arbiter | 5 | Disciplinary Paladin's Cuirass | body:ARM_HalfPlate_Body | Pursuing Discipline | Auditory Hallucinations |
+| Arbiter | 4 | Spurred Pursuit Boots | Boots | Law Enforcement | Visual Hallucinations |
+| Arbiter | 4 | Law Fragment Pendant | Amulet | Mass Judgment | Dissociative Amnesia |
+| Arbiter | 4 | Shackle of Deprivation | Ring | Deprive | Visual Hallucinations |
+| Arbiter | 4 | Mantle of Precedent | Cloak | Erase Distance | Rigidity |
+| Arbiter | 3 | Greatsword of Execution | weapon:WPN_Greatsword | Grand Deprivation | Religious Delusion |
+| Arbiter | 3 | Necklace of Order | Amulet | Chaos Execution | Auditory Hallucinations |
+| Arbiter | 3 | Chaos Hunter's Helm | Helmet | Restore Order | Chronic Paranoia |
+| Lawyer | 9 | Loophole Pendant | Amulet | Refutation | Panic |
 | Lawyer | 9 | Silver Tongue Tiepin | Amulet | Refutation | Rigidity |
 | Lawyer | 9 | Ring of Pleading | Ring | Refutation | Rigidity |
-| Lawyer | 8 | Hand of Fear | Ring | Savage Body | Chronic Paranoia |
+| Lawyer | 8 | Ring of the Fearful Hand | Ring | Savage Body | Chronic Paranoia |
 | Lawyer | 8 | Fang Necklace | Amulet | Savage Body | Self-Harm Urge |
 | Lawyer | 8 | Roaring Headband | Helmet | Savage Body | Rigidity |
-| Lawyer | 7 | Gilded Coin | Ring | Bribe: Weaken, Bribe: Charm, Bribe: Arrogance, Bribe: Link | Chronic Paranoia |
-| Lawyer | 7 | Bribe Ledger | Amulet | Bribe: Weaken, Bribe: Charm, Bribe: Arrogance, Bribe: Link | Near Fainting |
-| Lawyer | 7 | Velvet Gloves | Gloves | Bribe: Weaken, Bribe: Charm, Bribe: Arrogance, Bribe: Link | Violent Impulses |
-| Lawyer | 6 | Rotten Signet Ring | Ring | Distortion: Speech, Corruption | Number Compulsion |
-| Lawyer | 6 | Twisted Half-Mask | Helmet | Distortion: Speech, Corruption | Chronic Paranoia |
-| Lawyer | 6 | Rusted Baron's Sword | weapon:WPN_Longsword | Distortion: Speech, Corruption | Estrangement |
-| Lawyer | 5 | Baton of Disorder | weapon:WPN_Mace | Lesson in Disorder, Majesty, Obedience, Rule Change: Exposure | Homicidal Urge |
-| Lawyer | 5 | Mantle of Majesty | Cloak | Lesson in Disorder, Majesty, Obedience, Rule Change: Exposure | Religious Delusion |
-| Lawyer | 5 | Amended Rulebook | Amulet | Lesson in Disorder, Majesty, Obedience, Rule Change: Exposure | Dissociative Amnesia |
-| Lawyer | 4 | Crest of the Fallen Earl | Amulet | Exploit, Amplify, Distort Measure | Religious Delusion |
-| Lawyer | 4 | Gloves of Bestowal | Gloves | Exploit, Amplify, Distort Measure | Dissociative Amnesia |
-| Lawyer | 4 | Measuring Monocle | Helmet | Exploit, Amplify, Distort Measure | Chronic Paranoia |
-| Lawyer | 3 | Drum of Frenzy | Amulet | Frenzy, Rule Reversal, Verdict of the Fallen | Frenzy |
-| Lawyer | 3 | Fetish of the Fallen Verdict | Ring | Frenzy, Rule Reversal, Verdict of the Fallen | Bodily Estrangement |
-| Lawyer | 3 | Shaman's Pelt | body:ARM_Leather_Body | Frenzy, Rule Reversal, Verdict of the Fallen | Violent Impulses |
-| Savant | 9 | Portable Tool Roll | Gloves | Disassemble, Craft | Trembling Hands |
-| Savant | 9 | Crammed Research Notebook | Amulet | Disassemble, Craft | Auditory Hallucinations |
-| Savant | 9 | Brass Magnifying Goggles | Helmet | Disassemble, Craft | Panic |
+| Lawyer | 7 | Gilded Coin Ring | Ring | Bribe: Weaken, Bribe: Link | Chronic Paranoia |
+| Lawyer | 7 | Necklace of Bribery | Amulet | Bribe: Charm | Near Fainting |
+| Lawyer | 7 | Velvet Gloves | Gloves | Bribe: Arrogance | Violent Impulses |
+| Lawyer | 6 | Rotten Signet Ring | Ring | Distortion: Speech | Number Compulsion |
+| Lawyer | 6 | Twisted Half-Mask | Helmet | Corruption | Chronic Paranoia |
+| Lawyer | 6 | Rusted Baron's Sword | weapon:WPN_Longsword | Distortion: Speech | Estrangement |
+| Lawyer | 5 | Baton of Disorder | weapon:WPN_Mace | Lesson in Disorder, Rule Change: Exposure | Homicidal Urge |
+| Lawyer | 5 | Mantle of Majesty | Cloak | Majesty | Religious Delusion |
+| Lawyer | 5 | Pendant of Amendment | Amulet | Obedience | Dissociative Amnesia |
+| Lawyer | 4 | Fallen Earl's Pendant | Amulet | Exploit | Religious Delusion |
+| Lawyer | 4 | Gloves of Bestowal | Gloves | Amplify | Dissociative Amnesia |
+| Lawyer | 4 | Circlet of Measure | Helmet | Distort Measure | Chronic Paranoia |
+| Lawyer | 3 | Charm of Frenzy | Amulet | Frenzy | Frenzy |
+| Lawyer | 3 | Ring of the Fallen Verdict | Ring | Rule Reversal | Bodily Estrangement |
+| Lawyer | 3 | Shaman's Pelt | body:ARM_Leather_Body | Verdict of the Fallen | Violent Impulses |
+| Savant | 9 | Toolkit Gloves | Gloves | Disassemble | Trembling Hands |
+| Savant | 9 | Researcher's Pendant | Amulet | Craft | Auditory Hallucinations |
+| Savant | 9 | Brass Circlet | Helmet | Disassemble | Panic |
 | Savant | 8 | Digger's Boots | Boots | Structural Analysis | Self-Harm Urge |
-| Savant | 8 | Ancient Rubbing Scroll | Amulet | Structural Analysis | Rigidity |
+| Savant | 8 | Ancient Glyph Pendant | Amulet | Structural Analysis | Rigidity |
 | Savant | 8 | Expedition Leather Coat | body:ARM_Leather_Body | Structural Analysis | Suspicion |
-| Savant | 7 | Appraiser's Monocle | Amulet | Enhance: Weapon, Enhance: Armour | Nyctophobia |
-| Savant | 7 | Engraver's Gloves | Gloves | Enhance: Weapon, Enhance: Armour | Estrangement |
-| Savant | 7 | Flaw-Finding Needle Ring | Ring | Enhance: Weapon, Enhance: Armour | Hemophobia |
-| Savant | 6 | Telescopic Lens Crossbow | weapon:WPN_HeavyCrossbow | Modify: Scope, Modify: Elemental Magazine, Modify: Rapid-Fire Mechanism | Estrangement |
-| Savant | 6 | Studded Work Coat | body:ARM_StuddedLeather_Body | Modify: Scope, Modify: Elemental Magazine, Modify: Rapid-Fire Mechanism | Violent Impulses |
-| Savant | 6 | Gear Heart | Amulet | Modify: Scope, Modify: Elemental Magazine, Modify: Rapid-Fire Mechanism | Auditory Hallucinations |
-| Savant | 5 | Brass Astrolabe | Amulet | Workshop: Astronomer, Retrieve, Behaviour Mode, Recharge | Bodily Estrangement |
-| Savant | 5 | Recall Chain Gauntlet | Gloves | Workshop: Astronomer, Retrieve, Behaviour Mode, Recharge | Insomnia |
-| Savant | 5 | Constellation Coat | Cloak | Workshop: Astronomer, Retrieve, Behaviour Mode, Recharge | Dissociative Amnesia |
-| Savant | 4 | Anima Flask | Amulet | Alchemy Workshop: Grant Life, Overclock Command, Precision Repair | Homicidal Urge |
-| Savant | 4 | Overheated Copper Coil Ring | Ring | Alchemy Workshop: Grant Life, Overclock Command, Precision Repair | Visual Hallucinations |
-| Savant | 4 | Silver Scale Mail | body:ARM_ScaleMail_Body | Alchemy Workshop: Grant Life, Overclock Command, Precision Repair | Estrangement |
-| Savant | 3 | Sealed Secret Codex | Amulet | Perfect Maintenance, Secret Weapon, Structural Collapse | Dissociative Amnesia |
-| Savant | 3 | Hidden Arsenal Crossbow | weapon:WPN_HeavyCrossbow | Perfect Maintenance, Secret Weapon, Structural Collapse | Homicidal Urge |
-| Savant | 3 | Perfect Tuning Fork Ring | Ring | Perfect Maintenance, Secret Weapon, Structural Collapse | Rigidity |
-| Mystery Pryer | 9 | Prying Glass Shard | Amulet | Pry into Mysteries | Panic |
+| Savant | 7 | Appraiser's Pendant | Amulet | Enhance: Weapon | Nyctophobia |
+| Savant | 7 | Engraver's Gloves | Gloves | Enhance: Armour | Estrangement |
+| Savant | 7 | Flaw-Finding Needle Ring | Ring | Enhance: Weapon | Hemophobia |
+| Savant | 6 | Telescopic Lens Crossbow | weapon:WPN_HeavyCrossbow | Modify: Scope | Estrangement |
+| Savant | 6 | Studded Work Coat | body:ARM_StuddedLeather_Body | Modify: Elemental Magazine | Violent Impulses |
+| Savant | 6 | Gear Heart | Amulet | Modify: Rapid-Fire Mechanism | Auditory Hallucinations |
+| Savant | 5 | Celestial Pendant | Amulet | Workshop: Astronomer, Recharge | Bodily Estrangement |
+| Savant | 5 | Recall Chain Gauntlet | Gloves | Retrieve | Insomnia |
+| Savant | 5 | Constellation Coat | Cloak | Behaviour Mode | Dissociative Amnesia |
+| Savant | 4 | Pendant of Animation | Amulet | Alchemy Workshop: Grant Life | Homicidal Urge |
+| Savant | 4 | Overheated Copper Coil Ring | Ring | Overclock Command | Visual Hallucinations |
+| Savant | 4 | Silver Scale Mail | body:ARM_ScaleMail_Body | Precision Repair | Estrangement |
+| Savant | 3 | Seven-Lock Necklace | Amulet | Perfect Maintenance | Dissociative Amnesia |
+| Savant | 3 | Hidden Arsenal Crossbow | weapon:WPN_HeavyCrossbow | Secret Weapon | Homicidal Urge |
+| Savant | 3 | Perfect Tuning Fork Ring | Ring | Structural Collapse | Rigidity |
+| Mystery Pryer | 9 | Peeping Glass Pendant | Amulet | Pry into Mysteries | Panic |
 | Mystery Pryer | 9 | Spiritual Perception Bell Ring | Ring | Pry into Mysteries | Suspicion |
 | Mystery Pryer | 9 | Ink-Stained Gloves | Gloves | Pry into Mysteries | Suspicion |
 | Mystery Pryer | 8 | Vitals Diagram Wristband | Gloves | Body Lore | Trembling Hands |
 | Mystery Pryer | 8 | Scholar's Stride Boots | Boots | Body Lore | Psychogenic Visual Impairment |
-| Mystery Pryer | 8 | Worn Combat Manual | Amulet | Body Lore | Auditory Hallucinations |
-| Mystery Pryer | 7 | Sage's Brow | Amulet | Hexcraft | Hemophobia |
-| Mystery Pryer | 7 | Straw Hex Doll | Amulet | Hexcraft | Violent Impulses |
+| Mystery Pryer | 8 | Brawler's Pendant | Amulet | Body Lore | Auditory Hallucinations |
+| Mystery Pryer | 7 | Sage's Pendant | Amulet | Hexcraft | Hemophobia |
+| Mystery Pryer | 7 | Straw Hex Charm | Amulet | Hexcraft | Violent Impulses |
 | Mystery Pryer | 7 | Black Headband | Helmet | Hexcraft | Near Fainting |
-| Mystery Pryer | 6 | Frost Scroll Case | Amulet | Write Scroll, Hexcraft, Burn Scroll | Near Fainting |
-| Mystery Pryer | 6 | Scribe's Gloves | Gloves | Write Scroll, Hexcraft, Burn Scroll | Violent Impulses |
-| Mystery Pryer | 6 | Professor's Worn Gown | body:ARM_Robe_Body | Write Scroll, Hexcraft, Burn Scroll | Number Compulsion |
-| Mystery Pryer | 5 | Constellation Astrolabe | Amulet | Constellations, Starfall, Starlight Cage, Hexcraft | Dissociative Amnesia |
-| Mystery Pryer | 5 | Fallen Star Mace | weapon:WPN_Mace | Constellations, Starfall, Starlight Cage, Hexcraft | Insomnia |
-| Mystery Pryer | 5 | Constellation Cloak | Cloak | Constellations, Starfall, Starlight Cage, Hexcraft | Auditory Hallucinations |
-| Mystery Pryer | 4 | Unraveling Awl Ring | Ring | Unravel Mysteries, Mystical Re-enactment, Hexcraft | Visual Hallucinations |
-| Mystery Pryer | 4 | Shared Eye | Amulet | Unravel Mysteries, Mystical Re-enactment, Hexcraft | Chronic Paranoia |
-| Mystery Pryer | 4 | Mysticologist's Hood | Helmet | Unravel Mysteries, Mystical Re-enactment, Hexcraft | Dissociative Amnesia |
-| Mystery Pryer | 3 | Sundial of Fate | Amulet | Prophesied Fate, Clairvoyance, Starlight Storm | Homicidal Urge |
-| Mystery Pryer | 3 | Clairvoyant Crystal Crown | Helmet | Prophesied Fate, Clairvoyance, Starlight Storm | Psychogenic Visual Impairment |
-| Mystery Pryer | 3 | Star Cluster Ring | Ring | Prophesied Fate, Clairvoyance, Starlight Storm | Frenzy |
-| Hunter | 9 | Hunting Horn | Amulet | Mark Prey, Set Trap | Frenzy |
-| Hunter | 9 | Snare Gloves | Gloves | Mark Prey, Set Trap | Auditory Hallucinations |
-| Hunter | 9 | Ember Tinder Pouch | Amulet | Mark Prey, Set Trap | Self-Harm Urge |
+| Mystery Pryer | 6 | Frost Pendant | Amulet | Write Scroll | Near Fainting |
+| Mystery Pryer | 6 | Scribe's Gloves | Gloves | Hexcraft | Violent Impulses |
+| Mystery Pryer | 6 | Professor's Worn Gown | body:ARM_Robe_Body | Burn Scroll | Number Compulsion |
+| Mystery Pryer | 5 | Star-Measuring Pendant | Amulet | Constellations, Hexcraft | Dissociative Amnesia |
+| Mystery Pryer | 5 | Fallen Star Mace | weapon:WPN_Mace | Starfall | Insomnia |
+| Mystery Pryer | 5 | Constellation Cloak | Cloak | Starlight Cage | Auditory Hallucinations |
+| Mystery Pryer | 4 | Unraveling Awl Ring | Ring | Unravel Mysteries | Visual Hallucinations |
+| Mystery Pryer | 4 | Shared Eye | Amulet | Mystical Re-enactment | Chronic Paranoia |
+| Mystery Pryer | 4 | Mysticologist's Hood | Helmet | Hexcraft | Dissociative Amnesia |
+| Mystery Pryer | 3 | Pendant of Fate | Amulet | Prophesied Fate | Homicidal Urge |
+| Mystery Pryer | 3 | Clairvoyant Crystal Crown | Helmet | Clairvoyance | Psychogenic Visual Impairment |
+| Mystery Pryer | 3 | Star Cluster Ring | Ring | Starlight Storm | Frenzy |
+| Hunter | 9 | Hunting Horn | Amulet | Mark Prey | Frenzy |
+| Hunter | 9 | Snare Gloves | Gloves | Set Trap | Auditory Hallucinations |
+| Hunter | 9 | Ember Necklace | Amulet | Mark Prey | Self-Harm Urge |
 | Hunter | 8 | Mocking Half-Mask | Helmet | Provoke | Psychogenic Visual Impairment |
 | Hunter | 8 | Red Bullfighter's Cape | Cloak | Provoke | Self-Harm Urge |
 | Hunter | 8 | Forked Tongue Brooch | Amulet | Provoke | Auditory Hallucinations |
-| Hunter | 7 | Charred Sickle Blade | Ring | Hurl Flame, Flame Weapon, Flame Crows | Chronic Paranoia |
-| Hunter | 7 | Arsonist's Matchbox | Amulet | Hurl Flame, Flame Weapon, Flame Crows | Memory Gaps |
-| Hunter | 7 | Crow Feather Longbow | weapon:WPN_Longbow | Hurl Flame, Flame Weapon, Flame Crows | Violent Impulses |
-| Hunter | 6 | Schemer's Ledger | Amulet | Fog of War, Command, Flame Spear, Wall of Fire | Estrangement |
-| Hunter | 6 | Scouting Monocle | Helmet | Fog of War, Command, Flame Spear, Wall of Fire | Chronic Paranoia |
-| Hunter | 6 | Oiled Cloak | Cloak | Fog of War, Command, Flame Spear, Wall of Fire | Hemophobia |
-| Hunter | 5 | Reaper's Sickle | weapon:WPN_Sickle | Flame Shift, Slaughter | Bodily Estrangement |
-| Hunter | 5 | Butcher's Apron | body:ARM_Leather_Body | Flame Shift, Slaughter | Violent Impulses |
-| Hunter | 5 | Ash-Walker Boots | Boots | Flame Shift, Slaughter | Auditory Hallucinations |
-| Hunter | 4 | Iron and Blood Breastplate | body:ARM_HalfPlate_Body | Iron-Blooded Bond, Iron-Blooded Banner, Iron-Blooded Weapon, Fire and Steel | Violent Impulses |
-| Hunter | 4 | Iron and Blood Banner Glaive | weapon:WPN_Glaive | Iron-Blooded Bond, Iron-Blooded Banner, Iron-Blooded Weapon, Fire and Steel | Dissociative Amnesia |
-| Hunter | 4 | Iron Ring of Bonds | Ring | Iron-Blooded Bond, Iron-Blooded Banner, Iron-Blooded Weapon, Fire and Steel | Religious Delusion |
-| Hunter | 3 | War Bishop's Mitre | Helmet | Legion Empowerment, Focused Might, Flames of War | Dissociative Amnesia |
-| Hunter | 3 | Censer of War | Amulet | Legion Empowerment, Focused Might, Flames of War | Frenzy |
-| Hunter | 3 | Legion Feather Mantle | Cloak | Legion Empowerment, Focused Might, Flames of War | Chronic Paranoia |
-| Assassin | 9 | Shadow Scarf | Cloak | Bodily Transformation, Lethal Strike | Frenzy |
-| Assassin | 9 | Needle Dagger | weapon:WPN_Dagger | Bodily Transformation, Lethal Strike | Suspicion |
-| Assassin | 9 | Silent Soles | Boots | Bodily Transformation, Lethal Strike | Hysteria |
-| Assassin | 8 | Slow Whip | Ring | Instigate | Trembling Hands |
+| Hunter | 7 | Charred Scythe Ring | Ring | Hurl Flame | Chronic Paranoia |
+| Hunter | 7 | Arsonist's Pendant | Amulet | Flame Weapon | Memory Gaps |
+| Hunter | 7 | Crow Feather Longbow | weapon:WPN_Longbow | Flame Crows | Violent Impulses |
+| Hunter | 6 | Schemer's Pendant | Amulet | Fog of War, Wall of Fire | Estrangement |
+| Hunter | 6 | Scout's Circlet | Helmet | Command | Chronic Paranoia |
+| Hunter | 6 | Oiled Cloak | Cloak | Flame Spear | Hemophobia |
+| Hunter | 5 | Reaper's Sickle | weapon:WPN_Sickle | Flame Shift | Bodily Estrangement |
+| Hunter | 5 | Butcher's Apron | body:ARM_Leather_Body | Slaughter | Violent Impulses |
+| Hunter | 5 | Ash-Walker Boots | Boots | Flame Shift | Auditory Hallucinations |
+| Hunter | 4 | Iron and Blood Breastplate | body:ARM_HalfPlate_Body | Iron-Blooded Bond, Fire and Steel | Violent Impulses |
+| Hunter | 4 | Iron and Blood Banner Glaive | weapon:WPN_Glaive | Iron-Blooded Banner | Dissociative Amnesia |
+| Hunter | 4 | Iron Ring of Bonds | Ring | Iron-Blooded Weapon | Religious Delusion |
+| Hunter | 3 | War Bishop's Mitre | Helmet | Legion Empowerment | Dissociative Amnesia |
+| Hunter | 3 | Necklace of War's Fire | Amulet | Focused Might | Frenzy |
+| Hunter | 3 | Legion Feather Mantle | Cloak | Flames of War | Chronic Paranoia |
+| Assassin | 9 | Shadow-Steeped Cloak | Cloak | Bodily Transformation | Frenzy |
+| Assassin | 9 | Needle Dagger | weapon:WPN_Dagger | Lethal Strike | Suspicion |
+| Assassin | 9 | Silent Boots | Boots | Bodily Transformation | Hysteria |
+| Assassin | 8 | Slow Whip Ring | Ring | Instigate | Trembling Hands |
 | Assassin | 8 | Honeyed Locket | Amulet | Instigate | Self-Harm Urge |
 | Assassin | 8 | False Oath Ring | Ring | Instigate | Self-Harm Urge |
-| Assassin | 7 | Black Flame Candle | Amulet | Black Flame, Witch's Invisibility, Voodoo Doll, Whisper of Temptation, Frost Breath | Near Fainting |
-| Assassin | 7 | Poppet Maker's Gloves | Gloves | Black Flame, Witch's Invisibility, Voodoo Doll, Whisper of Temptation, Frost Breath | Chronic Paranoia |
-| Assassin | 7 | Frost Veil | Helmet | Black Flame, Witch's Invisibility, Voodoo Doll, Whisper of Temptation, Frost Breath | Violent Impulses |
-| Assassin | 6 | Fan of Revelry | Amulet | Lure of Revelry, Spin Web, Cocoon, Invisible Threads | Hemophobia |
-| Assassin | 6 | Spider Velvet Gloves | Gloves | Lure of Revelry, Spin Web, Cocoon, Invisible Threads | Violent Impulses |
-| Assassin | 6 | Cocoon Silk Gown | body:ARM_Robe_Body | Lure of Revelry, Spin Web, Cocoon, Invisible Threads | Hysteria |
-| Assassin | 5 | Thorn Corset | body:ARM_Leather_Body | Curse of Agony, Plague, Mirror World | Dissociative Amnesia |
-| Assassin | 5 | Plague Ring | Ring | Curse of Agony, Plague, Mirror World | Dissociative Amnesia |
-| Assassin | 5 | Cracked Vanity Mirror | Amulet | Curse of Agony, Plague, Mirror World | Chronic Paranoia |
-| Assassin | 4 | Black Veil of Despair | Helmet | Spread Despair, Germ Coating | Auditory Hallucinations |
-| Assassin | 4 | Plague Mist Censer | Amulet | Spread Despair, Germ Coating | Dissociative Amnesia |
-| Assassin | 4 | Teardrop Dagger | weapon:WPN_Dagger | Spread Despair, Germ Coating | Self-Harm Urge |
-| Assassin | 3 | Ageless Mirror | Amulet | Petrification, Semi-Immortality, Witch's Charm | Dissociative Amnesia |
-| Assassin | 3 | Petrifying Gaze Circlet | Helmet | Petrification, Semi-Immortality, Witch's Charm | Rigidity |
-| Assassin | 3 | Ice Rose Ring | Ring | Petrification, Semi-Immortality, Witch's Charm | Estrangement |
-| Prisoner | 9 | Rusty Shackle Ring | Ring | Unbound, Self-Binding | Self-Harm Urge |
-| Prisoner | 9 | Cell Key | Amulet | Unbound, Self-Binding | Psychogenic Visual Impairment |
-| Prisoner | 9 | Prisoner's Blanket | Cloak | Unbound, Self-Binding | Self-Harm Urge |
-| Prisoner | 8 | Cracked Hand Mirror | Amulet | Madness Contagion, Madness Burst | Panic |
-| Prisoner | 8 | Straitjacket Strap | Gloves | Madness Contagion, Madness Burst | Rigidity |
-| Prisoner | 8 | Asylum Bell | Ring | Madness Contagion, Madness Burst | Hysteria |
-| Prisoner | 7 | Three-Edged Spike | Ring | Wolf Transformation, Convert Minion | Chronic Paranoia |
-| Prisoner | 7 | Wolf Fang Necklace | Amulet | Wolf Transformation, Convert Minion | Near Fainting |
-| Prisoner | 7 | Venom Gland Gloves | Gloves | Wolf Transformation, Convert Minion | Memory Gaps |
-| Prisoner | 6 | Grave Shroud | body:ARM_Robe_Body | Deathly Chill, Raise Corpse, Lurk | Memory Gaps |
-| Prisoner | 6 | Corpse's Hand | Gloves | Deathly Chill, Raise Corpse, Lurk | Near Fainting |
-| Prisoner | 6 | Stitched Heart | Amulet | Deathly Chill, Raise Corpse, Lurk | Estrangement |
-| Prisoner | 5 | Wraith Lantern | Amulet | Wraith Blink, Possession, Wraith Shriek | Visual Hallucinations |
-| Prisoner | 5 | Black Mirror Shard | Ring | Wraith Blink, Possession, Wraith Shriek | Visual Hallucinations |
-| Prisoner | 5 | Sickle of Grudges | weapon:WPN_Sickle | Wraith Blink, Possession, Wraith Shriek | Auditory Hallucinations |
-| Prisoner | 4 | Puppet Thread Spool | Gloves | Puppetize, Source Curse, Object Manipulation | Visual Hallucinations |
-| Prisoner | 4 | Cursed Nail | weapon:WPN_Dagger | Puppetize, Source Curse, Object Manipulation | Self-Harm Urge |
-| Prisoner | 4 | Wooden Puppet Mask | Helmet | Puppetize, Source Curse, Object Manipulation | Rigidity |
-| Prisoner | 3 | Seal of Silence | Ring | Curse of Mutation, Source Curse: Silence, Spoken Curse | Insomnia |
-| Prisoner | 3 | Vial of Mutating Fluid | Amulet | Curse of Mutation, Source Curse: Silence, Spoken Curse | Estrangement |
-| Prisoner | 3 | Prison Bar Axe | weapon:WPN_Greataxe | Curse of Mutation, Source Curse: Silence, Spoken Curse | Frenzy |
+| Assassin | 7 | Black Flame Necklace | Amulet | Black Flame, Whisper of Temptation | Near Fainting |
+| Assassin | 7 | Poppet Maker's Gloves | Gloves | Witch's Invisibility, Frost Breath | Chronic Paranoia |
+| Assassin | 7 | Frost Hood | Helmet | Voodoo Doll | Violent Impulses |
+| Assassin | 6 | Pendant of Revelry | Amulet | Lure of Revelry, Invisible Threads | Hemophobia |
+| Assassin | 6 | Spider Velvet Gloves | Gloves | Spin Web | Violent Impulses |
+| Assassin | 6 | Cocoon Silk Gown | body:ARM_Robe_Body | Cocoon | Hysteria |
+| Assassin | 5 | Thorn Corset | body:ARM_Leather_Body | Curse of Agony | Dissociative Amnesia |
+| Assassin | 5 | Plague Ring | Ring | Plague | Dissociative Amnesia |
+| Assassin | 5 | Mirror Pendant of Agony | Amulet | Mirror World | Chronic Paranoia |
+| Assassin | 4 | Black Hood of Despair | Helmet | Spread Despair | Auditory Hallucinations |
+| Assassin | 4 | Plague Mist Censer | Amulet | Germ Coating | Dissociative Amnesia |
+| Assassin | 4 | Teardrop Dagger | weapon:WPN_Dagger | Spread Despair | Self-Harm Urge |
+| Assassin | 3 | Ageless Mirror Pendant | Amulet | Petrification | Dissociative Amnesia |
+| Assassin | 3 | Petrifying Gaze Circlet | Helmet | Semi-Immortality | Rigidity |
+| Assassin | 3 | Ice Rose Ring | Ring | Witch's Charm | Estrangement |
+| Prisoner | 9 | Rusty Shackle Ring | Ring | Unbound | Self-Harm Urge |
+| Prisoner | 9 | Cell Key Necklace | Amulet | Self-Binding | Psychogenic Visual Impairment |
+| Prisoner | 9 | Prisoner's Ragged Cloak | Cloak | Unbound | Self-Harm Urge |
+| Prisoner | 8 | Cracked Mirror Pendant | Amulet | Madness Contagion | Panic |
+| Prisoner | 8 | Straitjacket Strap Gloves | Gloves | Madness Burst | Rigidity |
+| Prisoner | 8 | Ward Ring | Ring | Madness Contagion | Hysteria |
+| Prisoner | 7 | Trigon Ring | Ring | Wolf Transformation | Chronic Paranoia |
+| Prisoner | 7 | Wolf Fang Necklace | Amulet | Convert Minion | Near Fainting |
+| Prisoner | 7 | Venom Gland Gloves | Gloves | Wolf Transformation | Memory Gaps |
+| Prisoner | 6 | Grave Shroud | body:ARM_Robe_Body | Deathly Chill | Memory Gaps |
+| Prisoner | 6 | Corpse-Hand Gloves | Gloves | Raise Corpse | Near Fainting |
+| Prisoner | 6 | Stitched Heart | Amulet | Lurk | Estrangement |
+| Prisoner | 5 | Wraith Pendant | Amulet | Wraith Blink | Visual Hallucinations |
+| Prisoner | 5 | Black Mirror Ring | Ring | Possession | Visual Hallucinations |
+| Prisoner | 5 | Sickle of Grudges | weapon:WPN_Sickle | Wraith Shriek | Auditory Hallucinations |
+| Prisoner | 4 | Puppet String Gloves | Gloves | Puppetize | Visual Hallucinations |
+| Prisoner | 4 | Cursed Nail | weapon:WPN_Dagger | Source Curse | Self-Harm Urge |
+| Prisoner | 4 | Wooden Puppet Mask | Helmet | Object Manipulation | Rigidity |
+| Prisoner | 3 | Signet Ring of Silence | Ring | Curse of Mutation | Insomnia |
+| Prisoner | 3 | Pendant of Mutation | Amulet | Source Curse: Silence | Estrangement |
+| Prisoner | 3 | Prison Bar Axe | weapon:WPN_Greataxe | Spoken Curse | Frenzy |
 | Criminal | 9 | Sleeve Shiv | weapon:WPN_Dagger | Threaten | Self-Harm Urge |
-| Criminal | 9 | Back Alley Hood | Cloak | Threaten | Rigidity |
+| Criminal | 9 | Back-Alley Cloak | Cloak | Threaten | Rigidity |
 | Criminal | 9 | Studded Knuckle Duster | Gloves | Threaten | Auditory Hallucinations |
-| Criminal | 8 | Broken Halo | Helmet | Brew Toxin, Throw Poison Fog | Auditory Hallucinations |
-| Criminal | 8 | Charred Feather | Amulet | Brew Toxin, Throw Poison Fog | Hysteria |
-| Criminal | 8 | Sinner's Rosary Ring | Ring | Brew Toxin, Throw Poison Fog | Auditory Hallucinations |
-| Criminal | 7 | Brand of Depravity | Ring | Seek Victim, Stalk | Nyctophobia |
-| Criminal | 7 | Murderer's Cleaver | weapon:WPN_Shortsword | Seek Victim, Stalk | Estrangement |
-| Criminal | 7 | Trophy Necklace | Amulet | Seek Victim, Stalk | Estrangement |
-| Criminal | 6 | Hellfire Horns | Helmet | Hellfire, Abyssal Darkness, Filthy Tongue: Slow, Devil Form | Nyctophobia |
-| Criminal | 6 | Abyssal Eyeball | Ring | Hellfire, Abyssal Darkness, Filthy Tongue: Slow, Devil Form | Auditory Hallucinations |
-| Criminal | 6 | Demon Hide Armour | body:ARM_StuddedLeather_Body | Hellfire, Abyssal Darkness, Filthy Tongue: Slow, Devil Form | Nyctophobia |
-| Criminal | 5 | Chalice of Desire Pendant | Amulet | Incite Desire, Shadow of Desire | Homicidal Urge |
-| Criminal | 5 | Gold Ring of Greed | Ring | Incite Desire, Shadow of Desire | Violent Impulses |
-| Criminal | 5 | Tempter's Velvet Gloves | Gloves | Incite Desire, Shadow of Desire | Chronic Paranoia |
-| Criminal | 4 | Fiend's Axe | weapon:WPN_Battleaxe | Depravity, Domination, Abyssal Pollution | Frenzy |
-| Criminal | 4 | Blood-Filled Vial | Amulet | Depravity, Domination, Abyssal Pollution | Religious Delusion |
-| Criminal | 4 | Tyrant's Horned Crown | Helmet | Depravity, Domination, Abyssal Pollution | Chronic Paranoia |
-| Criminal | 3 | Blatherer's Silver Tongue | Amulet | Blather, Devil's Covenant, Word of Corruption, Filthy Tongue: Death | Dissociative Amnesia |
-| Criminal | 3 | Blood-Signed Ring | Ring | Blather, Devil's Covenant, Word of Corruption, Filthy Tongue: Death | Auditory Hallucinations |
-| Criminal | 3 | Abyssal Mantle | Cloak | Blather, Devil's Covenant, Word of Corruption, Filthy Tongue: Death | Frenzy |
+| Criminal | 8 | Broken Halo | Helmet | Brew Toxin | Auditory Hallucinations |
+| Criminal | 8 | Charred Feather | Amulet | Throw Poison Fog | Hysteria |
+| Criminal | 8 | Sinner's Rosary Ring | Ring | Brew Toxin | Auditory Hallucinations |
+| Criminal | 7 | Brand of Depravity | Ring | Seek Victim | Nyctophobia |
+| Criminal | 7 | Murderer's Cleaver | weapon:WPN_Shortsword | Stalk | Estrangement |
+| Criminal | 7 | Trophy Necklace | Amulet | Seek Victim | Estrangement |
+| Criminal | 6 | Hellfire Horns | Helmet | Hellfire, Devil Form | Nyctophobia |
+| Criminal | 6 | Abyssal Eye Ring | Ring | Abyssal Darkness | Auditory Hallucinations |
+| Criminal | 6 | Demon Hide Armour | body:ARM_StuddedLeather_Body | Filthy Tongue: Slow | Nyctophobia |
+| Criminal | 5 | Chalice of Desire Pendant | Amulet | Incite Desire | Homicidal Urge |
+| Criminal | 5 | Gold Ring of Greed | Ring | Shadow of Desire | Violent Impulses |
+| Criminal | 5 | Tempter's Velvet Gloves | Gloves | Incite Desire | Chronic Paranoia |
+| Criminal | 4 | Fiend's Axe | weapon:WPN_Battleaxe | Depravity | Frenzy |
+| Criminal | 4 | Blood Pendant | Amulet | Domination | Religious Delusion |
+| Criminal | 4 | Tyrant's Horned Crown | Helmet | Abyssal Pollution | Chronic Paranoia |
+| Criminal | 3 | Blatherer's Silver Tongue | Amulet | Blather, Filthy Tongue: Death | Dissociative Amnesia |
+| Criminal | 3 | Blood-Signed Ring | Ring | Devil's Covenant | Auditory Hallucinations |
+| Criminal | 3 | Abyssal Mantle | Cloak | Word of Corruption | Frenzy |
 
 ## Charms & ritual materials
 

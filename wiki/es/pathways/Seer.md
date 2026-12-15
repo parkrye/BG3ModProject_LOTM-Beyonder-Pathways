@@ -19,7 +19,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Olly (Acto 1), Cefrey (Acto 1)
 - **Cambios corporales**: Espiritualidad +6, Sabiduría +1, Ventaja en pruebas de Percepción, Competencia en Conocimiento arcano, Ventaja en pruebas de Perspicacia, Debilidad: Desventaja en salvaciones de Constitución
 - **Habilidades obtenidas**: Preparación minuciosa, Espiritualidad elevada, Adivinación, Visión espiritual, Adivinación onírica
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Péndulo de cristal adivinatorio, Baraja de tarot con esquinas dobladas, Gorro de dormir de los sueños proféticos
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Péndulo de cristal adivinatorio, Anillo del tarot, Gorro de dormir de los sueños proféticos
 
 ## Secuencia 8 — Payaso
 
@@ -30,7 +30,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Woad de madera (Acto 1), Mephit de barro antiguo (Acto 1)
 - **Cambios corporales**: Espiritualidad +5, Distancia de salto ×1.5, Mitad de daño por caída, Ventaja en pruebas de Acrobacias, Competencia en Acrobacias, Ventaja en pruebas de Interpretación
 - **Habilidades obtenidas**: Predicción de movimientos, Lanzamiento del Payaso, Compostura del Payaso, Daga de papel, Payasadas
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anteojos de gárgola, Nariz roja de bufón, Guantes de filo de papel
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante de gárgola, Gorro rojo del bufón, Guantes de filo de papel
 
 ## Secuencia 7 — Prestidigitador
 
@@ -41,7 +41,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Zombi mayor (Acto 2), Tirador reconstituido (Acto 2)
 - **Cambios corporales**: Espiritualidad +6, Acción adicional +1, Ventaja en pruebas de Juego de manos, Velocidad de movimiento +1.5 m, Competencia en Juego de manos, Ventaja en pruebas de Engaño
 - **Habilidades obtenidas**: Sustituto de figurilla de papel, Salto de llamas, Bala de aire, Atrezo del Prestidigitador, Control de llamas, Transferencia de heridas
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Chistera de seda del prestidigitador, Muñeco de trapo sustituto, Guantes de brasa oculta
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Chistera de seda del prestidigitador, Amuleto sustituto, Guantes de brasa oculta
 
 ## Secuencia 6 — Sin Rostro
 
@@ -52,7 +52,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Shiv Dahlia (Acto 3), Puño Griff (Acto 3)
 - **Cambios corporales**: Espiritualidad +6, Carisma +1, Pruebas de Engaño +4, Pruebas de Interpretación +2, Competencia en Engaño
 - **Habilidades obtenidas**: Máscara del Sin Rostro, Cambio de rostro
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Máscara sin rasgos, Guantes de mano prestada, Brújula buscarrastros
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Máscara sin rasgos, Guantes de mano prestada, Péndulo rastreador
 
 ## Secuencia 5 — Titiritero
 
@@ -63,7 +63,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Máscara del terror (Acto 3), Vigilante de Acero (Acto 3)
 - **Cambios corporales**: Espiritualidad +6, Acción adicional +1, CD de salvación de conjuros +1, Competencia en Investigación, Pruebas de Juego de manos +2, Debilidad: Desventaja en salvaciones de Fuerza
 - **Habilidades obtenidas**: Sustituto de marioneta, Control de hilos del cuerpo espiritual: marionetización, Control de hilos del cuerpo espiritual: incapacitación total, Dominio de los hilos, Ver Hilos del cuerpo espiritual
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Carrete de hilos del cuerpo espiritual, Cruceta de marioneta, Frac enhebrado
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Guantes de hilo espiritual, Colgante de cruz de marioneta, Frac enhebrado
 
 ## Secuencia 4 — Hechicero Enigmático
 
@@ -74,7 +74,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Cassivora Dophir (Acto 3), Puño de Perdición Gasper Throaks (Acto 3)
 - **Cambios corporales**: Espiritualidad +6, Sabiduría +1, Ventaja en salvaciones de Sabiduría, Competencia en Persuasión, Ventaja en pruebas de Conocimiento arcano
 - **Habilidades obtenidas**: Gusanos del alma, Intercambio de marioneta, Hechicería estrafalaria, Implantar Gusanos del alma, Cambio de forma: animal
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Reloj de bolsillo inverso, Anillo de gusanos retorcidos, Piel de bestia retorcida
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar del retroceso, Anillo de gusanos retorcidos, Piel de bestia retorcida
 
 ## Secuencia 3 — Erudito de Antaño
 
@@ -85,4 +85,4 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Característica de Beyonder de (Beyonders fijos)**: Oran la Roja (La Sin Rostro) (Acto 3), Jefe Friol (Acto 3), Feloguard Liadan (Acto 3)
 - **Cambios corporales**: Espiritualidad +7, CD de salvación de conjuros +1, Resistente al daño psíquico, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Yo pasado, Proyección histórica
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Crónica descolorida, Guardapelo con el retrato de ayer, Abrigo de las grietas de la historia
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Collar de una era olvidada, Guardapelo con el retrato de ayer, Abrigo de las grietas de la historia

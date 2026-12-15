@@ -19,7 +19,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Caractéristique de Beyonder (Beyonders fixes)**: Booyahg gobelin (Acte 1), Méphite de magma (Acte 1)
 - **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Avantage aux tests de Représentation, Résistance aux dégâts radiants, Maîtrise des représentations, Avantage aux tests de Persuasion, Faiblesse : Désavantage aux tests de Discrétion
 - **Capacités obtenues**: Louange, Hymne, Chant de courage
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Livret d'hymnes, Anneau de la lumière de l'aube, Gants de choriste
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif des hymnes, Anneau de la lumière de l'aube, Gants de choriste
 
 ## Séquence 8 — Suppliant de la lumière
 
@@ -30,7 +30,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Caractéristique de Beyonder (Beyonders fixes)**: Méphite de magma (Acte 1), Méphite de magma (Acte 1)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +4, Charisme +1, Avantage aux tests de Religion, Maîtrise de la religion, Tests de Religion +2
 - **Capacités obtenues**: Réponse de la lumière, Appeler la lumière, Purification
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lampe de supplique, Bourse de sel purificateur, Diadème de tournesols
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Collier de la supplique, Collier de purification, Diadème de tournesols
 
 ## Séquence 7 — Grand Prêtre solaire
 
@@ -41,7 +41,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Caractéristique de Beyonder (Beyonders fixes)**: Tireur d'élite reconstitué (Acte 2), Duelliste reconstitué (Acte 2)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Avantage aux jets de sauvegarde de Charisme, Classe d'armure +1, Maîtrise de la médecine, Avantage aux tests de Perspicacité
 - **Capacités obtenues**: Feu du rayonnement, Lame purificatrice, Halo solaire, Serment sacré
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Broche solaire, Lampe à flamme dorée, Étole des serments
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Broche solaire, Pendentif de flamme dorée, Cape des serments
 
 ## Séquence 6 — Notaire
 
@@ -63,7 +63,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Caractéristique de Beyonder (Beyonders fixes)**: Poing Saunder (Acte 3), Garde d'acier (Acte 3)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +5, Résistance aux dégâts nécrotiques, Degré de difficulté des sorts +1, Maîtrise : Intimidation, Tests de Persuasion +2
 - **Capacités obtenues**: Lumière sacrée, Lumière purificatrice
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Ostensoir de lumière sacrée, Habit de radiance, Œil de cristal purificateur
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif de lumière sacrée, Habit de radiance, Couronne de cristal purifiante
 
 ## Séquence 4 — Sans-Ombre
 
@@ -74,7 +74,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Caractéristique de Beyonder (Beyonders fixes)**: Élémentaire de l'air (Acte 3), Poing guérisseur Darbonna (Acte 3)
 - **Changements corporels**: Maximum de points de vie +8, Spiritualité +5, Actions +1, Immunisé : Effrayé, Maîtrise de la perception, Avantage aux tests de Perception
 - **Capacités obtenues**: Lance de lumière, Domaine de lumière, Armure de lumière, Soleil ardent
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cape sans ombre, Coutille de lumière, Cadran solaire de midi
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cape sans ombre, Coutille de lumière, Pendentif de midi
 
 ## Séquence 3 — Mentor de la justice
 

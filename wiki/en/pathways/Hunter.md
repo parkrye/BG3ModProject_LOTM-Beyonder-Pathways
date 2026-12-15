@@ -19,7 +19,7 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Tracker (Act 1), Goblin Tracker (Act 1)
 - **Body changes**: Maximum Hit Points +4, Spirituality +4, Advantage on Survival checks, Initiative +2, Survival Proficiency, Advantage on Perception checks, Weakness: Disadvantage on Stealth checks
 - **Abilities gained**: Trail of the Prey, Mark Prey, Set Trap
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hunting Horn, Snare Gloves, Ember Tinder Pouch
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hunting Horn, Snare Gloves, Ember Necklace
 
 ## Sequence 8 — Provoker
 
@@ -41,7 +41,7 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Minthara (Plots and War) (Act 1), Ch'r'ai Tska'an (Act 2), Justiciar Avenger (Act 2)
 - **Body changes**: Maximum Hit Points +6, Spirituality +4, Bonus Action +1, Resistant to Fire Damage, Intimidation proficiency, Advantage on Athletics checks
 - **Abilities gained**: Hurl Flame, Flame Weapon, Flame Crows
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Charred Sickle Blade, Arsonist's Matchbox, Crow Feather Longbow
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Charred Scythe Ring, Arsonist's Pendant, Crow Feather Longbow
 
 ## Sequence 6 — Conspirer
 
@@ -52,7 +52,7 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Soxx (Act 3), Death's Head of Bhaal Spaulder (Act 3)
 - **Body changes**: Maximum Hit Points +7, Spirituality +4, Advantage on Insight checks, Initiative +1, Deception Proficiency, Insight checks +2
 - **Abilities gained**: Fog of War, Command, Flame Spear, Wall of Fire
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Schemer's Ledger, Scouting Monocle, Oiled Cloak
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Schemer's Pendant, Scout's Circlet, Oiled Cloak
 
 ## Sequence 5 — Reaper
 
@@ -85,4 +85,4 @@ Group: Hunter · Assassin
 - **Beyonder Characteristic from (fixed Beyonders)**: Fist Creekrider (Act 3), Iron Consul Underbite Yoonce (Act 3)
 - **Body changes**: Maximum Hit Points +12, Spirituality +5, Strength +1, Critical Hit range +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Legion Empowerment, Focused Might, Flames of War
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: War Bishop's Mitre, Censer of War, Legion Feather Mantle
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: War Bishop's Mitre, Necklace of War's Fire, Legion Feather Mantle

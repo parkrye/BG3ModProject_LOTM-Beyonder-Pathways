@@ -19,7 +19,7 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Lur Jox (Acto 1), Guardia de piedra Kur (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +5, Ventaja en pruebas de Persuasión, Iniciativa +1, Competencia en Persuasión, Ventaja en pruebas de Perspicacia, Debilidad: Desventaja en pruebas de Atletismo
 - **Habilidades obtenidas**: Resquicio en el orden, Protesto, Refutación
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Pluma buscalagunas, Alfiler de corbata de lengua de plata, Anillo del alegato
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del resquicio, Alfiler de corbata de lengua de plata, Anillo del alegato
 
 ## Secuencia 8 — Salvaje
 
@@ -30,7 +30,7 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Nere (Tirano) (Acto 1), Novicio Grumm (Acto 1), Sargento Thrinn (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Fuerza +1, Ventaja en pruebas de Intimidación, Competencia en Atletismo, Pruebas de Intimidación +2
 - **Habilidades obtenidas**: Resiliencia bárbara, Cuerpo salvaje
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Mano del miedo, Collar de colmillos, Cinta rugiente
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de la mano del terror, Collar de colmillos, Cinta rugiente
 
 ## Secuencia 7 — Sobornador
 
@@ -41,7 +41,7 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Espectro Rencoroso (Acto 2), Vengador justiciero (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Carisma +1, Ventaja en pruebas de Engaño, Competencia en Engaño, Pruebas de Persuasión +2
 - **Habilidades obtenidas**: Soborno: debilitar, Soborno: hechizar, Soborno: arrogancia, Soborno: vínculo
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Moneda dorada, Libro de sobornos, Guantes de terciopelo
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de moneda dorada, Collar del soborno, Guantes de terciopelo
 
 ## Secuencia 6 — Barón de la Corrupción
 
@@ -63,7 +63,7 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Cambion vengativo (Acto 3), Vigilante de Acero (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Iniciativa +2, Competencia en Interpretación, Pruebas de Engaño +2
 - **Habilidades obtenidas**: Lección de desorden, Majestad, Obediencia, Cambio de reglas: exposición
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Batuta del desorden, Manto de la majestad, Reglamento enmendado
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Batuta del desorden, Manto de la majestad, Colgante de la enmienda
 
 ## Secuencia 4 — Conde Caído
 
@@ -74,7 +74,7 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Cambion vengativo (Acto 3), Puño de Perdición Gudrun (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Acciones +1, Resistencia al daño Necrótico, Competencia en Historia, Pruebas de Intimidación +2
 - **Habilidades obtenidas**: Aprovechar, Amplificar, Distorsionar la medida
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Blasón del Conde Caído, Guantes de la concesión, Monóculo de medición
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del conde caído, Guantes de la concesión, Diadema de la medida
 
 ## Secuencia 3 — Mago Frenético
 
@@ -85,4 +85,4 @@ Grupo: Abogado · Árbitro
 - **Característica de Beyonder de (Beyonders fijos)**: Gortash (Señor de la Tiranía) (Acto 3), Sepulturero Karcen (Acto 3), Guantelete negro Uva (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Frenesí, Inversión de reglas, Veredicto de los Caídos
-- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Tambor del frenesí, Fetiche del veredicto caído, Pelaje del chamán
+- **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Amuleto del frenesí, Anillo del veredicto caído, Pelaje del chamán

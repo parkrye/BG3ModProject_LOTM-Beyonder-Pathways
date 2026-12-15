@@ -19,7 +19,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Rastreador Goblin (Ato 1), Rastreador Goblin (Ato 1)
 - **Mudanças no corpo**: Espiritualidade +7, Vantagem em testes de História, Vantagem em testes de Investigação, Proficiência em História, Testes de Investigação +2, Fraqueza: Desvantagem em testes de Preparo Físico
 - **Habilidades obtidas**: Magias do Erudito, Leitura Dinâmica, Memória
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Lupa de Leitura Dinâmica, Bico de Pena das Notas Marginais, Ficha de Índice de Fraquezas
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente da leitura veloz, Anel das anotações, Luvas do índice de fraquezas
 
 ## Sequência 8 — Estudante de Raciocínio
 
@@ -30,7 +30,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Mefite de Magma (Ato 1), Mefite de Magma (Ato 1)
 - **Mudanças no corpo**: Espiritualidade +6, Vantagem em salvaguardas de Inteligência, Proficiência em Investigação, Vantagem em testes de Intuição
 - **Habilidades obtidas**: Deduzir, Escrutínio, Conselho
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Marcador do Estudioso, Cachimbo Vazio do Pensador, Caderno de Pistas
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente do erudito, Pingente da reflexão, Anel das pistas
 
 ## Sequência 7 — Detetive
 
@@ -41,7 +41,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Devorador de Mentes (Ato 2), Devorador de Mentes (Ato 2)
 - **Mudanças no corpo**: Espiritualidade +7, Vantagem em testes de Arcanismo, Inteligência +1, Habilidades anteriores fortalecidas (Dedução · Conselho · Observação minuciosa · Leitura rápida · Magias do erudito), Proficiência em Arcanismo, Testes de História +2
 - **Habilidades obtidas**: Artes Marciais do Detetive
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Tomo Encadernado em Ferro, Chave do Arquivo Proibido, Capa Cinzenta do Bibliotecário
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Tomo Encadernado em Ferro, Colar da chave do arquivo proibido, Capa Cinzenta do Bibliotecário
 
 ## Sequência 6 — Polímata
 
@@ -52,7 +52,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Mirie (Ato 3), Punho Osmund (Ato 3)
 - **Mudanças no corpo**: Espiritualidade +7, CD para resistir magia +1, Vantagem em testes de Natureza, Poder da Erudição (ataque · dano · CD de magias conforme magias aprendidas), Proficiência em Natureza, Testes de Arcanismo +2
 - **Habilidades obtidas**: Mimetismo, Erudição, Poder da Erudição, Análise
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Óculos Multifocais, Giz Inesgotável, Anel da Errata
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Diadema multifocal, Luvas de giz, Anel da Errata
 
 ## Sequência 5 — Mentor do Misticismo
 
@@ -63,7 +63,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Rull (Ato 3), Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Espiritualidade +7, Ação bônus +1, Iniciativa +2, Proficiência em Religião, Testes de Investigação +2, Fraqueza: Desvantagem em salvaguardas de Força
 - **Habilidades obtidas**: Arte Arcana: Explosão de Conhecimento, Arte Arcana: Bloqueio de Conceito, Arte Arcana: Correntes de Mana
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Cartilha Acorrentada, Luvas da Tinta Selante, Capa de Folhas Soltas
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente acorrentado, Luvas da Tinta Selante, Capa de Folhas Soltas
 
 ## Sequência 4 — Profeta
 
@@ -74,7 +74,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Pumler Grejit (Ato 3), Punho Curandeiro Madstene (Ato 3)
 - **Mudanças no corpo**: Espiritualidade +7, Ações +1, Vantagem em salvaguardas de Sabedoria, CD para resistir magia +1, Proficiência em Intuição, Vantagem em testes de Percepção
 - **Habilidades obtidas**: Profecia, Visão do Futuro, Profecia Funesta
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pergaminho da Profecia, Pena que Escreve a Ruína, Anel da Ampulheta que Volta
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente da profecia, Luvas do escriba da ruína, Anel da Ampulheta que Volta
 
 ## Sequência 3 — Perscrutador
 
@@ -85,4 +85,4 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Característica Beyonder de (Beyonders fixos)**: Zumbi (Ato 3), Manopla Negra Greyward (Ato 3)
 - **Mudanças no corpo**: Espiritualidade +8, Inteligência +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Cognição: Todas as Fraquezas, Alavanca do Mundo, Perceber Leis
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Olho de Vidro da Cognição, Códice das Leis, Anel da Alavanca
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Diadema da cognição, Pingente das leis, Anel da Alavanca

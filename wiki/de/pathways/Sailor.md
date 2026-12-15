@@ -19,7 +19,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Lur Xanta (Akt 1), Magma-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Bewegungsrate +1.5 m, Vorteil bei Würfen auf Athletisch, Tragekapazität ×1.25, Geübt: Athletik, Würfe auf Athletisch +2, Schwäche: Nachteil bei Rettungswürfen auf Weisheit
 - **Erhaltene Fähigkeiten**: Gleichgewicht an Bord, Schuppenhaut, Kraft des Seemanns
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Salztau-Armband, Nasse Deckstiefel, Shanty-Muschel
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Salzseilring, Nasse Deckstiefel, Seemannslied-Muschelkette
 
 ## Sequenz 8 — Volk des Zorns
 
@@ -30,7 +30,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Magma-Mephit (Akt 1), Magma-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +3, Stärke +1, Übung in Einschüchtern, Vorteil bei Würfen auf Einschüchtern
 - **Erhaltene Fähigkeiten**: Schlag der Raserei, Raserei
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schlagring der Raserei, Sturmohrring, Salzwasserflasche
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schlagring der Raserei, Sturmknochenring, Salzwasser-Anhänger
 
 ## Sequenz 7 — Seefahrer
 
@@ -41,7 +41,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Höherer Zombie (Akt 2), Wiederhergestellter Duellant (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +4, Resistent gegen Blitzschaden., Resistent gegen Kälteschaden., Geübt: Überleben, Vorteil bei Würfen auf Wahrnehmung
 - **Erhaltene Fähigkeiten**: Waffen aus Wasser und Wind, Wasserpeitsche, Rückenwind
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Gebrüll des Donnergottes, Sextant des Seefahrers, Gezeiten-Entermesser
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Gebrüll des Donnergottes, Anhänger des Navigators, Gezeiten-Entermesser
 
 ## Sequenz 6 — Windgesegneter
 
@@ -52,7 +52,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Fidelian Uttermask (Akt 3), Faust Equidna (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +7, Spiritualität +4, Bonusaktion +1, Sprungweite ×1.5, Resistent gegen Schallschaden, Geübt: Akrobatik, Vorteil bei Würfen auf Akrobatik
 - **Erhaltene Fähigkeiten**: Luftpolster, Den Wind reiten, Windklinge, Böe
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Windglocken-Umhang, Sturmvogelfeder, Segeltuchweste
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Windglocken-Umhang, Sturmvogel-Federkappe, Segeltuchweste
 
 ## Sequenz 5 — Ozeansänger
 
@@ -74,7 +74,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Luftelementar (Akt 3), Manip Nestor (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +4, Aktionen +1, Zauberrettungs-SG +1, Geübt: Naturkunde, Würfe auf Einschüchtern +2
 - **Erhaltene Fähigkeiten**: Sturm beschwören, Flutwelle, Erdbeben, Lavaausbruch
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sturmgötzenbild, Flutwellen-Dreizack, Robe aus Wracksegel
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sturmgötzen-Anhänger, Flutwellen-Dreizack, Robe aus Wracksegel
 
 ## Sequenz 3 — Meereskönig
 
@@ -85,4 +85,4 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wasser-Myrmidone (Akt 3), Schwarzer Panzerhandschuh Indora Ralston (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +5, Gewichtsklasse +1 (schwerer zu stoßen), Stärke +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Blitzwald, Hurrikan, Überschallknall
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Krone der Gezeiten, Abgrundanker, Blitzgezeichnetes Auge
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Krone der Gezeiten, Abgrundanker, Blitzaugenring

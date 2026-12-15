@@ -30,7 +30,7 @@ Gruppe: Ackerbauer · Apotheker
 - **Beyonder-Charakteristik von (feste Beyonder)**: Maske der Knechtschaft (Akt 1), Holzwaid (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Vorteil bei Würfen auf Mit Tieren umgehen, Dunkelsicht 12 m, Geübt: Mit Tieren umgehen, Würfe auf Mit Tieren umgehen +2
 - **Erhaltene Fähigkeiten**: Befehl des Bestienbändigers, Bestie zähmen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Knochenpfeife, Wolfslederstiefel, Lederhandschuhe mit Bissspuren
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Knochenpfeifen-Halskette, Wolfslederstiefel, Lederhandschuhe mit Bissspuren
 
 ## Sequenz 7 — Vampir
 
@@ -52,7 +52,7 @@ Gruppe: Ackerbauer · Apotheker
 - **Beyonder-Charakteristik von (feste Beyonder)**: Koll (Akt 3), Faust Malayah (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Bonusaktion +1, Zauberrettungs-SG +1, Geübt: Arkane Kunde, Würfe auf Heilkunde +2
 - **Erhaltene Fähigkeiten**: Trank werfen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Lederrüstung mit Trankbandelier, Getönte Professorenbrille, Elixier-Medaillon
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Lederrüstung mit Trankbandelier, Reif aus Buntglas, Elixier-Medaillon
 
 ## Sequenz 5 — Scharlachroter Gelehrter
 
@@ -63,7 +63,7 @@ Gruppe: Ackerbauer · Apotheker
 - **Beyonder-Charakteristik von (feste Beyonder)**: Maske der Rache (Akt 3), Banes Faust Zana Hade (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +5, Resistenz gegen Nekrotischen Schaden, Konstitution +1, Geübt: Geschichte, Vorteil bei Würfen auf Arkane Kunde
 - **Erhaltene Fähigkeiten**: Lebensfäule, Schleier der Dunkelheit, Mondlichtkörper
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Karmesinrote Lederabhandlung, Mondlichtseiden-Umhang, Blutkelchring
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Anhänger der karminroten Notizen, Mondlichtseiden-Umhang, Blutkelchring
 
 ## Sequenz 4 — Schamanenkönig
 

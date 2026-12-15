@@ -19,7 +19,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Araignée de phase (Acte 1), Araignée de phase (Acte 1)
 - **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Résistance aux dégâts nécrotiques, Avantage aux tests de Médecine, Maîtrise de la médecine, Avantage aux tests de Religion, Faiblesse : Désavantage aux tests de Persuasion
 - **Capacités obtenues**: Aura cadavérique, Cadavres et âmes, Froid sépulcral, Ramassage de cadavres
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Gants empestant le cadavre, Pièce glacée de la tombe, Aiguille d'os
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Gants empestant le cadavre, Anneau à la pièce funéraire, Collier à aiguille d'os
 
 ## Séquence 8 — Fossoyeur
 
@@ -30,7 +30,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Matriarche des araignées de phase (Acte 1), Chasseur gnoll (Acte 1)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +4, Résistance aux dégâts de froid, Limite de poids transportable ×1.25, Maîtrise de la religion, Avantage aux tests de Perspicacité
 - **Capacités obtenues**: Œil de la Mort, Inhumation, Faux de la Mort, Communion spirituelle
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Clou de cercueil souillé, Fragment d'épitaphe usé, Clochette du deuil
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau de clou de cercueil terreux, Pendentif d'éclat de tombe, Anneau du deuilleur
 
 ## Séquence 7 — Médium
 
@@ -41,7 +41,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Destructeur apostat (Acte 2), Chair (Acte 2)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Tests de Religion +4, Vision dans le noir 12 m, Maîtrise de la perspicacité
 - **Capacités obtenues**: Informateur spectral, Esprit vengeur attaché, Malédiction de l'esprit vengeur, Appeler un esprit vengeur
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Masque crépusculaire, Voile de séance, Poupée de rancune
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif du crépuscule, Capuchon de séance, Anneau du spectre vengeur
 
 ## Séquence 6 — Guide des morts
 
@@ -52,7 +52,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Chambellan du palais de Cazador (Acte 3), Balthazar (nécromancien) (Acte 2), Tête de mort de Bhaal Unna (Acte 3), Poing « Œil-de-faucon » Mibbs (Acte 3), Poing Ernestus (Acte 3)
 - **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Sagesse +1, Avantage aux jets de sauvegarde de Sagesse, Maîtrise des Arcanes, Avantage aux tests de Intimidation
 - **Capacités obtenues**: Relever les morts, Invocation de cadavre, Paroles des morts
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lanterne guide-âmes, Langue des morts, Coutille du berger des morts
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif du guide, Anneau de la langue du mort, Coutille du berger des morts
 
 ## Séquence 5 — Gardien du seuil
 
@@ -63,7 +63,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Mystique Carrion (Nécromancien) (Acte 3), Ketheric Thorm (Élu de Myrkul) (Acte 2), Avery Sonshal (Acte 3), Ménestrel Blaird (Acte 3), Poing Aguta (Acte 3)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +5, Action bonus +1, Immunisé : Effrayé, Degré de difficulté des sorts +1, Maîtrise de la perception, Avantage aux tests de Perception
 - **Capacités obtenues**: Porte du Monde souterrain, Ouvrir le Monde souterrain, Lianes du Monde souterrain, Rappel des morts, Armée de morts-vivants
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Clé de la Porte du Monde souterrain, Bracelet de lianes du Monde souterrain, Harnois du verrou
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Collier à clé des enfers, Bracelet de lianes du Monde souterrain, Harnois du verrou
 
 ## Séquence 4 — Impérissable
 
@@ -85,4 +85,4 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Caractéristique de Beyonder (Beyonders fixes)**: Reklan (Acte 3), Ce qui garde (Acte 3)
 - **Changements corporels**: Maximum de points de vie +9, Spiritualité +6, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Regard de la mort, Tempête crépusculaire, Traversée du Monde souterrain
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Rame du Fleuve des morts, Lanterne de barque crépusculaire, Œil qui a vu la mort
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Rame du Fleuve des morts, Collier du crépuscule, Anneau qui a vu la mort

@@ -19,7 +19,7 @@ Grupo: Caçador · Assassino
 - **Característica Beyonder de (Beyonders fixos)**: Rastreador Goblin (Ato 1), Rastreador Goblin (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Vantagem em testes de Sobrevivência, Iniciativa +2, Proficiência em Sobrevivência, Vantagem em testes de Percepção, Fraqueza: Desvantagem em testes de Furtividade
 - **Habilidades obtidas**: Rastro da presa, Marcar Presa, Armar Armadilha
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Trompa de Caça, Luvas de Laço, Bolsa de Isca de Brasas
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Trompa de Caça, Luvas de Laço, Colar de brasa
 
 ## Sequência 8 — Provocador
 
@@ -41,7 +41,7 @@ Grupo: Caçador · Assassino
 - **Característica Beyonder de (Beyonders fixos)**: Minthara (Intrigas e Guerra) (Ato 1), Ch'r'ai Tska'an (Ato 2), Vingador Justicar (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +4, Ação bônus +1, Resistente a dano de fogo, Proficiência em Intimidação, Vantagem em testes de Preparo Físico
 - **Habilidades obtidas**: Arremessar Chamas, Arma Flamejante, Corvos Flamejantes
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Lâmina de Foice Carbonizada, Caixa de Fósforos do Incendiário, Arco Longo de Penas de Corvo
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel da foice carbonizada, Pingente do incendiário, Arco Longo de Penas de Corvo
 
 ## Sequência 6 — Conspirador
 
@@ -52,7 +52,7 @@ Grupo: Caçador · Assassino
 - **Característica Beyonder de (Beyonders fixos)**: Soxx (Ato 3), Caveira de Bhaal Spaulder (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +7, Espiritualidade +4, Vantagem em testes de Intuição, Iniciativa +1, Proficiência em Manipulação, Testes de Intuição +2
 - **Habilidades obtidas**: Névoa de Guerra, Comandar, Lança Flamejante, Muralha de Fogo
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Livro-Caixa do Maquinador, Monóculo de Reconhecimento, Capa Encerada
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente do conspirador, Diadema do batedor, Capa Encerada
 
 ## Sequência 5 — Ceifador
 
@@ -85,4 +85,4 @@ Grupo: Caçador · Assassino
 - **Característica Beyonder de (Beyonders fixos)**: Punho Creekrider (Ato 3), Cônsul de Ferro Yoonce Dentuço (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +5, Força +1, Margem de Acerto crítico +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Fortalecimento da Legião, Poder Concentrado, Chamas da Guerra
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Mitra do Bispo da Guerra, Incensário da Guerra, Manto de Penas da Legião
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Mitra do Bispo da Guerra, Colar do fogo da guerra, Manto de Penas da Legião

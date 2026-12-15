@@ -19,7 +19,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Warrior (Act 1), Goblin Devout (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +5, Advantage on Religion checks, Resistance to Necrotic damage, Religion Proficiency, Religion checks +2, Weakness: Disadvantage on Wisdom saves
 - **Abilities gained**: Offering and Revelation, Whisper-Tamed Ears, Make Offering, Secret Knowledge Plea
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sealed Petition, Offering Knife, Prayer Blindfold
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Wax Pendant, Offering Knife, Prayer Hood
 
 ## Sequence 8 — Listener
 
@@ -30,7 +30,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Mask of Vengeance (Act 1), Ancient Mud Mephit (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +4, Advantage on Perception checks, Perception Proficiency, Advantage on Insight checks
 - **Abilities gained**: Secret Whispers, Whispers of Madness
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Brass Ear Trumpet, Scribbled Scripture Fragment, Tongueless Bell Ring
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Circlet of Listening, Scribbled Scripture Pendant, Tongueless Bell Ring
 
 ## Sequence 7 — Shadow Ascetic
 
@@ -63,7 +63,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Vengeful Cambion (Act 3), Steel Watcher (Act 3)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Resistant to Poison Damage, Persuasion checks +2, Animal Handling Proficiency, Advantage on Intimidation checks
 - **Abilities gained**: Soul Herding, Soul Substitute, Soul Burn, Devour
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Shepherd's Crook, Lost Sheep Bell, Torn Mouth Mask
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Shepherd's Crook, Sheep Bell Necklace, Torn Mouth Mask
 
 ## Sequence 4 — Black Knight
 
@@ -74,7 +74,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Vengeful Cambion (Act 3), Fist of Bane Volgu Drak (Act 3)
 - **Body changes**: Maximum Hit Points +5, Spirituality +5, Actions +1, Armour Class +1, Strength +1, Athletics Proficiency, Intimidation checks +2
 - **Abilities gained**: Black Knight's Oath, Shadow Cage, Veil of Flesh and Blood
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Oath-Inscribed Longsword, Cage Lantern, Blood-Clotted Plate
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Oath-Inscribed Longsword, Birdcage Pendant, Blood-Clotted Plate
 
 ## Sequence 3 — Trinity Templar
 
@@ -85,4 +85,4 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Beyonder Characteristic from (fixed Beyonders)**: Godey (Act 3), Black Gauntlet Mohlen (Act 3)
 - **Body changes**: Maximum Hit Points +6, Spirituality +6, Armour Class +1, Immune to Frightened, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Shadow Swap, Trinitization
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Triune Reliquary, Forked Scimitar, Shadow Stand-In Cloak
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Triune Relic Pendant, Forked Scimitar, Shadow Stand-In Cloak

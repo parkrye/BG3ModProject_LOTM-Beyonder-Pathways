@@ -19,7 +19,7 @@ Gruppe: Verbrecher · Gefangener
 - **Beyonder-Charakteristik von (feste Beyonder)**: Torgga (Akt 1), Karad (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Vorteil bei Würfen auf Täuschen, Vorteil bei Würfen auf Heimlichkeit, Geübt: Fingerfertigkeit, Würfe auf Heimlichkeit +2, Schwäche: Nachteil bei Rettungswürfen auf Weisheit
 - **Erhaltene Fähigkeiten**: Verbrecherinstinkt, Waffenbeherrschung, Bedrohen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Ärmelklinge, Hinterhofkapuze, Beschlagener Schlagring
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Ärmelklinge, Gassenumhang, Beschlagener Schlagring
 
 ## Sequenz 8 — Flügelloser Engel
 
@@ -52,7 +52,7 @@ Gruppe: Verbrecher · Gefangener
 - **Beyonder-Charakteristik von (feste Beyonder)**: Blunt Skuncher (Akt 3), Todeshaupt Bhaals Blythe (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +7, Spiritualität +4, Resistent gegen Feuerschaden., Stärke +1, Dunkelsicht 18 m, Geübt: Arkane Kunde, Würfe auf Einschüchtern +2
 - **Erhaltene Fähigkeiten**: Höllenfeuer, Abgrunddunkelheit, Sprache des Unrats: Verlangsamen, Teufelsgestalt
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Höllenfeuerhörner, Abgrundauge, Teufelslederrüstung
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Höllenfeuerhörner, Abgrundaugenring, Teufelslederrüstung
 
 ## Sequenz 5 — Apostel der Begierde
 
@@ -74,7 +74,7 @@ Gruppe: Verbrecher · Gefangener
 - **Beyonder-Charakteristik von (feste Beyonder)**: Sarevok Anchev (Auserwählter Bhaals) (Akt 3), Rachsüchtiger Cambion (Akt 3), Das Lauernde (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +4, Aktionen +1, Resistent gegen Giftschaden., Bereich für Kritische Treffer +1, Übung in Einschüchtern, Vorteil bei Würfen auf Motiv erkennen
 - **Erhaltene Fähigkeiten**: Dämonenfleisch, Verderbtheit, Herrschaft, Besudelung des Abgrunds
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Axt des Dämons, Blutgefülltes Fläschchen, Hörnerkrone des Tyrannen
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Axt des Dämons, Blutanhänger, Hörnerkrone des Tyrannen
 
 ## Sequenz 3 — Schwätzer
 
