@@ -18,11 +18,11 @@ _**Attention, spoilers** : noms de séquences et ingrédients du roman, et déta
 | Cas | Résultat |
 |---|---|
 | Séquence suivante | Lot de capacités (changements corporels, Spiritualité, capacités) + passif de séquence |
-| Même séquence ou inférieure | Un peu de Spiritualité seulement, avec un risque de folie permanente |
-| Sauter des séquences | Chaque étape sautée augmente fortement le risque de perte de contrôle, plus un risque de folie permanente |
-| Changer de voie | Sûr seulement dans le même groupe à partir de la séquence 4 ; sinon, rejet de la Caractéristique |
-| Perte de contrôle | Le risque augmente si la digestion est incomplète, sous le niveau recommandé ou en sautant des séquences. Vous devenez un monstre hostile ; vainquez-le pour reprendre vos esprits |
-| Avaler des ingrédients crus | Ingrédient principal : perte de santé mentale et folie permanente / Caractéristique : perte de contrôle et folie permanente |
+| Même séquence ou inférieure | Juste un peu de Spiritualité. Mélange léger : folie modérée de degré 2 + folie permanente |
+| Sauter des séquences | Une étape : folie modérée de degré 2 ; deux ou plus : folie grave de degré 2. Plus une folie permanente |
+| Changer de voie | Voie adjacente (même groupe, séquence 4 ou plus) : folie modérée de degré 2 ; sinon folie grave de degré 2 + rejet de la Caractéristique |
+| Cumul | Mélange ou saut grave combiné à autre chose : folie grave de degré 3. Pas de pénalité pour digestion incomplète ou niveau trop bas |
+| Avaler des ingrédients crus | Ingrédient principal : folie grave de degré 2 et folie permanente / Caractéristique : folie grave de degré 3 et folie permanente |
 
 ## Digestion (méthode de l'interprétation)
 
@@ -34,4 +34,4 @@ Les longs repos, l'usage des capacités de voie (les deux premières fois entre 
 |---|---|---|---|---|---|---|---|
 | Niveau | 1 | 5 | 8 | 11 | 14 | 17 | 20 |
 
-Au-delà du niveau 12, il faut un mod qui relève la limite de niveau comme UnlockLevelCurve (vous pouvez boire sans, mais le risque de perte de contrôle est plus élevé).
+Au-delà du niveau 12, il faut un mod qui relève la limite de niveau comme UnlockLevelCurve (vous pouvez boire sans, et boire sous le niveau n'est pas pénalisé).

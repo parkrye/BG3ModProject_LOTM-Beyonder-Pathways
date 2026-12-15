@@ -17,8 +17,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Night Vanilla
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Olly (Act 1), Cefrey (Act 1)
-- **Body changes**: Spirituality +6, Initiative +2, Advantage on Perception checks, Arcana Proficiency, Advantage on Insight checks, Weakness: Disadvantage on Constitution saves
-- **Abilities gained**: Danger Premonition, Divination, Spirit Vision, Dream Divination, Divination Needle
+- **Body changes**: Spirituality +6, Wisdom +1, Advantage on Perception checks, Arcana Proficiency, Advantage on Insight checks, Weakness: Disadvantage on Constitution saves
+- **Abilities gained**: Thorough Preparation, High Spirituality, Divination, Spirit Vision, Dream Divination
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Crystal Divination Pendulum, Dog-Eared Tarot Deck, Prophetic Dream Nightcap
 
 ## Sequence 8 — Clown
@@ -29,7 +29,7 @@ Group: Seer · Apprentice · Marauder
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Wood Woad (Act 1), Ancient Mud Mephit (Act 1)
 - **Body changes**: Spirituality +5, Jump distance ×1.5, Half fall damage, Advantage on Acrobatics checks, Acrobatics Proficiency, Advantage on Performance checks
-- **Abilities gained**: Spiritual Intuition, Movement Prediction, Clown's Throwing, Clown's Composure, Paper Dagger, Comic Footwork, Antics
+- **Abilities gained**: Movement Prediction, Clown's Throwing, Clown's Composure, Paper Dagger, Antics
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Gargoyle Spectacles, Jester's Red Nose, Paper-Edge Gloves
 
 ## Sequence 7 — Magician
@@ -39,7 +39,7 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Droplet Gem Powder
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Greater Zombie (Act 2), Reconstituted Marksman (Act 2)
-- **Body changes**: Spirituality +6, Advantage on Sleight of Hand checks, Movement speed +1.5 m, Sleight of Hand Proficiency, Advantage on Deception checks
+- **Body changes**: Spirituality +6, Bonus Action +1, Advantage on Sleight of Hand checks, Movement speed +1.5 m, Sleight of Hand Proficiency, Advantage on Deception checks
 - **Abilities gained**: Paper Figurine Substitute, Flame Jump, Air Bullet, Magician's Props, Flame Control, Wound Transfer
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Magician's Silk Top Hat, Stand-In Rag Doll, Hidden Ember Gloves
 
@@ -50,8 +50,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Thousand-Faced Hunter's Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Shiv Dahlia (Act 3), Fist Griff (Act 3)
-- **Body changes**: Spirituality +6, Deception checks +4, Performance checks +2, Deception Proficiency
-- **Abilities gained**: Faceless Mask, Face Change, False Face, Tracking
+- **Body changes**: Spirituality +6, Charisma +1, Deception checks +4, Performance checks +2, Deception Proficiency
+- **Abilities gained**: Faceless Mask, Face Change
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Featureless Mask, Borrowed Hand Gloves, Trail-Seeking Compass
 
 ## Sequence 5 — Marionettist
@@ -61,8 +61,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Golden Spring Water of Sonia Island
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Mask of Terror (Act 3), Steel Watcher (Act 3)
-- **Body changes**: Spirituality +6, Spell save DC +1, Investigation proficiency, Sleight of Hand checks +2, Weakness: Disadvantage on Strength Saving Throws
-- **Abilities gained**: Marionette Substitute, Spirit Body Thread Control, Command of Threads, See Spirit Body Threads
+- **Body changes**: Spirituality +6, Bonus Action +1, Spell Save DC +1, Investigation proficiency, Sleight of Hand checks +2, Weakness: Disadvantage on Strength saves
+- **Abilities gained**: Marionette Substitute, Spirit Body Thread Control: Marionettization, Spirit Body Thread Control: Total Incapacitation, Command of Threads, See Spirit Body Threads
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Spool of Spirit Body Threads, Marionette Control Bar, Threaded Tailcoat
 
 ## Sequence 4 — Bizarro Sorcerer
@@ -72,8 +72,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Bizarro Bane's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Cassivora Dophir (Act 3), Fist of Bane Gasper Throaks (Act 3)
-- **Body changes**: Spirituality +6, Initiative +2, Advantage on Wisdom saves, Persuasion Proficiency, Advantage on Arcana checks
-- **Abilities gained**: Spirit Worms, Marionette Swap, Bizarro Sorcery, Soul Worms, Shapeshift: Animal, Grand Auditory Hallucination
+- **Body changes**: Spirituality +6, Wisdom +1, Advantage on Wisdom saves, Persuasion Proficiency, Advantage on Arcana checks
+- **Abilities gained**: Soul Worms, Marionette Swap, Bizarro Sorcery, Implant Soul Worms, Shapeshift: Animal
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Backward Pocket Watch, Wriggling Worm Ring, Twisted Beast Hide
 
 ## Sequence 3 — Scholar of Yore
@@ -83,6 +83,6 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Hound of Fulgrim's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Orin the Red (Faceless One) (Act 3), Boss Friol (Act 3), Feloguard Liadan (Act 3)
-- **Body changes**: Spirituality +7, Spell save DC +1, Resistant to Psychic Damage, Weakness: Disadvantage on Athletics checks
-- **Abilities gained**: Past Self, Historical Projection, Gap in History
+- **Body changes**: Spirituality +7, Spell Save DC +1, Resistant to Psychic Damage, All weaknesses of this pathway's Sequences removed
+- **Abilities gained**: Past Self, Historical Projection
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Faded Chronicle, Yesterday's Portrait Locket, Coat of History's Gaps

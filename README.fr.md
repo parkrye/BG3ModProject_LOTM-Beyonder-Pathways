@@ -12,7 +12,7 @@ Ajoute à Baldur's Gate 3 les 22 voies Beyonder de *Lord of the Mysteries*. N'im
 
 - Potions : formule + ingrédient principal (ou Caractéristique de Beyonder) + ingrédient secondaire → préparer dans l'écran d'alchimie → boire
 - Progression : digérez la potion actuelle (longs repos, usage des capacités de voie), puis buvez la potion de la séquence suivante
-- Spiritualité (ressource des capacités), santé mentale et folie, changements corporels propres à chaque voie, livres dans tout le monde (les règles sont expliquées en jeu)
+- Spiritualité (ressource des capacités), folie, changements corporels propres à chaque voie, livres dans tout le monde (les règles sont expliquées en jeu)
 - Beyonders parmi les ennemis d'origine : 15 boss sont des Beyonders fixes. Dans les groupes de faction, le chef (niveau le plus haut) est toujours un Beyonder et 10 % des autres membres aussi (fixe par ennemi). Les chefs de niveau 17+ vont jusqu'à la séquence 4
 - Six boutiques d'ingrédients : le marchand à l'entrée du Bosquet d'Émeraude et l'alchimiste de la colonie myconide (séquences 9–8), l'intendante des Ménestrels de l'Auberge de l'Ultime Lueur et Araj aux Tours de Hautelune (7–6), La Hache Dansante de Danthelon et Magie & Sortilèges (5–3) vendent des ingrédients principaux et secondaires (les formules ne sont pas vendues)
 - Un Beyonder vaincu laisse sa Caractéristique de Beyonder ; lancez Communication avec les morts sur le cadavre pour apprendre la formule de cette séquence
@@ -28,20 +28,20 @@ Les noms de voies et de séquences, les ingrédients, les artefacts scellés et 
 
 | Type | Nom | Pourquoi |
 |---|---|---|
-| Obligatoire | [BG3 Script Extender](https://github.com/Norbyte/bg3se) v20+ | Règles de base : effets des potions (octroi de capacités), folie, payer les capacités en PV ou en santé mentale |
+| Obligatoire | [BG3 Script Extender](https://github.com/Norbyte/bg3se) v20+ | Règles de base : effets des potions (octroi de capacités), folie, payer les capacités en PV |
 | Obligatoire | [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) (pour le patch 8, une version compatible ou un fork) | Icônes du mod, comme celles des historiques à la création du personnage. Sans lui, elles sont vides |
 | Compatible (optionnel) | UnlockLevelCurve - Level 13-20 | Atteindre les niveaux recommandés (14/17/20) des hautes séquences (5/4/3) |
 
-- UnlockLevelCurve n'est pas une dépendance. Sans lui, toutes les séquences peuvent être bues, mais boire sous le niveau recommandé augmente le risque de perte de contrôle. Ordre de chargement ensemble : UnlockLevelCurve → ce mod.
+- UnlockLevelCurve n'est pas une dépendance. Sans lui, toutes les séquences peuvent être bues, et boire sous le niveau recommandé n'est pas pénalisé. Ordre de chargement ensemble : UnlockLevelCurve → ce mod.
 
 ### Sans Script Extender
 Le jeu démarre, mais l'essentiel du mod ne fonctionne pas.
 - Boire une potion n'accorde aucune capacité (vous ne devenez pas Beyonder)
 - Les menus de choix internes aux historiques (Profession de foi, Éveil, Rejoindre un rassemblement, etc.) n'apparaissent pas
-- Impossible de payer en PV ou en santé mentale quand la Spiritualité manque — le coût est seulement affiché et déduit, et sans assez de Spiritualité on ne peut pas lancer
+- Impossible de payer en PV quand la Spiritualité manque — le coût est seulement affiché et déduit, et sans assez de Spiritualité on ne peut pas lancer
 - Les invocations ne réservent pas de Spiritualité
 - La Boîte d'atelier mystique ne fonctionne pas (pas de fabrication)
-- La folie à long terme n'ajoute qu'un stade dans un ordre fixe ; ni aggravation ni folie permanente
+- Pas de folie
 - Les livres ne sont pas placés dans le monde (marchands seulement)
 - Les ennemis d'origine ne deviennent pas Beyonders et Communication avec les morts ne révèle pas de formule
 

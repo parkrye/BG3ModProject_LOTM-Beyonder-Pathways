@@ -17,8 +17,8 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Hidrolato de barba de cabra
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Jarg (Acto 1), Vol (Acto 1)
-- **Cambios corporales**: Espiritualidad +6, Velocidad de movimiento +3 m, Ventaja en pruebas de Investigación, Competencia en Acrobacias, Ventaja en pruebas de Conocimiento arcano, Debilidad: Desventaja en las tiradas de salvación de Fuerza
-- **Habilidades obtenidas**: Versatilidad del Aprendiz, Atravesar la puerta, Abrir puerta, Percepción espiritual, Bala de Espiritualidad
+- **Cambios corporales**: Espiritualidad +6, Velocidad de movimiento +3 m, Ventaja en pruebas de Investigación, Competencia en Acrobacias, Ventaja en pruebas de Conocimiento arcano, Debilidad: Desventaja en salvaciones de Fuerza
+- **Habilidades obtenidas**: Versatilidad del Aprendiz, Atravesar la puerta, Abrir puerta, Percepción espiritual
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Llavero sin llaves, Tiza que dibuja puertas, Capucha gris del aprendiz
 
 ## Secuencia 8 — Maestro de Trucos
@@ -28,8 +28,8 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Aceite esencial de carpe
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Elemental de lava (Acto 1), Armadura animada (Acto 1)
-- **Cambios corporales**: Espiritualidad +5, Distancia de salto ×1.5, Ventaja en pruebas de Juego de manos, Competencia en Juego de manos, Ventaja en pruebas de Interpretación
-- **Habilidades obtenidas**: Truco, Truco: intercambiar posiciones, Truco: deslumbrar
+- **Cambios corporales**: Espiritualidad +5, Ventaja en pruebas de Juego de manos, Competencia en Juego de manos, Ventaja en pruebas de Interpretación
+- **Habilidades obtenidas**: Truco, Truco: intercambiar posiciones
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Brazalete del viajero, Moneda de dos caras, Guantes chispeantes
 
 ## Secuencia 7 — Astrólogo
@@ -39,8 +39,8 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Esencia de Astrólogo
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Guerrero veterano Ma'athal (Acto 2), Asaltante veterano Nimba'as (Acto 2)
-- **Cambios corporales**: Espiritualidad +6, Pruebas de Conocimiento arcano +4, Iniciativa +1, Competencia en Perspicacia
-- **Habilidades obtenidas**: Horóscopo, Perturbación, Protección estelar
+- **Cambios corporales**: Espiritualidad +6, Inteligencia +1, Pruebas de Conocimiento arcano +4, Iniciativa +1, Competencia en Perspicacia
+- **Habilidades obtenidas**: Horóscopo, Perturbación
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Carta astral plegada, Capa estrellada, Anillo de fragmento de meteorito
 
 ## Secuencia 6 — Escriba
@@ -50,8 +50,8 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Esencia de Escriba
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Farlin (Acto 3), Puño Starrlet (Acto 3)
-- **Cambios corporales**: Espiritualidad +6, Ventaja en pruebas de Historia, Velocidad de movimiento +1.5 m, Competencia en Historia, Pruebas de Investigación +2
-- **Habilidades obtenidas**: Registro, Observación, Custodia de glifos, Glifo de sellado
+- **Cambios corporales**: Espiritualidad +6, Inteligencia +1, Ventaja en pruebas de Historia, Velocidad de movimiento +1.5 m, Competencia en Historia, Pruebas de Investigación +2
+- **Habilidades obtenidas**: Registro
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Pluma del escriba, Monóculo de observación, Abrigo grabado con glifos
 
 ## Secuencia 5 — Viajero
@@ -61,7 +61,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Esencia de Viajero
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Pikk (Acto 3), Arpista Geraldus (Acto 3)
-- **Cambios corporales**: Espiritualidad +6, Velocidad de movimiento +3 m, Mitad de daño por caída, Capacidad de carga ×1.25, Competencia en Supervivencia, Ventaja en pruebas de Percepción, Debilidad: Desventaja en salvaciones de Constitución
+- **Cambios corporales**: Espiritualidad +6, Acción adicional +1, Velocidad de movimiento +3 m, Mitad de daño por caída, Capacidad de carga ×1.25, Competencia en Supervivencia, Ventaja en pruebas de Percepción, Debilidad: Desventaja en salvaciones de Constitución
 - **Habilidades obtenidas**: Evasión espacial, Viajar, Parpadeo, Mano invisible
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Brújula sin aguja, Botas del extraviado, Guante vacío desparejado
 
@@ -72,8 +72,8 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Esencia de Hechicero de Secretos
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Gish veterano Ghush'ins (Acto 3), Puño de Perdición Frode (Acto 3)
-- **Cambios corporales**: Espiritualidad +6, CD de salvación de conjuros +1, Distancia de salto ×1.5, Competencia en Naturaleza, Pruebas de Conocimiento arcano +2
-- **Habilidades obtenidas**: Barrera de puerta ilusoria, Sello espacial, Corte espacial, Ocultación espacial
+- **Cambios corporales**: Espiritualidad +6, Acciones +1, CD de salvación de conjuros +1, Competencia en Naturaleza, Pruebas de Conocimiento arcano +2
+- **Habilidades obtenidas**: Sello espacial, Grieta del espacio, Ocultación espacial
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Caja de espacio plegado, Espada que desgarra el espacio, Abrigo de bolsillos sin fondo
 
 ## Secuencia 3 — Errante
@@ -83,6 +83,6 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Pus de piel errante
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Arno Carnada (Acto 3), Guantelete negro Borri Paver (Acto 3)
-- **Cambios corporales**: Espiritualidad +7, Velocidad de movimiento +3 m, Inmune a Apresado, Debilidad: Clase de Armadura -1
-- **Habilidades obtenidas**: Vagar astral, Puerta estelar, Senda del Errante
+- **Cambios corporales**: Espiritualidad +7, Velocidad de movimiento +3 m, Inmune a Apresado, Desaparecen todas las debilidades de las Secuencias de este camino
+- **Habilidades obtenidas**: Vagar astral, Puerta estelar
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Llave de la Puerta Estelar, Capa de polvo de estrellas, Anillo orbitante

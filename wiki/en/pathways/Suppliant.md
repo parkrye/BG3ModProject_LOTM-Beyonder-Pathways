@@ -17,8 +17,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Red Wine
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Warrior (Act 1), Goblin Devout (Act 1)
-- **Body changes**: Maximum Hit Points +2, Spirituality +5, Advantage on Religion checks, Resistance to Necrotic damage, Religion Proficiency, Religion checks +2, Weakness: Disadvantage on Wisdom Saving Throws (Whispers)
-- **Abilities gained**: Offering and Revelation, Make Offering, Glimpse of Horror, Plea, Thorn of Whispers
+- **Body changes**: Maximum Hit Points +2, Spirituality +5, Advantage on Religion checks, Resistance to Necrotic damage, Religion Proficiency, Religion checks +2, Weakness: Disadvantage on Wisdom saves
+- **Abilities gained**: Offering and Revelation, Whisper-Tamed Ears, Make Offering, Secret Knowledge Plea
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sealed Petition, Offering Knife, Prayer Blindfold
 
 ## Sequence 8 — Listener
@@ -29,7 +29,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Mask of Vengeance (Act 1), Ancient Mud Mephit (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +4, Advantage on Perception checks, Perception Proficiency, Advantage on Insight checks
-- **Abilities gained**: Maddening Learning, Whispers of Madness, Listen
+- **Abilities gained**: Secret Whispers, Whispers of Madness
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Brass Ear Trumpet, Scribbled Scripture Fragment, Tongueless Bell Ring
 
 ## Sequence 7 — Shadow Ascetic
@@ -40,7 +40,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Cursed Kuo-Toa Chief (Act 2), Justiciar Soulhunter (Act 2)
 - **Body changes**: Maximum Hit Points +3, Spirituality +5, Advantage on Stealth Checks, Darkvision 12m, Stealth Proficiency, Stealth checks +2
-- **Abilities gained**: Shadow Concealment, Shadow Glide, Shadow Stab
+- **Abilities gained**: Shadow Concealment, Shadow Glide
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Blood Flower, Shadow-Woven Cloak, Shadow Hilt
 
 ## Sequence 6 — Rose Bishop
@@ -50,8 +50,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Immortal Flesh Fungus Symbiotic Vine
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Disciple Z'rell (Executioner) (Act 2), Fidelian Lamona (Act 3), Fist Taraji (Act 3)
-- **Body changes**: Maximum Hit Points +4, Spirituality +5, Advantage on Persuasion checks, Spell save DC +1, Medicine Proficiency, Persuasion checks +2
-- **Abilities gained**: Flesh Burst, Flesh Regrowth, Flesh Hide
+- **Body changes**: Maximum Hit Points +4, Spirituality +5, Bonus Action +1, Charisma +1, Flesh Disguise (disguise + temporary HP), Spell Save DC +1, Medicine Proficiency, Advantage on Persuasion checks
+- **Abilities gained**: Flesh Substitute, Flesh Regrowth, Flesh Hide
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Flesh Rose Brooch, Inner Thorn Gloves, Patched Skin Robe
 
 ## Sequence 5 — Shepherd
@@ -61,8 +61,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Herd Keeper's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Vengeful Cambion (Act 3), Steel Watcher (Act 3)
-- **Body changes**: Maximum Hit Points +4, Spirituality +5, Resistant to Poison Damage, Animal Handling Proficiency, Advantage on Intimidation checks
-- **Abilities gained**: Soul Herding, Release Souls, Soul Power, Devour
+- **Body changes**: Maximum Hit Points +4, Spirituality +5, Resistant to Poison Damage, Persuasion checks +2, Animal Handling Proficiency, Advantage on Intimidation checks
+- **Abilities gained**: Soul Herding, Soul Substitute, Soul Burn, Devour
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Shepherd's Crook, Lost Sheep Bell, Torn Mouth Mask
 
 ## Sequence 4 — Black Knight
@@ -72,8 +72,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Shadow Knight's Black Liquid
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Vengeful Cambion (Act 3), Fist of Bane Volgu Drak (Act 3)
-- **Body changes**: Maximum Hit Points +5, Spirituality +5, Armour Class +1, Strength +1, Athletics Proficiency, Intimidation checks +2
-- **Abilities gained**: Black Knight's Oath, Black Knight's Cleave, Shadow Cage, Carpet of Flesh and Blood
+- **Body changes**: Maximum Hit Points +5, Spirituality +5, Actions +1, Armour Class +1, Strength +1, Athletics Proficiency, Intimidation checks +2
+- **Abilities gained**: Black Knight's Oath, Shadow Cage, Veil of Flesh and Blood
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Oath-Inscribed Longsword, Cage Lantern, Blood-Clotted Plate
 
 ## Sequence 3 — Trinity Templar
@@ -83,6 +83,6 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Herd Sovereign's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Godey (Act 3), Black Gauntlet Mohlen (Act 3)
-- **Body changes**: Maximum Hit Points +6, Spirituality +6, Armour Class +1, Immune to Frightened
-- **Abilities gained**: Shadow Swap, Trinity Herding, Trinity Cleave
+- **Body changes**: Maximum Hit Points +6, Spirituality +6, Armour Class +1, Immune to Frightened, All weaknesses of this pathway's Sequences removed
+- **Abilities gained**: Shadow Swap, Trinitization
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Triune Reliquary, Forked Scimitar, Shadow Stand-In Cloak

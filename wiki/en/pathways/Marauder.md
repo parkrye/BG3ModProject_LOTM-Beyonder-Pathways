@@ -18,7 +18,7 @@ Group: Seer · Apprentice · Marauder
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Torturer Spike (Act 1), Barton (Act 1), Garias (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +5, Advantage on Sleight of Hand checks, Initiative +1, Sleight of Hand Proficiency, Sleight of Hand checks +2, Weakness: Carrying capacity ×0.9
-- **Abilities gained**: Marauder's Eyes and Hands, Plunder, Knifework, Fleet Feet
+- **Abilities gained**: Marauder's Eyes and Hands, Plunder
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Pickpocket Gloves, Soundless Shoes, Ring of Unknown Owner
 
 ## Sequence 8 — Swindler
@@ -28,8 +28,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Another's Tears
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Buthir (Act 1), Fezzerk (Act 1)
-- **Body changes**: Maximum Hit Points +2, Spirituality +4, Advantage on Deception checks, Deception Proficiency, Deception checks +2
-- **Abilities gained**: Mislead Thoughts, Swindle, Quick Hands
+- **Body changes**: Maximum Hit Points +2, Spirituality +4, Dexterity +1, Advantage on Deception checks, Deception Proficiency, Deception checks +2
+- **Abilities gained**: Mislead Thoughts
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Severed Finger, Loaded Dice, Silver Tongue Pendant
 
 ## Sequence 7 — Cryptologist
@@ -39,8 +39,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Sphinx's Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Shadow-Cursed Dwarf (Act 2), Shadow-Cursed Human (Act 2)
-- **Body changes**: Maximum Hit Points +3, Spirituality +5, Advantage on Investigation checks, Advantage on Stealth Checks, Investigation proficiency, Investigation checks +2
-- **Abilities gained**: Decryption, Phantom Double, Phantom Pain, Illusory Concealment
+- **Body changes**: Maximum Hit Points +3, Spirituality +5, Bonus Action +1, Advantage on Investigation checks, Advantage on Stealth Checks, Investigation proficiency, Investigation checks +2
+- **Abilities gained**: Decryption, Phantom Double, Flaw Decoding, Illusory Concealment
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Cipher Spectacles, Split Mirror Shard, Fog Cloak
 
 ## Sequence 6 — Prometheus
@@ -61,8 +61,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Dream-Eating Rat's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Olfaith Olumssdottir (Act 3), Hellfire Watcher (Act 3)
-- **Body changes**: Maximum Hit Points +4, Spirituality +5, Advantage on Intelligence saves, Insight Proficiency, Stealth checks +2
-- **Abilities gained**: Steal Thoughts, Dream Implant, Oblivion
+- **Body changes**: Maximum Hit Points +4, Spirituality +5, Intelligence +1, Advantage on Intelligence saves, Insight Proficiency, Stealth checks +2
+- **Abilities gained**: Pain Plunder, Steal Thoughts, Dream Implant, Pain Shift
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Dream Net Circlet, Thought Jar, Veil of Oblivion
 
 ## Sequence 4 — Parasite
@@ -72,8 +72,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Puppet Evil Insect's Secretion
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Vengeful Cambion (Act 3), Fist Healer Pagnola (Act 3)
-- **Body changes**: Maximum Hit Points +5, Spirituality +5, Critical Hit range +1, Initiative +2, Persuasion Proficiency, Stealth checks +2
-- **Abilities gained**: Body Theft, Parasitize, Vitality Plunder
+- **Body changes**: Maximum Hit Points +5, Spirituality +5, Actions +1, Critical Hit range +1, Initiative +2, Persuasion Proficiency, Stealth checks +2
+- **Abilities gained**: Body Theft, Parasitize, Parasitize Foe
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Leech Ring, Borrowed Face Mask, Spine-Breathing Leathers
 
 ## Sequence 3 — Mentor of Deceit
@@ -83,6 +83,6 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Blasphemous Priest's Mycelium Shroud
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Phase (Act 3), Unholy Assassin Rycke (Act 3)
-- **Body changes**: Maximum Hit Points +6, Spirituality +6, Advantage on Wisdom saves, Spell save DC +1
+- **Body changes**: Maximum Hit Points +6, Spirituality +6, Advantage on Wisdom saves, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Deceive Laws, Grand Deception, Misjudgement
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: False Crown, Tilted Scales, Backbiting Scimitar

@@ -17,8 +17,8 @@ Group: Mystery Pryer · Savant
 - **Supplementary ingredient**: Nightmare Evil Eye's Pus
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Booyahg (Act 1), Magma Mephit (Act 1)
-- **Body changes**: Spirituality +6, Advantage on Arcana checks, Advantage on Insight checks, Arcana Proficiency, Advantage on Investigation checks, Weakness: Disadvantage on Wisdom Saving Throws
-- **Abilities gained**: Call of Knowledge, Pry into Mysteries, Spiritual Perception, Minor Hex, Mystic Arrow
+- **Body changes**: Spirituality +6, Advantage on Arcana checks, Advantage on Insight checks, Arcana Proficiency, Advantage on Investigation checks, Weakness: Disadvantage on Wisdom saves
+- **Abilities gained**: Call of Knowledge, Arcane Learning, Pry into Mysteries
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Prying Glass Shard, Spiritual Perception Bell Ring, Ink-Stained Gloves
 
 ## Sequence 8 — Melee Scholar
@@ -28,8 +28,8 @@ Group: Mystery Pryer · Savant
 - **Supplementary ingredient**: Four-Eyed Green Turtle's Shell Powder
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Magma Mephit (Act 1), Animated Armour (Act 1)
-- **Body changes**: Spirituality +5, Advantage on Athletics checks, Athletics Proficiency, Athletics checks +2
-- **Abilities gained**: Scholar's Strike, Vital Spot Knowledge, Fighting Stance
+- **Body changes**: Spirituality +5, Bonus Action +1, Intelligence +1, Advantage on Athletics checks, Athletics Proficiency, Athletics checks +2
+- **Abilities gained**: Body Lore
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Vitals Diagram Wristband, Scholar's Stride Boots, Worn Combat Manual
 
 ## Sequence 7 — Warlock
@@ -39,8 +39,8 @@ Group: Mystery Pryer · Savant
 - **Supplementary ingredient**: Deer-Headed Therianthrope's Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Mind Flayer (Act 2), Mind Flayer (Act 2)
-- **Body changes**: Spirituality +6, Spell save DC +1, Religion Proficiency, Arcana checks +2
-- **Abilities gained**: Hexcraft, Hexcraft: Wither, Hexcraft: Dread
+- **Body changes**: Spirituality +6, Spell Save DC +1, Advantage on Intelligence saves, Religion Proficiency, Arcana checks +2
+- **Abilities gained**: Hexcraft
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sage's Brow, Straw Hex Doll, Black Headband
 
 ## Sequence 6 — Scrolls Professor
@@ -51,7 +51,7 @@ Group: Mystery Pryer · Savant
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Ludd (Act 3), Thunderstorm Sue (Act 3)
 - **Body changes**: Spirituality +6, Intelligence +1, Advantage on History checks, History Proficiency, Arcana checks +2
-- **Abilities gained**: Write Scroll, Scroll: Freeze, Scroll: Paralysis
+- **Abilities gained**: Write Scroll, Hexcraft, Burn Scroll
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Frost Scroll Case, Scribe's Gloves, Professor's Worn Gown
 
 ## Sequence 5 — Constellations Master
@@ -61,8 +61,8 @@ Group: Mystery Pryer · Savant
 - **Supplementary ingredient**: Star Patterned Monster's Pus
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Water Elemental (Act 3), Tomboldt the Pallid (Act 3)
-- **Body changes**: Spirituality +6, Spell save DC +1, Darkvision 12m, Insight Proficiency, Advantage on Perception checks, Weakness: Disadvantage on Charisma saves
-- **Abilities gained**: Constellations, Starfall, Starlight Cage
+- **Body changes**: Spirituality +6, Spell Save DC +1, Darkvision 12m, Insight Proficiency, Advantage on Perception checks, Weakness: Disadvantage on Charisma saves
+- **Abilities gained**: Constellations, Starfall, Starlight Cage, Hexcraft
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Constellation Astrolabe, Fallen Star Mace, Constellation Cloak
 
 ## Sequence 4 — Mysticologist
@@ -72,8 +72,8 @@ Group: Mystery Pryer · Savant
 - **Supplementary ingredient**: Arcane Spirit's Tears
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Lorroakan (Arrogant Wizard) (Act 3), Fist of Bane Aminah (Act 3), Fist Broko (Act 3), Fist Healer Duranga (Act 3)
-- **Body changes**: Spirituality +6, Advantage on Intelligence saves, Perception Proficiency, Investigation checks +2
-- **Abilities gained**: Unravel Mysteries, Mystical Re-enactment, Pryer's Eye
+- **Body changes**: Spirituality +6, Actions +1, Advantage on Intelligence saves, Perception Proficiency, Investigation checks +2
+- **Abilities gained**: Unravel Mysteries, Mystical Re-enactment, Hexcraft
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Unraveling Awl Ring, Shared Eye, Mysticologist's Hood
 
 ## Sequence 3 — Clairvoyant
@@ -83,6 +83,6 @@ Group: Mystery Pryer · Savant
 - **Supplementary ingredient**: Clairvoyant's Essence
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Air Myrmidon (Act 3), Steel Watcher Titan (Act 3)
-- **Body changes**: Spirituality +7, Spell save DC +1, Weakness: Disadvantage on Constitution saves
+- **Body changes**: Spirituality +7, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Prophesied Fate, Clairvoyance, Starlight Storm
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sundial of Fate, Clairvoyant Crystal Crown, Star Cluster Ring

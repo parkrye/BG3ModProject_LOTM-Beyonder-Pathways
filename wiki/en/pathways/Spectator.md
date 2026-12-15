@@ -17,8 +17,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Autumn Crocus Essence
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Salazon (Act 1), Haseid (Act 1)
-- **Body changes**: Spirituality +6, Advantage on Insight checks, Advantage on Perception checks, Insight Proficiency, Perception checks +2, Weakness: Disadvantage on Strength Saving Throws
-- **Abilities gained**: Observe, Read Expression, Spectate, Mind Stab
+- **Body changes**: Spirituality +6, Advantage on Insight checks, Advantage on Perception checks, Persuasion checks +2, Deception checks +2, Intimidation checks +2, Insight Proficiency, Perception checks +2, Weakness: Disadvantage on Strength saves
+- **Abilities gained**: Spectator's Eye, Observe
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Opera Glasses, Torn Theatre Ticket, Grey Audience Gloves
 
 ## Sequence 8 — Telepathist
@@ -28,8 +28,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Chestnut Spore
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Magma Mephit (Act 1), Magma Mephit (Act 1)
-- **Body changes**: Spirituality +5, Advantage on Wisdom saves, Investigation proficiency, Insight checks +2
-- **Abilities gained**: Thought Reading, Prediction, Stir Thoughts, Emotional Attunement
+- **Body changes**: Spirituality +5, Wisdom +1, Advantage on Wisdom saves, Investigation proficiency, Insight checks +2
+- **Abilities gained**: Thought Reading, Prediction, Stir Thoughts
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Inner Voice Conch, Mirror Pupil Ring, Thought-Stirring Silver Bell
 
 ## Sequence 7 — Psychiatrist
@@ -50,7 +50,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Adolescent Mind Dragon Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Fidelian Gydd (Act 3), Fist Rockbothem (Act 3)
-- **Body changes**: Spirituality +6, Spell save DC +1, Persuasion checks +2, Performance Proficiency, Advantage on Deception checks
+- **Body changes**: Spirituality +6, Bonus Action +1, Spell Save DC +1, Persuasion checks +2, Performance Proficiency, Advantage on Deception checks
 - **Abilities gained**: Scaled Skin, Hypnosis, Post-Hypnotic Suggestion, Psychological Invisibility
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Stopped Pocket Watch, Veil of Indifference, Half-Asleep Patient Gown
 
@@ -61,8 +61,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Adult Mind Dragon's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Podd (Act 3), Steel Watcher (Act 3)
-- **Body changes**: Spirituality +6, Advantage on Charisma saves, Arcana Proficiency, Advantage on Stealth Checks, Weakness: Disadvantage on Constitution saves
-- **Abilities gained**: Dream Erosion, Dream Invasion, Dream Travel
+- **Body changes**: Spirituality +6, Wisdom +1, Advantage on Charisma saves, Arcana Proficiency, Advantage on Stealth Checks, Weakness: Disadvantage on Constitution saves
+- **Abilities gained**: Dream Travel, Dream Erosion, Dream Invasion
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Dreampath Lantern, Nightmare Thorn, Dream Silk Cloak
 
 ## Sequence 4 — Manipulator
@@ -72,8 +72,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Elderly Mind Dragon's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Godfrey Mordels (Act 3), Fist Varone (Act 3)
-- **Body changes**: Spirituality +6, Spell save DC +1, Initiative +2, Persuasion Proficiency, Advantage on Intimidation checks
-- **Abilities gained**: Consciousness Control, Psychic Storm, Mind Plague, Virtual Persona, Mythical Form
+- **Body changes**: Spirituality +6, Actions +1, Spell Save DC +1, Initiative +2, Persuasion Proficiency, Advantage on Intimidation checks
+- **Abilities gained**: Psychic Storm, Mythical Form, Consciousness Control, Virtual Persona, Dragon's Breath
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Consciousness Thread Gloves, Mind Plague Mask, Blank Face Ring
 
 ## Sequence 3 — Dream Weaver
@@ -83,6 +83,6 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Treant King Sap
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: The Emperor (Ruler of Minds) (Act 3), Iron Consul Nuff (Act 3), Iron Consul Malik the Cruel (Act 3), Fist Wizard Hartlebury (Act 3)
-- **Body changes**: Spirituality +7, Immune to Charmed, Weakness: Disadvantage on Athletics checks
-- **Abilities gained**: Woven Dream, Manifestation of Faith, Personality Split
+- **Body changes**: Spirituality +7, Immune to Charmed, All weaknesses of this pathway's Sequences removed
+- **Abilities gained**: Virtual Persona: Stand-in, A Fleeting Dream, Woven Dream, Woven Dream: Weave Onward, Personality Split
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Dream Loom Shuttle, Split Mirror Ring, Crown of Belief

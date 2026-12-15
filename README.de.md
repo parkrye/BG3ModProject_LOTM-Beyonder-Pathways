@@ -12,7 +12,7 @@ Bringt die 22 Beyonder-Pfade aus *Lord of the Mysteries* nach Baldur's Gate 3. J
 
 - Tränke: Rezeptur + Hauptzutat (oder Beyonder-Charakteristik) + Nebenzutat → im Alchemie-Fenster brauen → trinken
 - Aufstieg: den aktuellen Trank verdauen (lange Rasten, Pfadfähigkeiten einsetzen), dann den Trank der nächsten Sequenz trinken
-- Spiritualität (Ressource für Fähigkeiten), geistige Gesundheit und Wahnsinn, körperliche Veränderungen je Pfad, Bücher in der ganzen Welt (die Regeln werden in der Welt erklärt)
+- Spiritualität (Ressource für Fähigkeiten), Wahnsinn, körperliche Veränderungen je Pfad, Bücher in der ganzen Welt (die Regeln werden in der Welt erklärt)
 - Beyonder unter den Vanilla-Gegnern: 15 Bosse sind feste Beyonder. In Fraktionsgruppen ist der Anführer (höchste Stufe) immer ein Beyonder, von den übrigen Mitgliedern 10 % (pro Gegner fest). Anführer ab Stufe 17 bis Sequenz 4
 - Sechs Zutatenläden: Händler am Eingang des Smaragdhains und Alchemist in der Myconidenkolonie (Sequenzen 9–8), Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht" und Araj in den Türmen des Mondaufgangs (7–6), Danthelons Tanzende Axt und Zaubererzubehör (5–3) verkaufen Haupt- und Nebenzutaten (keine Rezepturen)
 - Besiegte Beyonder hinterlassen ihre Beyonder-Charakteristik; wirke Mit Toten sprechen auf die Leiche, um die Rezeptur dieser Sequenz zu erfahren
@@ -28,20 +28,20 @@ Namen von Pfaden und Sequenzen, Trankzutaten, versiegelte Artefakte und Buchtext
 
 | Art | Name | Grund |
 |---|---|---|
-| Erforderlich | [BG3 Script Extender](https://github.com/Norbyte/bg3se) v20+ | Kernregeln: Trankwirkungen (Fähigkeiten verleihen), Wahnsinn, Fähigkeiten mit TP oder geistiger Gesundheit bezahlen |
+| Erforderlich | [BG3 Script Extender](https://github.com/Norbyte/bg3se) v20+ | Kernregeln: Trankwirkungen (Fähigkeiten verleihen), Wahnsinn, Fähigkeiten mit TP bezahlen |
 | Erforderlich | [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) (für Patch 8 eine unterstützende Version oder ein Fork) | Mod-Symbole wie die Hintergrundsymbole bei der Charaktererstellung. Ohne sie bleiben sie leer |
 | Kompatibel (optional) | UnlockLevelCurve - Level 13-20 | Erreicht die empfohlenen Stufen (14/17/20) der hohen Sequenzen (5/4/3) |
 
-- UnlockLevelCurve ist keine Abhängigkeit. Ohne die Mod kann jede Sequenz getrunken werden, aber unter der empfohlenen Stufe steigt das Risiko des Kontrollverlusts. Ladereihenfolge zusammen: UnlockLevelCurve → diese Mod.
+- UnlockLevelCurve ist keine Abhängigkeit. Ohne die Mod kann jede Sequenz getrunken werden, und unter der empfohlenen Stufe gibt es keine Strafe. Ladereihenfolge zusammen: UnlockLevelCurve → diese Mod.
 
 ### Ohne Script Extender
 Das Spiel startet, aber der Großteil der Mod funktioniert nicht.
 - Ein Trank verleiht keine Fähigkeiten (man wird kein Beyonder)
 - Die Untermenüs der Hintergründe (Glaubensbekenntnis, Erwachen, Beitritt zu einer Versammlung usw.) erscheinen nicht
-- Bei zu wenig Spiritualität kann nicht mit TP oder geistiger Gesundheit bezahlt werden — die Kosten werden nur angezeigt und abgezogen, ohne genug kann nicht gewirkt werden
+- Bei zu wenig Spiritualität kann nicht mit TP bezahlt werden — die Kosten werden nur angezeigt und abgezogen, ohne genug kann nicht gewirkt werden
 - Beschwörungen belegen keine Spiritualität
 - Die Kiste der Mystischen Werkstatt läuft nicht (keine Herstellung)
-- Langfristiger Wahnsinn fügt nur eine feste Stufe hinzu; keine Verschlimmerung, kein dauerhafter Wahnsinn
+- Kein Wahnsinn
 - Bücher erscheinen nicht in der Welt (nur bei Händlern)
 - Vanilla-Gegner werden keine Beyonder, und Mit Toten sprechen verrät keine Rezepturen
 

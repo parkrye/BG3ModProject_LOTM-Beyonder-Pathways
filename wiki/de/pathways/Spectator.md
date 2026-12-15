@@ -17,8 +17,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Herbstzeitlosen-Essenz
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Salazon (Akt 1), Haseid (Akt 1)
-- **Körperliche Veränderungen**: Spiritualität +6, Vorteil bei Würfen auf Motiv erkennen, Vorteil bei Würfen auf Wahrnehmung, Geübt: Motiv erkennen, Würfe auf Wahrnehmung +2, Schwäche: Nachteil bei Rettungswürfen auf Stärke
-- **Erhaltene Fähigkeiten**: Beobachten, Mimik lesen, Zuschauen, Geistesstich
+- **Körperliche Veränderungen**: Spiritualität +6, Vorteil bei Würfen auf Motiv erkennen, Vorteil bei Würfen auf Wahrnehmung, Würfe auf Überzeugen +2, Würfe auf Täuschen +2, Würfe auf Einschüchtern +2, Geübt: Motiv erkennen, Würfe auf Wahrnehmung +2, Schwäche: Nachteil bei Rettungswürfen auf Stärke
+- **Erhaltene Fähigkeiten**: Auge des Zuschauers, Beobachten
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Opernglas, Zerrissene Theaterkarte, Graue Zuschauerhandschuhe
 
 ## Sequenz 8 — Telepath
@@ -28,8 +28,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Kastaniensporen
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Magma-Mephit (Akt 1), Magma-Mephit (Akt 1)
-- **Körperliche Veränderungen**: Spiritualität +5, Vorteil bei Rettungswürfen auf Weisheit, Übung in Nachforschungen, Würfe auf Motiv erkennen +2
-- **Erhaltene Fähigkeiten**: Gedankenlesen, Vorhersage, Gedanken anregen, Emotionale Einstimmung
+- **Körperliche Veränderungen**: Spiritualität +5, Weisheit +1, Vorteil bei Rettungswürfen auf Weisheit, Übung in Nachforschungen, Würfe auf Motiv erkennen +2
+- **Erhaltene Fähigkeiten**: Gedankenlesen, Vorhersage, Gedanken anregen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Muschel der inneren Stimme, Spiegelpupillen-Ring, Gedankenweckende Silberglocke
 
 ## Sequenz 7 — Psychiater
@@ -50,7 +50,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Blut eines jugendlichen Geistesdrachen
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Fidelian Gydd (Akt 3), Faust Rockbothem (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +6, Zauberrettungs-SG +1, Würfe auf Überzeugen +2, Geübt: Auftreten, Vorteil bei Würfen auf Täuschen
+- **Körperliche Veränderungen**: Spiritualität +6, Bonusaktion +1, Zauberrettungs-SG +1, Würfe auf Überzeugen +2, Geübt: Auftreten, Vorteil bei Würfen auf Täuschen
 - **Erhaltene Fähigkeiten**: Schuppenhaut, Hypnose, Posthypnotische Suggestion, Psychologische Unsichtbarkeit
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Stehengebliebene Taschenuhr, Schleier der Gleichgültigkeit, Halbschlafender Patientenkittel
 
@@ -61,8 +61,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Blut eines ausgewachsenen Geistesdrachen
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Podd (Akt 3), Stahlwächter (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +6, Vorteil bei Rettungswürfen auf Charisma, Geübt: Arkane Kunde, Vorteil bei Würfen auf Heimlichkeit, Schwäche: Nachteil bei Rettungswürfen auf Konstitution
-- **Erhaltene Fähigkeiten**: Traumerosion, Traumeindringen, Traumreise
+- **Körperliche Veränderungen**: Spiritualität +6, Weisheit +1, Vorteil bei Rettungswürfen auf Charisma, Geübt: Arkane Kunde, Vorteil bei Würfen auf Heimlichkeit, Schwäche: Nachteil bei Rettungswürfen auf Konstitution
+- **Erhaltene Fähigkeiten**: Traumreise, Traumerosion, Traumeindringen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumpfad-Laterne, Albtraumdorn, Traumseiden-Umhang
 
 ## Sequenz 4 — Manipulator
@@ -72,8 +72,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Blut eines greisen Geistesdrachen
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Godfrey Mordels (Akt 3), Faust Varone (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +6, Zauberrettungs-SG +1, Initiative +2, Geübt: Überzeugen, Vorteil bei Würfen auf Einschüchtern
-- **Erhaltene Fähigkeiten**: Bewusstseinskontrolle, Psychischer Sturm, Geistesseuche, Virtuelle Persona, Mythische Gestalt
+- **Körperliche Veränderungen**: Spiritualität +6, Aktionen +1, Zauberrettungs-SG +1, Initiative +2, Geübt: Überzeugen, Vorteil bei Würfen auf Einschüchtern
+- **Erhaltene Fähigkeiten**: Psychischer Sturm, Mythische Gestalt, Bewusstseinskontrolle, Virtuelle Persona, Drachenodem
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Handschuhe der Bewusstseinsfäden, Geistesseuchen-Maske, Ring des leeren Gesichts
 
 ## Sequenz 3 — Traumweber
@@ -83,6 +83,6 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Saft des Baumhirtenkönigs
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Der Imperator (Herrscher des Geistes) (Akt 3), Eiserner Konsul Nuff (Akt 3), Eiserner Konsul Malik der Grausame (Akt 3), Faust-Magier Hartlebury (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +7, Immun gegen Bezaubert, Schwäche: Nachteil bei Würfen auf Athletisch
-- **Erhaltene Fähigkeiten**: Gewobener Traum, Manifestation des Glaubens, Persönlichkeitsspaltung
+- **Körperliche Veränderungen**: Spiritualität +7, Immun gegen Bezaubert, Alle Schwächen der Sequenzen dieses Pfades verschwinden
+- **Erhaltene Fähigkeiten**: Virtuelle Persona: Doppelgänger, Flüchtiger Traum, Gewobener Traum, Gewobener Traum: Weiterweben, Persönlichkeitsspaltung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumwebstuhl-Schiffchen, Ring des gespaltenen Spiegels, Krone des Glaubens

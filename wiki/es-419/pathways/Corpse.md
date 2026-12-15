@@ -18,7 +18,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Araña de fase (Acto 1), Araña de fase (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Resistencia al daño Necrótico, Ventaja en pruebas de Medicina, Competencia en Medicina, Ventaja en pruebas de Religión, Debilidad: Desventaja en pruebas de Persuasión
-- **Habilidades obtenidas**: Aura de cadáver, Cadáveres y almas, Guadaña de la Muerte, Recolección de cadáveres, Cuerpo cadavérico, Frío sepulcral
+- **Habilidades obtenidas**: Aura de cadáver, Cadáveres y almas, Frío sepulcral, Recolección de cadáveres
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Guantes con hedor a cadáver, Moneda helada de tumba, Aguja de hueso
 
 ## Secuencia 8 — Sepulturero
@@ -29,7 +29,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Matriarca araña de fase (Acto 1), Cazador gnoll (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Resistente al daño de frío, Capacidad de carga ×1.25, Competencia en Religión, Ventaja en pruebas de Perspicacia
-- **Habilidades obtenidas**: Ojo de la Muerte, Comunión espiritual, Sepultura, Ayuda espiritual
+- **Habilidades obtenidas**: Ojo de la Muerte, Sepultura, Guadaña de la Muerte, Comunión espiritual
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Clavo de ataúd manchado de tierra, Fragmento de epitafio desgastado, Campanilla del doliente
 
 ## Secuencia 7 — Médium Espiritual
@@ -40,7 +40,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Destructor apóstata (Acto 2), Carne (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Pruebas de Religión +4, Visión en la oscuridad 12 m, Competencia en Perspicacia
-- **Habilidades obtenidas**: Flecha de alma, Maldición del espíritu vengativo, Llamar al espíritu vengativo, Informante espectral
+- **Habilidades obtenidas**: Informante espectral, Espíritu vengativo adherido, Maldición del espíritu vengativo, Llamar al espíritu vengativo
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Máscara del crepúsculo, Velo de sesión espiritista, Muñeco del rencor
 
 ## Secuencia 6 — Mentor de los Muertos
@@ -50,7 +50,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Ingrediente auxiliar**: Fluido de descomposición de los muertos
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Chambelán del palacio de Cazador (Acto 3), Balthazar (nigromante) (Acto 2), Calavera de Bhaal Unna (Acto 3), Puño "Tirofijo" Mibbs (Acto 3), Puño Ernestus (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Ventaja en salvaciones de Sabiduría, Competencia en Conocimiento arcano, Ventaja en pruebas de Intimidación
+- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Sabiduría +1, Ventaja en salvaciones de Sabiduría, Competencia en Conocimiento arcano, Ventaja en pruebas de Intimidación
 - **Habilidades obtenidas**: Alzar a los muertos, Invocar cadáver, Palabras de los muertos
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Farol guía de almas, Lengua de los muertos, Guja del pastor de muertos
 
@@ -61,8 +61,8 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Ingrediente auxiliar**: Carne podrida de un errante del Inframundo
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Mystic Carrion (Nigromante) (Acto 3), Ketheric Thorm (Elegido de Myrkul) (Acto 2), Avery Sonshal (Acto 3), Arpista Blaird (Acto 3), Puño Aguta (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +5, Inmune a Asustado, CD de salvación de conjuros +1, Competencia en Percepción, Ventaja en pruebas de Percepción
-- **Habilidades obtenidas**: Puerta del Inframundo, Abrir el Inframundo, Destierro al Inframundo, Enredaderas del Inframundo, Retirar a los muertos
+- **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +5, Acción adicional +1, Inmune a Asustado, CD de salvación de conjuros +1, Competencia en Percepción, Ventaja en pruebas de Percepción
+- **Habilidades obtenidas**: Puerta del Inframundo, Abrir el Inframundo, Enredaderas del Inframundo, Retirar a los muertos, Ejército de muertos vivientes
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Llave de la Puerta del Inframundo, Brazalete de enredadera del Inframundo, Placas de cerrojo
 
 ## Secuencia 4 — Imperecedero
@@ -72,8 +72,8 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Ingrediente auxiliar**: Fluido corporal de la serpiente emplumada en descomposición
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Apóstol de Myrkul (Acto 2), Zombi (Acto 3), Puño Sanador Syllving (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +8, Espiritualidad +5, Resistente al daño de veneno, Inmune a Envenenado, Competencia en Historia, Pruebas de Intimidación +2
-- **Habilidades obtenidas**: Imperecedero, Forma espiritual, Toque de la muerte, Viaje por el Mundo Espiritual
+- **Cambios corporales**: Puntos de golpe máximos +8, Espiritualidad +5, Acciones +1, Resistente al daño de veneno, Inmune a Envenenado, Competencia en Historia, Pruebas de Intimidación +2
+- **Habilidades obtenidas**: Imperecedero, Toque de la muerte, Forma espiritual, Viaje por el Mundo Espiritual
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corazón detenido, Anillo del segador, Sudario del cuerpo espiritual
 
 ## Secuencia 3 — Barquero
@@ -83,6 +83,6 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Ingrediente auxiliar**: Esencia de Barquero
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Reklan (Acto 3), Lo que Guarda (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +9, Espiritualidad +6, CD de salvación de conjuros +1
+- **Cambios corporales**: Puntos de golpe máximos +9, Espiritualidad +6, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Mirada de la muerte, Tormenta crepuscular, Travesía por el Inframundo
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Remo del Río de los Muertos, Farol de barca del crepúsculo, Ojo que vio la muerte

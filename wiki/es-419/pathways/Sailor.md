@@ -17,8 +17,8 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Licor fuerte
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Lur Xanta (Acto 1), Mephit de magma (Acto 1)
-- **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Velocidad de movimiento +1.5 m, Ventaja en pruebas de Atletismo, Capacidad de carga ×1.25, Competencia en Atletismo, Pruebas de Atletismo +2, Debilidad: Desventaja en las tiradas de salvación de Sabiduría (Mal genio)
-- **Habilidades obtenidas**: Equilibrio del Marinero, Piel escamosa, Pie marinero, Puño de marinero, Saloma marinera
+- **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Velocidad de movimiento +1.5 m, Ventaja en pruebas de Atletismo, Capacidad de carga ×1.25, Competencia en Atletismo, Pruebas de Atletismo +2, Debilidad: Desventaja en salvaciones de Sabiduría
+- **Habilidades obtenidas**: Equilibrio a bordo, Piel escamosa, Fuerza de marinero
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Brazalete de cuerda salada, Botas de cubierta mojada, Caracola de saloma
 
 ## Secuencia 8 — Pueblo de la Ira
@@ -29,7 +29,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Mephit de magma (Acto 1), Mephit de magma (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +3, Fuerza +1, Competencia en Intimidación, Ventaja en pruebas de Intimidación
-- **Habilidades obtenidas**: Cólera, Golpe de cólera, Grito de ira
+- **Habilidades obtenidas**: Golpe de cólera, Cólera
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Nudilleras de la cólera, Arete de la tormenta, Cantimplora de agua salada
 
 ## Secuencia 7 — Navegante
@@ -40,7 +40,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Zombi mayor (Acto 2), Duelista reconstituido (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +4, Resistente al daño de relámpago, Resistente al daño de frío, Competencia en Supervivencia, Ventaja en pruebas de Percepción
-- **Habilidades obtenidas**: Armas de agua y viento, Látigo de agua, Viento de cola, Cabalgar la corriente
+- **Habilidades obtenidas**: Armas de agua y viento, Látigo de agua, Viento de cola
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Rugido del dios del trueno, Sextante del navegante, Alfanje de la marea
 
 ## Secuencia 6 — Bendecido por el Viento
@@ -50,8 +50,8 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Licor de alta pureza
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Fideliano Uttermask (Acto 3), Puño Equidna (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +7, Espiritualidad +4, Distancia de salto ×1.5, Resistencia al daño de trueno, Competencia en Acrobacias, Ventaja en pruebas de Acrobacias
-- **Habilidades obtenidas**: Cojín de aire, Cabalgar el viento, Despejar de un soplido, Hoja de viento
+- **Cambios corporales**: Puntos de golpe máximos +7, Espiritualidad +4, Acción adicional +1, Distancia de salto ×1.5, Resistencia al daño de trueno, Competencia en Acrobacias, Ventaja en pruebas de Acrobacias
+- **Habilidades obtenidas**: Cojín de aire, Cabalgar el viento, Hoja de viento, Ráfaga
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Capa de campanillas de viento, Pluma de petrel de tormenta, Chaleco de lona de vela
 
 ## Secuencia 5 — Cantor del Océano
@@ -62,7 +62,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Elemental de agua (Acto 3), Zombi (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +8, Espiritualidad +4, Capacidad de carga ×1.25, Constitución +1, Competencia en Interpretación, Ventaja en pruebas de Persuasión
-- **Habilidades obtenidas**: Llamar al relámpago, Canción del mar, Rugido atronador, Discordia, Canción de presteza
+- **Habilidades obtenidas**: Llamar al relámpago, Rugido atronador, Canción de presteza, Canción del mar
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuerda de arpa del cantor, Baqueta del trueno, Corona de coral
 
 ## Secuencia 4 — Oficiante de la Catástrofe
@@ -72,8 +72,8 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Jugo gástrico de ballena
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Elemental de aire (Acto 3), Manip Nestor (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +10, Espiritualidad +4, CD de salvación de conjuros +1, Competencia en Naturaleza, Pruebas de Intimidación +2
-- **Habilidades obtenidas**: Invocar tormenta, Tornado, Maremoto, Barrera de relámpagos plateados, Calamidad de la tierra
+- **Cambios corporales**: Puntos de golpe máximos +10, Espiritualidad +4, Acciones +1, CD de salvación de conjuros +1, Competencia en Naturaleza, Pruebas de Intimidación +2
+- **Habilidades obtenidas**: Invocar tormenta, Maremoto, Terremoto, Erupción de lava
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Ídolo de la tormenta, Tridente del maremoto, Túnica de vela de naufragio
 
 ## Secuencia 3 — Rey del Mar
@@ -83,6 +83,6 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Colmillo de pitón de las profundidades
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Mirmidón de agua (Acto 3), Guantelete negro Indora Ralston (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +12, Espiritualidad +5, Categoría de peso +1 (más difícil de empujar), Fuerza +1
-- **Habilidades obtenidas**: Huracán, Bosque de relámpagos, Estampido sónico
+- **Cambios corporales**: Puntos de golpe máximos +12, Espiritualidad +5, Categoría de peso +1 (más difícil de empujar), Fuerza +1, Desaparecen todas las debilidades de las Secuencias de este camino
+- **Habilidades obtenidas**: Bosque de relámpagos, Huracán, Estampido sónico
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corona de las mareas, Ancla abisal, Ojo alcanzado por el rayo

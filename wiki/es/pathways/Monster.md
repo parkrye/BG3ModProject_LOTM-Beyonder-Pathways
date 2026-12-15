@@ -17,8 +17,8 @@ Grupo: Monstruo
 - **Ingrediente auxiliar**: Trébol de cuatro hojas común
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Pendenciero Brek (Acto 1), Devoto goblin (Acto 1)
-- **Cambios corporales**: Puntos de golpe máximos +1, Espiritualidad +6, Iniciativa +2, Ventaja en pruebas de Percepción, Competencia en Percepción, Ventaja en pruebas de Perspicacia, Debilidad: Desventaja en las tiradas de salvación de Fuerza
-- **Habilidades obtenidas**: Valor de Destino, Amplitud de la suerte, Atisbar el futuro, Toque de suerte, Gafe, Flecha del infortunio
+- **Cambios corporales**: Puntos de golpe máximos +1, Espiritualidad +10, Iniciativa +5, Ventaja en pruebas de Percepción, Competencia en Percepción, Ventaja en pruebas de Perspicacia, Debilidad: Desventaja en salvaciones de Fuerza
+- **Habilidades obtenidas**: Valor de Destino, Amplitud de la suerte, Sentir presagios, Inspiración anómala
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Brújula agrietada, Guardapelo de cuatro hojas, Anillo de pluma de cuervo
 
 ## Secuencia 8 — Máquina
@@ -28,8 +28,8 @@ Grupo: Monstruo
 - **Ingrediente auxiliar**: Sangre de unicornio joven
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Minotauro (Acto 1), Minotauro (Acto 1)
-- **Cambios corporales**: Puntos de golpe máximos +1, Espiritualidad +5, Clase de Armadura +1, Resistente al daño de relámpago, Competencia en Investigación, Ventaja en pruebas de Conocimiento arcano
-- **Habilidades obtenidas**: Precisión robótica, Cálculo preciso, Cálculo de probabilidades, Golpe preciso
+- **Cambios corporales**: Puntos de golpe máximos +1, Espiritualidad +5, Acciones +1, Clase de Armadura +1, Resistente al daño de relámpago, Competencia en Investigación, Ventaja en pruebas de Conocimiento arcano
+- **Habilidades obtenidas**: Precisión robótica, Cálculo preciso
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Ábaco de latón, Monóculo de engranajes, Reloj de bolsillo de péndulo
 
 ## Secuencia 7 — Afortunado
@@ -39,8 +39,8 @@ Grupo: Monstruo
 - **Ingrediente auxiliar**: Sangre de serpiente de ojos plateados
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Papi (Acto 2), Perrito (Acto 2)
-- **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +6, Todas las tiradas de salvación +1, Competencia en Juego de manos, Ventaja en pruebas de Persuasión
-- **Habilidades obtenidas**: Serendipia, Suerte por adelantado, Golpe de suerte, Moneda del destino
+- **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +6, Carisma +1, Todas las tiradas de salvación +1, Competencia en Juego de manos, Ventaja en pruebas de Persuasión
+- **Habilidades obtenidas**: Serendipia, Suerte por adelantado, Golpe de suerte, Golpe de suerte: consumir destino
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Dados de probabilidad, Moneda de plata de dos caras, Herradura invertida
 
 ## Secuencia 6 — Sacerdote de la Calamidad
@@ -50,8 +50,8 @@ Grupo: Monstruo
 - **Ingrediente auxiliar**: Sangre de toro blanco tuerto
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Funglesby (Acto 3), Puño Lochan (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +6, CD de salvación de conjuros +1, Competencia en Religión, Ventaja en pruebas de Intimidación
-- **Habilidades obtenidas**: Veredicto de calamidad, Tormenta mental, Inducir calamidad
+- **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +6, Acción adicional +1, CD de salvación de conjuros +1, Competencia en Religión, Ventaja en pruebas de Intimidación
+- **Habilidades obtenidas**: Veredicto de calamidad, Inducir calamidad, Tormenta mental
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Campana de la calamidad, Lente de tormenta, Capa de fragmentos de espejo
 
 ## Secuencia 5 — Ganador
@@ -62,7 +62,7 @@ Grupo: Monstruo
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Puño Smithwynn (Acto 3), Vigilante de Acero (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +6, Tiradas de ataque +1, Rango de crítico +1, Competencia en Persuasión, Ventaja en pruebas de Atletismo
-- **Habilidades obtenidas**: Escape por los pelos, Interferencia del Destino, Interferencia del Destino: automática, Declarar la victoria, Compartir suerte, Gracia del Ganador
+- **Habilidades obtenidas**: Escape por los pelos, Distorsión de probabilidad, Distorsión de probabilidad: automática, Compartir suerte
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corona de laurel reluciente, Daga triunfal, Hilo de oro de la fortuna
 
 ## Secuencia 4 — Mago del Infortunio
@@ -72,7 +72,7 @@ Grupo: Monstruo
 - **Ingrediente auxiliar**: Esencia de Mago del Infortunio
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Katelyn Lerskin (Acto 3), Puño Sanador Phanellis (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +6, Todas las tiradas de salvación +1, Competencia en Conocimiento arcano, Ventaja en pruebas de Engaño
+- **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +6, Carisma +1, Todas las tiradas de salvación +1, Competencia en Conocimiento arcano, Ventaja en pruebas de Engaño
 - **Habilidades obtenidas**: Cadena de infortunios, Campo de mal agüero, Transferencia de infortunio
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de clavo de ataúd, Capa del gato negro, Muñeco chivo expiatorio
 
@@ -83,6 +83,6 @@ Grupo: Monstruo
 - **Ingrediente auxiliar**: Esencia de Caminante del Caos
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Puño Ivarus (Acto 3), Vigilante de Acero (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +7, CD de salvación de conjuros +1
-- **Habilidades obtenidas**: Campo del caos, Inversión del destino, Golpe del caos
+- **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +7, CD de salvación de conjuros +1, Interferencia del Destino (Espiritualidad → Destino · sin acción), Desaparecen todas las debilidades de las Secuencias de este camino
+- **Habilidades obtenidas**: Inversión del destino
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Dado cambiante, Reloj de arena invertido, Yelmo caleidoscópico

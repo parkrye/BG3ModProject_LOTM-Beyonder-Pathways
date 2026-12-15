@@ -10,7 +10,7 @@ _**Attention, spoilers** : noms de séquences et ingrédients du roman, et déta
 
 Wiki de référence du mod qui apporte 22 voies Beyonder de *Lord of the Mysteries* dans Baldur's Gate 3. Consultez-le quand vous voulez.
 
-- [Règles](Rules.md): potions, digestion, perte de contrôle, folie
+- [Règles](Rules.md): potions, digestion, folie
 - [Voies et Séquences](Pathways.md): Séquences 9 → 3 de chaque voie : ingrédients, capacités, changements corporels
 - [Ingrédients et boutiques](Ingredients.md): boutiques, ingrédients spéciaux régionaux, obtenir les formules
 - [Ennemis Beyonders](Beyonder-Enemies.md): boss, Beyonders garantis, voies par faction

@@ -12,7 +12,7 @@ Añade a Baldur's Gate 3 los 22 caminos Beyonder de *Lord of the Mysteries*. Cua
 
 - Pociones: fórmula + ingrediente principal (o Característica de Beyonder) + ingrediente auxiliar → prepárala en la pantalla de alquimia → bébela
 - Ascenso: digiere la poción actual (descansos largos, usar habilidades del camino) y luego bebe la poción de la siguiente secuencia
-- Espiritualidad (recurso de habilidades), cordura y locura, cambios corporales de cada camino, libros por todo el mundo (las reglas se explican dentro del mundo)
+- Espiritualidad (recurso de habilidades), locura, cambios corporales de cada camino, libros por todo el mundo (las reglas se explican dentro del mundo)
 - Beyonders entre los enemigos originales: 15 jefes son Beyonders fijos. En los grupos de facción, el líder (el de mayor nivel) siempre es Beyonder y el 10 % del resto también (fijo por enemigo). Los líderes de nivel 17+ llegan hasta la secuencia 4
 - Seis tiendas de ingredientes: el comerciante de la entrada de la Arboleda Esmeralda y el alquimista de la colonia de miconidos (secuencias 9–8), la intendente arpista de la Posada La Última Luz y Araj en las Torres de Alzaluna (7–6), el Hacha Danzante de Danthelon y Artículos de Hechicería (5–3) venden ingredientes principales y auxiliares (las fórmulas no se venden)
 - Los Beyonders derrotados dejan su Característica de Beyonder; lanza Hablar con los muertos sobre el cadáver para aprender la fórmula de esa secuencia
@@ -28,20 +28,20 @@ Los nombres de caminos y secuencias, los ingredientes, los artefactos sellados y
 
 | Tipo | Nombre | Motivo |
 |---|---|---|
-| Obligatorio | [BG3 Script Extender](https://github.com/Norbyte/bg3se) v20+ | Reglas básicas: efectos de las pociones (otorgar habilidades), locura, pagar habilidades con PG o cordura |
+| Obligatorio | [BG3 Script Extender](https://github.com/Norbyte/bg3se) v20+ | Reglas básicas: efectos de las pociones (otorgar habilidades), locura, pagar habilidades con PG |
 | Obligatorio | [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) (para el parche 8, una versión compatible o un fork) | Iconos del mod, como los de trasfondo en la creación de personaje. Sin él aparecen en blanco |
 | Compatible (opcional) | UnlockLevelCurve - Level 13-20 | Permite alcanzar los niveles recomendados (14/17/20) de las secuencias altas (5/4/3) |
 
-- UnlockLevelCurve no es una dependencia. Sin él puedes beber cualquier secuencia, pero hacerlo por debajo del nivel recomendado aumenta el riesgo de perder el control. Orden de carga juntos: UnlockLevelCurve → este mod.
+- UnlockLevelCurve no es una dependencia. Sin él puedes beber cualquier secuencia, y hacerlo por debajo del nivel recomendado no tiene penalización. Orden de carga juntos: UnlockLevelCurve → este mod.
 
 ### Sin Script Extender
 El juego arranca, pero casi todo el mod deja de funcionar.
 - Beber una poción no otorga habilidades (no te conviertes en Beyonder)
 - No aparecen los menús de elección dentro del trasfondo (Profesión de fe, Despertar, Unirse a una reunión, etc.)
-- No se puede pagar con PG o cordura cuando falta Espiritualidad: el coste solo se muestra y se descuenta, y sin suficiente no puedes lanzar
+- No se puede pagar con PG cuando falta Espiritualidad: el coste solo se muestra y se descuenta, y sin suficiente no puedes lanzar
 - Las invocaciones no reservan Espiritualidad
 - La Caja del taller místico no funciona (no hay fabricación)
-- La locura a largo plazo solo añade una etapa en orden fijo; no empeora ni hay locura permanente
+- No hay locura
 - Los libros no aparecen en el mundo (solo comerciantes)
 - Los enemigos originales no se vuelven Beyonder y Hablar con los muertos no revela fórmulas
 

@@ -18,7 +18,7 @@ Grupo: Advogado · Árbitro
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Goblin Olho-Certeiro (Ato 1), Bellar (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Vantagem em testes de Intimidação, Vantagem em salvaguardas de Sabedoria, Proficiência em Persuasão, Vantagem em testes de Intuição, Fraqueza: Desvantagem em testes de Manipulação
-- **Habilidades obtidas**: Robustez, Mediar, Acusar, Autoridade, Repreensão
+- **Habilidades obtidas**: Robustez, Dignidade do árbitro, Mediar, Acusar
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Braçadeira do Mediador, Anel do Martelo de Juiz, Luvas do Tribunal
 
 ## Sequência 8 — Xerife
@@ -28,8 +28,8 @@ Grupo: Advogado · Árbitro
 - **Ingrediente auxiliar**: Sangue de Urso de Guerra Prateado
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Capitão do Criadouro (Githyanki) (Ato 1), Armadura Animada (Ato 1), Armadura Animada (Ato 1)
-- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +4, Classe de Armadura +1, Proficiência em Investigação, Vantagem em testes de Percepção
-- **Habilidades obtidas**: Zona de Jurisdição, Rastreamento, Vigilância
+- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +4, Carisma +1, Classe de Armadura +1, Proficiência em Investigação, Vantagem em testes de Percepção
+- **Habilidades obtidas**: Vigilância, Zona de Jurisdição
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Chicote Mental, Lanterna de Patrulha, Botas do Xerife
 
 ## Sequência 7 — Interrogador
@@ -50,8 +50,8 @@ Grupo: Advogado · Árbitro
 - **Ingrediente auxiliar**: Dentes de Tigre Gigante de Padrão Estranho
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Carcereiro das Torres do Luar (Ato 2), Cruzado Justicar Nightmist (Ato 3), Punho Meadows (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +7, Espiritualidade +5, CD para resistir magia +1, Imune a Feitiço, Proficiência em História, Vantagem em testes de Persuasão
-- **Habilidades obtidas**: Sentença, Absolvição, Multa
+- **Mudanças no corpo**: Pontos de vida máximos +7, Espiritualidade +5, Ação bônus +1, CD para resistir magia +1, Imune a Feitiço, Proficiência em História, Vantagem em testes de Persuasão
+- **Habilidades obtidas**: Veredito
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Toga do Juiz, Martelo do Julgamento, Sentença de Absolvição
 
 ## Sequência 5 — Cavaleiro Punitivo
@@ -62,8 +62,8 @@ Grupo: Advogado · Árbitro
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Breva Brightmoon (Ato 3), Punho de Bane Bagdog (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +5, Classe de Armadura +1, Proficiência em Preparo Físico, Testes de Intimidação +2
-- **Habilidades obtidas**: Golpe Disciplinar, Disciplina Implacável, Punição
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Manopla da Disciplina, Couraça do Cavaleiro Punitivo, Esporas da Perseguição
+- **Habilidades obtidas**: Disciplina, Disciplina Implacável
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Manopla da Disciplina, Couraça do Cavaleiro Punitivo
 
 ## Sequência 4 — Arcanista dos Decretos
 
@@ -72,9 +72,9 @@ Grupo: Advogado · Árbitro
 - **Ingrediente auxiliar**: Sangue de Elfo Mascarado
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Gish Veterana Zhendila (Ato 3), Punho de Bane Anouk (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +5, Vantagem em salvaguardas de Carisma, Proficiência em Arcanismo, Vantagem em testes de História
+- **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +5, Ações +1, Vantagem em salvaguardas de Carisma, Proficiência em Arcanismo, Vantagem em testes de História
 - **Habilidades obtidas**: Aplicação da Lei, Sentença em Massa, Privar, Apagar a Distância
-- **Artefatos selados (com inimigos Beyonder desta sequência)**: Fragmento do Código de Leis, Grilhão da Privação, Manto da Jurisprudência
+- **Artefatos selados (com inimigos Beyonder desta sequência)**: Esporas da Perseguição, Fragmento do Código de Leis, Grilhão da Privação, Manto da Jurisprudência
 
 ## Sequência 3 — Caçador do Caos
 
@@ -83,6 +83,6 @@ Grupo: Advogado · Árbitro
 - **Ingrediente auxiliar**: Cabelo de Elfo de Bronze
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Ch'r'ai Har'rak (Ato 3), Manopla Negra Ifran (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +6, CD para resistir magia +1
+- **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +6, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Grande Privação, Execução do Caos, Restaurar a Ordem
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Espada Larga da Execução, Sino da Ordem, Elmo do Caçador do Caos

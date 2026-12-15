@@ -18,7 +18,7 @@ Grupo: Cazador · Asesino
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Mephit de barro antiguo (Acto 1), Demir (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +5, Ventaja en las pruebas de Sigilo, Velocidad de movimiento +1.5 m, Mitad de daño por caída, Competencia en Sigilo, Ventaja en pruebas de Acrobacias, Debilidad: Desventaja en salvaciones de Constitución
-- **Habilidades obtenidas**: Encanto fatal, Transformación corporal, Golpe letal, Fusión con las sombras
+- **Habilidades obtenidas**: Transformación corporal, Golpe letal
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Bufanda sombría, Daga aguja, Suelas silenciosas
 
 ## Secuencia 8 — Instigador
@@ -28,8 +28,8 @@ Grupo: Cazador · Asesino
 - **Ingrediente auxiliar**: Siringe de indicador de garganta demoníaca
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Tía Ethel (Acto 1), Máscara del terror (Acto 1)
-- **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Ventaja en pruebas de Persuasión, Ventaja en pruebas de Engaño, Competencia en Persuasión, Pruebas de Engaño +2
-- **Habilidades obtenidas**: Instigar, Mentira, Atractivo
+- **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Destreza +1, Ventaja en pruebas de Persuasión, Ventaja en pruebas de Engaño, Competencia en Persuasión, Pruebas de Engaño +2
+- **Habilidades obtenidas**: Encanto fatal, Instigar
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Látigo lento, Guardapelo enmielado, Anillo del falso juramento
 
 ## Secuencia 7 — Bruja
@@ -39,7 +39,7 @@ Grupo: Cazador · Asesino
 - **Ingrediente auxiliar**: Jugo de estramonio dorado
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Tía Ethel (Saga) (Acto 1), Montículo errante maldito por las sombras (Acto 2), Vengador justiciero (Acto 2)
-- **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Resistente al daño de frío, Distancia de salto ×1.5, Competencia en Conocimiento arcano, Pruebas de Persuasión +2
+- **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Acción adicional +1, Resistente al daño de frío, Distancia de salto ×1.5, Competencia en Conocimiento arcano, Pruebas de Persuasión +2
 - **Habilidades obtenidas**: Sustituto de espejo, Llama negra, Invisibilidad de la Bruja, Muñeco vudú, Susurro de tentación, Aliento de escarcha
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Vela de llama negra, Guantes del fabricante de muñecos, Velo de escarcha
 
@@ -51,7 +51,7 @@ Grupo: Cazador · Asesino
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Fideliano Hyrald (Acto 3), Luke el Estrangulador (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Carisma +1, Competencia en Interpretación, Pruebas de Persuasión +2
-- **Habilidades obtenidas**: Señuelo del jolgorio, Beso del placer, Tejer telaraña, Capullo, Hilos invisibles
+- **Habilidades obtenidas**: Beso del placer, Señuelo del jolgorio, Tejer telaraña, Capullo, Hilos invisibles
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Abanico del jolgorio, Guantes de terciopelo de araña, Vestido de seda de capullo
 
 ## Secuencia 5 — Demonesa de la Aflicción
@@ -72,8 +72,8 @@ Grupo: Cazador · Asesino
 - **Ingrediente auxiliar**: Bilis de serpiente madre de la plaga
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Zombi (Acto 3), Lo que Vigila (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Inmune a Hechizado, Iniciativa +2, Competencia en Perspicacia, Pruebas de Engaño +2
-- **Habilidades obtenidas**: Propagar la desesperación, Niebla de la plaga, Susurros de desesperación
+- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Acciones +1, Inmune a Hechizado, Iniciativa +2, Competencia en Perspicacia, Pruebas de Engaño +2
+- **Habilidades obtenidas**: Propagar la desesperación, Impregnar con gérmenes
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Velo negro de la desesperación, Incensario de niebla pestilente, Daga lágrima
 
 ## Secuencia 3 — Demonesa de la Eterna Juventud
@@ -83,6 +83,6 @@ Grupo: Cazador · Asesino
 - **Ingrediente auxiliar**: Nueve fragmentos de dios espejo
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Zombi (Acto 3), Matador lejano de Bhaal Ghislev (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, CD de salvación de conjuros +1
+- **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Petrificación, Semiinmortalidad, Encanto de la Bruja
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Espejo sin edad, Diadema de la mirada petrificadora, Anillo de rosa de hielo

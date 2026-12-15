@@ -56,42 +56,22 @@ _**Alerta de spoiler**: contém nomes de sequências e ingredientes do romance e
 | Vidente | 9 | Olly | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
 | Vidente | 8 | Mefite de Lama Ancião | Casa de Chá Ribeirinha | 3 | Hostil em qualquer rota |
 | Vidente | 8 | Woad de Madeira | Casa de Chá Ribeirinha | 4 | Hostil em qualquer rota |
-| Prisioneiro | 9 | Morgya | Umbreterna | 4 | Hostil em qualquer rota |
-| Prisioneiro | 9 | Ancião Brithvar | Umbreterna | 5 | Hostil em qualquer rota |
-| Prisioneiro | 8 | Caçador Gnoll | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
-| Prisioneiro | 8 | Presa de Yeenoghu Gnoll | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
-| Monstro | 9 | Goblin Devoto | Floresta e estradas | 2 | Hostil em qualquer rota |
-| Monstro | 9 | Brigão Brek | Floresta e estradas | 1 | Hostil em qualquer rota |
-| Monstro | 8 | Minotauro | Umbreterna | 4 | Hostil em qualquer rota |
-| Monstro | 8 | Minotauro | Umbreterna | 4 | Hostil em qualquer rota |
-| Advogado | 9 | Lur Jox | Umbreterna | 1 | Hostil em qualquer rota |
-| Advogado | 9 | Guarda de Pedra Kur | Umbreterna | 5 | Hostil em qualquer rota |
-| Advogado | 8 | Sargento Thrinn | Umbreterna | 5 | Hostil em qualquer rota |
-| Advogado | 8 | Noviço Grumm | Umbreterna | 5 | Hostil em qualquer rota |
-| Cultivador | 9 | Brigão Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
-| Cultivador | 9 | Rastreador Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
-| Cultivador | 8 | Wren | Santuário Esmeralda | 5 | Hostil em qualquer rota |
-| Cultivador | 8 | Máscara do Arrependimento | Casa de Chá Ribeirinha | 4 | Hostil em qualquer rota |
-| Sábio | 9 | Lur Otan | Umbreterna | 1 | Hostil em qualquer rota |
-| Sábio | 9 | Lur Fu | Umbreterna | 1 | Hostil em qualquer rota |
-| Sábio | 8 | Danna | Umbreterna | 5 | Hostil em qualquer rota |
-| Sábio | 8 | Alquimista Argram | Umbreterna | 5 | Hostil em qualquer rota |
-| Assassino | 9 | Mefite de Lama Ancião | Casa de Chá Ribeirinha | 3 | Hostil em qualquer rota |
-| Assassino | 9 | Demir | Casa de Chá Ribeirinha | 1 | Hostil em qualquer rota |
-| Assassino | 8 | Máscara do Terror | Casa de Chá Ribeirinha | 4 | Hostil em qualquer rota |
-| Assassino | 8 | Tia Ethel | Casa de Chá Ribeirinha | 3 | Hostil em qualquer rota |
-| Coletor de Cadáveres | 9 | Aranha de Fase | Floresta e estradas | 3 | Hostil em qualquer rota |
-| Coletor de Cadáveres | 9 | Aranha de Fase | Floresta e estradas | 3 | Hostil em qualquer rota |
-| Coletor de Cadáveres | 8 | Caçador Gnoll | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
-| Coletor de Cadáveres | 8 | Matriarca das Aranhas de Fase | Floresta e estradas | 5 | Hostil em qualquer rota |
-| Espectador | 9 | Salazon | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
-| Espectador | 9 | Haseid | Entrada da Capela (capela em ruínas) | 2 | Hostil em qualquer rota |
-| Espectador | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
-| Espectador | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
+| Ladrão | 9 | Garias | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
+| Ladrão | 9 | Barton | Entrada da Capela (capela em ruínas) | 2 | Hostil em qualquer rota |
+| Ladrão | 8 | Buthir | Floresta e estradas | 4 | Hostil em qualquer rota |
+| Ladrão | 8 | Fezzerk | Floresta e estradas | 3 | Hostil em qualquer rota |
 | Aprendiz | 9 | Vol | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
 | Aprendiz | 9 | Jarg | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
 | Aprendiz | 8 | Elemental de Lava | Umbreterna | 6 | Hostil em qualquer rota |
 | Aprendiz | 8 | Armadura Animada | Umbreterna | 4 | Hostil em qualquer rota |
+| Espectador | 9 | Salazon | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
+| Espectador | 9 | Haseid | Entrada da Capela (capela em ruínas) | 2 | Hostil em qualquer rota |
+| Espectador | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
+| Espectador | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
+| Suplicante de Segredos | 9 | Goblin Devoto | Floresta e estradas | 2 | Hostil em qualquer rota |
+| Suplicante de Segredos | 9 | Guerreiro Goblin | Floresta e estradas | 2 | Hostil em qualquer rota |
+| Suplicante de Segredos | 8 | Mefite de Lama Ancião | Casa de Chá Ribeirinha | 3 | Hostil em qualquer rota |
+| Suplicante de Segredos | 8 | Máscara da Vingança | Casa de Chá Ribeirinha | 4 | Hostil em qualquer rota |
 | Bardo | 9 | Goblin Booyahg | Floresta e estradas | 2 | Hostil em qualquer rota |
 | Bardo | 9 | Mefite de Magma | Companheiro | 3 | Hostil em qualquer rota |
 | Bardo | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
@@ -100,42 +80,62 @@ _**Alerta de spoiler**: contém nomes de sequências e ingredientes do romance e
 | Marinheiro | 9 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
 | Marinheiro | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
 | Marinheiro | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
-| Combatente | 9 | Goblin Olho-Certeiro | Floresta e estradas | 2 | Hostil em qualquer rota |
-| Combatente | 9 | Rastreador Slice | Floresta e estradas | 1 | Hostil em qualquer rota |
-| Combatente | 8 | Morghal | Umbreterna | 5 | Hostil em qualquer rota |
-| Combatente | 8 | Minotauro | Umbreterna | 4 | Hostil em qualquer rota |
-| Caçador | 9 | Rastreador Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
-| Caçador | 9 | Rastreador Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
-| Caçador | 8 | Caçador Gnoll | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
-| Caçador | 8 | Roedor de Carne Gnoll | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
+| Leitor | 9 | Rastreador Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
+| Leitor | 9 | Rastreador Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
+| Leitor | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
+| Leitor | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
+| Monstro | 9 | Goblin Devoto | Floresta e estradas | 2 | Hostil em qualquer rota |
+| Monstro | 9 | Brigão Brek | Floresta e estradas | 1 | Hostil em qualquer rota |
+| Monstro | 8 | Minotauro | Umbreterna | 4 | Hostil em qualquer rota |
+| Monstro | 8 | Minotauro | Umbreterna | 4 | Hostil em qualquer rota |
+| Coletor de Cadáveres | 9 | Aranha de Fase | Floresta e estradas | 3 | Hostil em qualquer rota |
+| Coletor de Cadáveres | 9 | Aranha de Fase | Floresta e estradas | 3 | Hostil em qualquer rota |
+| Coletor de Cadáveres | 8 | Caçador Gnoll | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
+| Coletor de Cadáveres | 8 | Matriarca das Aranhas de Fase | Floresta e estradas | 5 | Hostil em qualquer rota |
 | Insone | 9 | Olodan | Santuário Esmeralda | 5 | Hostil em qualquer rota |
 | Insone | 9 | Pinta | Santuário Esmeralda | 5 | Hostil em qualquer rota |
 | Insone | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
 | Insone | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
-| Leitor | 9 | Rastreador Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
-| Leitor | 9 | Rastreador Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
-| Leitor | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
-| Leitor | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
-| Bisbilhoteiro de Mistérios | 9 | Goblin Booyahg | Floresta e estradas | 2 | Hostil em qualquer rota |
-| Bisbilhoteiro de Mistérios | 9 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
-| Bisbilhoteiro de Mistérios | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
-| Bisbilhoteiro de Mistérios | 8 | Armadura Animada | Umbreterna | 4 | Hostil em qualquer rota |
-| Ladrão | 9 | Garias | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
-| Ladrão | 9 | Barton | Entrada da Capela (capela em ruínas) | 2 | Hostil em qualquer rota |
-| Ladrão | 8 | Buthir | Floresta e estradas | 4 | Hostil em qualquer rota |
-| Ladrão | 8 | Fezzerk | Floresta e estradas | 3 | Hostil em qualquer rota |
-| Suplicante de Segredos | 9 | Goblin Devoto | Floresta e estradas | 2 | Hostil em qualquer rota |
-| Suplicante de Segredos | 9 | Guerreiro Goblin | Floresta e estradas | 2 | Hostil em qualquer rota |
-| Suplicante de Segredos | 8 | Mefite de Lama Ancião | Casa de Chá Ribeirinha | 3 | Hostil em qualquer rota |
-| Suplicante de Segredos | 8 | Máscara da Vingança | Casa de Chá Ribeirinha | 4 | Hostil em qualquer rota |
+| Combatente | 9 | Goblin Olho-Certeiro | Floresta e estradas | 2 | Hostil em qualquer rota |
+| Combatente | 9 | Rastreador Slice | Floresta e estradas | 1 | Hostil em qualquer rota |
+| Combatente | 8 | Morghal | Umbreterna | 5 | Hostil em qualquer rota |
+| Combatente | 8 | Minotauro | Umbreterna | 4 | Hostil em qualquer rota |
 | Boticário | 9 | Mefite de Lama Ancião | Casa de Chá Ribeirinha | 3 | Hostil em qualquer rota |
 | Boticário | 9 | Johl | Casa de Chá Ribeirinha | 1 | Hostil em qualquer rota |
 | Boticário | 8 | Woad de Madeira | Casa de Chá Ribeirinha | 4 | Hostil em qualquer rota |
 | Boticário | 8 | Máscara da Servidão | Casa de Chá Ribeirinha | 4 | Hostil em qualquer rota |
+| Cultivador | 9 | Brigão Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
+| Cultivador | 9 | Rastreador Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
+| Cultivador | 8 | Wren | Santuário Esmeralda | 5 | Hostil em qualquer rota |
+| Cultivador | 8 | Máscara do Arrependimento | Casa de Chá Ribeirinha | 4 | Hostil em qualquer rota |
 | Árbitro | 9 | Goblin Olho-Certeiro | Floresta e estradas | 2 | Hostil em qualquer rota |
 | Árbitro | 9 | Bellar | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
 | Árbitro | 8 | Armadura Animada | Umbreterna | 4 | Hostil em qualquer rota |
 | Árbitro | 8 | Armadura Animada | Umbreterna | 4 | Hostil em qualquer rota |
+| Advogado | 9 | Lur Jox | Umbreterna | 1 | Hostil em qualquer rota |
+| Advogado | 9 | Guarda de Pedra Kur | Umbreterna | 5 | Hostil em qualquer rota |
+| Advogado | 8 | Sargento Thrinn | Umbreterna | 5 | Hostil em qualquer rota |
+| Advogado | 8 | Noviço Grumm | Umbreterna | 5 | Hostil em qualquer rota |
+| Sábio | 9 | Lur Otan | Umbreterna | 1 | Hostil em qualquer rota |
+| Sábio | 9 | Lur Fu | Umbreterna | 1 | Hostil em qualquer rota |
+| Sábio | 8 | Danna | Umbreterna | 5 | Hostil em qualquer rota |
+| Sábio | 8 | Alquimista Argram | Umbreterna | 5 | Hostil em qualquer rota |
+| Bisbilhoteiro de Mistérios | 9 | Goblin Booyahg | Floresta e estradas | 2 | Hostil em qualquer rota |
+| Bisbilhoteiro de Mistérios | 9 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
+| Bisbilhoteiro de Mistérios | 8 | Mefite de Magma | Umbreterna | 3 | Hostil em qualquer rota |
+| Bisbilhoteiro de Mistérios | 8 | Armadura Animada | Umbreterna | 4 | Hostil em qualquer rota |
+| Caçador | 9 | Rastreador Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
+| Caçador | 9 | Rastreador Goblin | Floresta e estradas | 1 | Hostil em qualquer rota |
+| Caçador | 8 | Caçador Gnoll | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
+| Caçador | 8 | Roedor de Carne Gnoll | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
+| Assassino | 9 | Mefite de Lama Ancião | Casa de Chá Ribeirinha | 3 | Hostil em qualquer rota |
+| Assassino | 9 | Demir | Casa de Chá Ribeirinha | 1 | Hostil em qualquer rota |
+| Assassino | 8 | Máscara do Terror | Casa de Chá Ribeirinha | 4 | Hostil em qualquer rota |
+| Assassino | 8 | Tia Ethel | Casa de Chá Ribeirinha | 3 | Hostil em qualquer rota |
+| Prisioneiro | 9 | Morgya | Umbreterna | 4 | Hostil em qualquer rota |
+| Prisioneiro | 9 | Ancião Brithvar | Umbreterna | 5 | Hostil em qualquer rota |
+| Prisioneiro | 8 | Caçador Gnoll | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
+| Prisioneiro | 8 | Presa de Yeenoghu Gnoll | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
 | Criminoso | 9 | Karad | Arredores da Vila Arruinada | 4 | Hostil em qualquer rota |
 | Criminoso | 9 | Torgga | Entrada da Capela (capela em ruínas) | 2 | Hostil em qualquer rota |
 | Criminoso | 8 | Bugbear Mirrado | Floresta e estradas | 3 | Hostil em qualquer rota |
@@ -147,46 +147,46 @@ _**Alerta de spoiler**: contém nomes de sequências e ingredientes do romance e
 |---|---|---|---|---|---|
 | Vidente | 7 | Atirador Reconstituído | Manopla de Shar | 7 | Hostil em qualquer rota |
 | Vidente | 7 | Zumbi Maior | A Colônia (sob as Torres do Luar) | 7 | Hostil em qualquer rota |
-| Prisioneiro | 7 | Duelista Reconstituído | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Prisioneiro | 7 | Atirador Reconstituído | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Monstro | 7 | Cachorrinho | Terras Malsombradas | 6 | Hostil em qualquer rota |
-| Monstro | 7 | Papai | Terras Malsombradas | 7 | Hostil em qualquer rota |
-| Advogado | 7 | Espectro | Cidade de Rethwin | 7 | Hostil em qualquer rota |
-| Advogado | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Cultivador | 7 | Meio-Orc Malsombrado | Cidade de Rethwin | 6 | Hostil em qualquer rota |
-| Cultivador | 7 | Caçador de Almas Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Sábio | 7 | Destruidor Apóstata | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Sábio | 7 | Atirador Reconstituído | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Assassino | 7 | Monte Rastejante Malsombrado | Terras Malsombradas | 9 | Hostil em qualquer rota |
-| Assassino | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Coletor de Cadáveres | 7 | Destruidor Apóstata | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Coletor de Cadáveres | 7 | Carne | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Espectador | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Espectador | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Ladrão | 7 | Anão Malsombrado | Cidade de Rethwin | 6 | Hostil em qualquer rota |
+| Ladrão | 7 | Humano Malsombrado | Cidade de Rethwin | 6 | Hostil em qualquer rota |
 | Aprendiz | 7 | Saqueador Veterano Nimba'as | Cidade de Rethwin | 9 | Hostil em qualquer rota |
 | Aprendiz | 7 | Guerreiro Veterano Ma'athal | Cidade de Rethwin | 9 | Hostil em qualquer rota |
+| Espectador | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Espectador | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Suplicante de Segredos | 7 | Caçador de Almas Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Suplicante de Segredos | 7 | Chefe Kuo-Toa Amaldiçoado | Terras Malsombradas | 7 | Hostil em qualquer rota |
 | Bardo | 7 | Duelista Reconstituído | Manopla de Shar | 7 | Hostil em qualquer rota |
 | Bardo | 7 | Atirador Reconstituído | A Colônia (sob as Torres do Luar) | 7 | Hostil em qualquer rota |
 | Marinheiro | 7 | Duelista Reconstituído | A Colônia (sob as Torres do Luar) | 7 | Hostil em qualquer rota |
 | Marinheiro | 7 | Zumbi Maior | A Colônia (sob as Torres do Luar) | 7 | Hostil em qualquer rota |
-| Combatente | 7 | Duelista Reconstituído | A Colônia (sob as Torres do Luar) | 7 | Hostil em qualquer rota |
-| Combatente | 7 | Arcanista Reconstituído | A Colônia (sob as Torres do Luar) | 7 | Hostil em qualquer rota |
-| Caçador | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Caçador | 7 | Ch'r'ai Tska'an | Cidade de Rethwin | 9 | Hostil em qualquer rota |
+| Leitor | 7 | Devorador de Mentes | A Colônia (sob as Torres do Luar) | 8 | Hostil em qualquer rota |
+| Leitor | 7 | Devorador de Mentes | A Colônia (sob as Torres do Luar) | 8 | Hostil em qualquer rota |
+| Monstro | 7 | Cachorrinho | Terras Malsombradas | 6 | Hostil em qualquer rota |
+| Monstro | 7 | Papai | Terras Malsombradas | 7 | Hostil em qualquer rota |
+| Coletor de Cadáveres | 7 | Destruidor Apóstata | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Coletor de Cadáveres | 7 | Carne | Manopla de Shar | 7 | Hostil em qualquer rota |
 | Insone | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
 | Insone | 7 | Caçador de Almas Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Leitor | 7 | Devorador de Mentes | A Colônia (sob as Torres do Luar) | 8 | Hostil em qualquer rota |
-| Leitor | 7 | Devorador de Mentes | A Colônia (sob as Torres do Luar) | 8 | Hostil em qualquer rota |
-| Bisbilhoteiro de Mistérios | 7 | Devorador de Mentes | A Colônia (sob as Torres do Luar) | 8 | Hostil em qualquer rota |
-| Bisbilhoteiro de Mistérios | 7 | Devorador de Mentes | A Colônia (sob as Torres do Luar) | 8 | Hostil em qualquer rota |
-| Ladrão | 7 | Anão Malsombrado | Cidade de Rethwin | 6 | Hostil em qualquer rota |
-| Ladrão | 7 | Humano Malsombrado | Cidade de Rethwin | 6 | Hostil em qualquer rota |
-| Suplicante de Segredos | 7 | Caçador de Almas Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
-| Suplicante de Segredos | 7 | Chefe Kuo-Toa Amaldiçoado | Terras Malsombradas | 7 | Hostil em qualquer rota |
+| Combatente | 7 | Duelista Reconstituído | A Colônia (sob as Torres do Luar) | 7 | Hostil em qualquer rota |
+| Combatente | 7 | Arcanista Reconstituído | A Colônia (sob as Torres do Luar) | 7 | Hostil em qualquer rota |
 | Boticário | 7 | Destruidor Apóstata | Manopla de Shar | 7 | Hostil em qualquer rota |
 | Boticário | 7 | Zumbi Maior | A Colônia (sob as Torres do Luar) | 7 | Hostil em qualquer rota |
+| Cultivador | 7 | Meio-Orc Malsombrado | Cidade de Rethwin | 6 | Hostil em qualquer rota |
+| Cultivador | 7 | Caçador de Almas Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
 | Árbitro | 7 | Saqueador Veterano Zunii | Cidade de Rethwin | 9 | Hostil em qualquer rota |
 | Árbitro | 7 | Guerreiro Veterano Bradi'ith | Cidade de Rethwin | 9 | Hostil em qualquer rota |
+| Advogado | 7 | Espectro | Cidade de Rethwin | 7 | Hostil em qualquer rota |
+| Advogado | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Sábio | 7 | Destruidor Apóstata | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Sábio | 7 | Atirador Reconstituído | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Bisbilhoteiro de Mistérios | 7 | Devorador de Mentes | A Colônia (sob as Torres do Luar) | 8 | Hostil em qualquer rota |
+| Bisbilhoteiro de Mistérios | 7 | Devorador de Mentes | A Colônia (sob as Torres do Luar) | 8 | Hostil em qualquer rota |
+| Caçador | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Caçador | 7 | Ch'r'ai Tska'an | Cidade de Rethwin | 9 | Hostil em qualquer rota |
+| Assassino | 7 | Monte Rastejante Malsombrado | Terras Malsombradas | 9 | Hostil em qualquer rota |
+| Assassino | 7 | Vingador Justicar | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Prisioneiro | 7 | Duelista Reconstituído | Manopla de Shar | 7 | Hostil em qualquer rota |
+| Prisioneiro | 7 | Atirador Reconstituído | Manopla de Shar | 7 | Hostil em qualquer rota |
 | Criminoso | 7 | Mamãe | Terras Malsombradas | 7 | Hostil em qualquer rota |
 | Criminoso | 7 | Chefe Kuo-Toa Amaldiçoado | Terras Malsombradas | 7 | Hostil em qualquer rota |
 
@@ -202,65 +202,23 @@ _**Alerta de spoiler**: contém nomes de sequências e ingredientes do romance e
 | Vidente | 4 | Cassivora Dophir | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
 | Vidente | 3 | Chefe Friol | Cidade Baixa | 11 | Hostil em qualquer rota |
 | Vidente | 3 | Feloguard Liadan | Cidade Baixa | 11 | Hostil só na rota boa |
-| Prisioneiro | 6 | Punho Serrik | Rivington e Travessia do Draco | 8 | Hostil só na rota maligna |
-| Prisioneiro | 6 | Punho Jagic | Rivington e Travessia do Draco | 8 | Hostil em qualquer rota |
-| Prisioneiro | 5 | Invocador de Bhaal Grimlark | Cidade Baixa | 9 | Hostil só na rota boa |
-| Prisioneiro | 5 | Punho Corlos | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Prisioneiro | 4 | Punho de Bane Polandulus | Cidade Baixa | 10 | Hostil só na rota boa |
-| Prisioneiro | 4 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
-| Prisioneiro | 3 | Manopla Negra Tamia Holzt | Cidade Baixa | 12 | Hostil só na rota boa |
-| Prisioneiro | 3 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
-| Monstro | 6 | Punho Lochan | Rivington e Travessia do Draco | 8 | Hostil só na rota maligna |
-| Monstro | 6 | Funglesby | Rivington e Travessia do Draco | 8 | Hostil em qualquer rota |
-| Monstro | 5 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
-| Monstro | 5 | Punho Smithwynn | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Monstro | 4 | Punho Curandeiro Phanellis | Cidade Baixa | 10 | Hostil só na rota maligna |
-| Monstro | 4 | Katelyn Lerskin | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
-| Monstro | 3 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
-| Monstro | 3 | Punho Ivarus | Rivington e Travessia do Draco | 10 | Hostil em qualquer rota |
-| Advogado | 6 | Wobb | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Advogado | 6 | Vigia do Fogo Infernal | Cidade Baixa | 11 | Hostil só na rota boa |
-| Advogado | 5 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
-| Advogado | 5 | Cambion Vingativo | Cidade Baixa | 9 | Hostil em qualquer rota |
-| Advogado | 4 | Punho de Bane Gudrun | Cidade Baixa | 10 | Hostil só na rota boa |
-| Advogado | 4 | Cambion Vingativo | Cidade Baixa | 9 | Hostil em qualquer rota |
-| Advogado | 3 | Manopla Negra Uva | Cidade Baixa | 12 | Hostil só na rota boa |
-| Advogado | 3 | Coveiro Karcen | Cidade Baixa | 12 | Hostil em qualquer rota |
-| Cultivador | 6 | Adrielle | Cidade Baixa | 7 | Hostil em qualquer rota |
-| Cultivador | 6 | Punho Havard | Rivington e Travessia do Draco | 8 | Hostil só na rota maligna |
-| Cultivador | 5 | Escrivã Tamara | Cidade Baixa | 9 | Hostil só na rota boa |
-| Cultivador | 5 | Máscara da Servidão | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Cultivador | 4 | Oliver Quarlic | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
-| Cultivador | 4 | Punho Ulinn | Cidade Baixa | 10 | Hostil só na rota maligna |
-| Cultivador | 3 | Manopla Negra Hahns Rives | Cidade Baixa | 12 | Hostil só na rota boa |
-| Cultivador | 3 | Jaryd | Cidade Baixa | 11 | Hostil em qualquer rota |
-| Sábio | 6 | Vigia de Aço | Rivington e Travessia do Draco | 11 | Hostil só na rota boa |
-| Sábio | 6 | Cruzado Justicar Owltalon | Cidade Baixa | 7 | Hostil em qualquer rota |
-| Sábio | 5 | Vigia de Aço | Rivington e Travessia do Draco | 11 | Hostil só na rota boa |
-| Sábio | 5 | Rigg | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Sábio | 4 | Dominica Arsetz | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
-| Sábio | 4 | Feloguard Sigurd | Cidade Baixa | 10 | Hostil só na rota boa |
-| Sábio | 3 | Mirmidão da Água | Rivington e Travessia do Draco | 11 | Hostil em qualquer rota |
-| Sábio | 3 | Cônsul de Ferro Moosk | Cidade Baixa | 11 | Hostil só na rota boa |
-| Assassino | 6 | Luke, o Estrangulador | Cidade Baixa | 8 | Hostil só na rota boa |
-| Assassino | 6 | Fideliano Hyrald | Cidade Baixa | 7 | Hostil em qualquer rota |
-| Assassino | 5 | Invocador de Bhaal Ellice | Cidade Baixa | 9 | Hostil só na rota boa |
-| Assassino | 5 | Invocador de Bhaal Horriss | Cidade Baixa | 9 | Hostil só na rota boa |
-| Assassino | 5 | Punho Nephel | Cidade Baixa | 8 | Hostil só na rota maligna |
-| Assassino | 4 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
-| Assassino | 4 | Aquilo que Vigia | Cidade Baixa | 10 | Hostil só na rota boa |
-| Assassino | 3 | Matador Distante de Bhaal Ghislev | Cidade Baixa | 11 | Hostil só na rota boa |
-| Assassino | 3 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
-| Coletor de Cadáveres | 6 | Caveira de Bhaal Unna | Cidade Baixa | 8 | Hostil só na rota boa |
-| Coletor de Cadáveres | 6 | Punho "Olho Certeiro" Mibbs | Cidade Baixa | 8 | Hostil só na rota maligna |
-| Coletor de Cadáveres | 6 | Punho Ernestus | Cidade Baixa | 8 | Hostil só na rota maligna |
-| Coletor de Cadáveres | 5 | Avery Sonshal | Cidade Baixa | 9 | Hostil só na rota boa |
-| Coletor de Cadáveres | 5 | Punho Aguta | Cidade Baixa | 8 | Hostil só na rota maligna |
-| Coletor de Cadáveres | 5 | Harpista Blaird | Cidade Baixa | 9 | Hostil só na rota boa |
-| Coletor de Cadáveres | 4 | Punho Curandeiro Syllving | Cidade Baixa | 10 | Hostil só na rota maligna |
-| Coletor de Cadáveres | 4 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
-| Coletor de Cadáveres | 3 | Reklan | Cidade Baixa | 11 | Hostil em qualquer rota |
-| Coletor de Cadáveres | 3 | Aquilo que Guarda | Cidade Baixa | 12 | Hostil só na rota boa |
+| Ladrão | 6 | Punho Elthira Gossen | Cidade Baixa | 8 | Hostil só na rota maligna |
+| Ladrão | 6 | Punho Togarr | Cidade Baixa | 8 | Hostil só na rota maligna |
+| Ladrão | 6 | Harpista Sulian | Cidade Baixa | 8 | Hostil só na rota boa |
+| Ladrão | 5 | Olfaith Olumssdottir | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Ladrão | 5 | Vigia do Fogo Infernal | Cidade Baixa | 11 | Hostil só na rota boa |
+| Ladrão | 4 | Cambion Vingativo | Cidade Baixa | 9 | Hostil em qualquer rota |
+| Ladrão | 4 | Punho Curandeiro Pagnola | Cidade Baixa | 10 | Hostil só na rota maligna |
+| Ladrão | 3 | Assassino Profano Rycke | Cidade Baixa | 11 | Hostil só na rota boa |
+| Ladrão | 3 | Phase | Cidade Baixa | 12 | Hostil em qualquer rota |
+| Aprendiz | 6 | Punho Starrlet | Cidade Baixa | 8 | Hostil só na rota maligna |
+| Aprendiz | 6 | Farlin | Rivington e Travessia do Draco | 7 | Hostil em qualquer rota |
+| Aprendiz | 5 | Pikk | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Aprendiz | 5 | Harpista Geraldus | Rivington e Travessia do Draco | 9 | Hostil só na rota maligna |
+| Aprendiz | 4 | Punho de Bane Frode | Cidade Baixa | 10 | Hostil só na rota boa |
+| Aprendiz | 4 | Gish Veterano Ghush'ins | Cidade Baixa | 9 | Hostil em qualquer rota |
+| Aprendiz | 3 | Manopla Negra Borri Paver | Cidade Baixa | 12 | Hostil só na rota boa |
+| Aprendiz | 3 | Arno Isca-de-Peixe | Cidade Baixa | 11 | Hostil em qualquer rota |
 | Espectador | 6 | Fideliano Gydd | Cidade Baixa | 7 | Hostil em qualquer rota |
 | Espectador | 6 | Punho Rockbothem | Cidade Baixa | 8 | Hostil só na rota maligna |
 | Espectador | 5 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
@@ -270,14 +228,14 @@ _**Alerta de spoiler**: contém nomes de sequências e ingredientes do romance e
 | Espectador | 3 | Punho Mago Hartlebury | Cidade Baixa | 10 | Hostil só na rota maligna |
 | Espectador | 3 | Cônsul de Ferro Nuff | Rivington e Travessia do Draco | 11 | Hostil só na rota boa |
 | Espectador | 3 | Cônsul de Ferro Malik, o Cruel | Cidade Baixa | 11 | Hostil só na rota boa |
-| Aprendiz | 6 | Punho Starrlet | Cidade Baixa | 8 | Hostil só na rota maligna |
-| Aprendiz | 6 | Farlin | Rivington e Travessia do Draco | 7 | Hostil em qualquer rota |
-| Aprendiz | 5 | Pikk | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Aprendiz | 5 | Harpista Geraldus | Rivington e Travessia do Draco | 9 | Hostil só na rota maligna |
-| Aprendiz | 4 | Punho de Bane Frode | Cidade Baixa | 10 | Hostil só na rota boa |
-| Aprendiz | 4 | Gish Veterano Ghush'ins | Cidade Baixa | 9 | Hostil em qualquer rota |
-| Aprendiz | 3 | Manopla Negra Borri Paver | Cidade Baixa | 12 | Hostil só na rota boa |
-| Aprendiz | 3 | Arno Isca-de-Peixe | Cidade Baixa | 11 | Hostil em qualquer rota |
+| Suplicante de Segredos | 6 | Fideliana Lamona | Cidade Baixa | 7 | Hostil em qualquer rota |
+| Suplicante de Segredos | 6 | Punho Taraji | Rivington e Travessia do Draco | 8 | Hostil só na rota maligna |
+| Suplicante de Segredos | 5 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
+| Suplicante de Segredos | 5 | Cambion Vingativo | Cidade Baixa | 9 | Hostil em qualquer rota |
+| Suplicante de Segredos | 4 | Punho de Bane Volgu Drak | Cidade Baixa | 10 | Hostil só na rota boa |
+| Suplicante de Segredos | 4 | Cambion Vingativo | Cidade Baixa | 9 | Hostil em qualquer rota |
+| Suplicante de Segredos | 3 | Manopla Negra Mohlen | Rivington e Travessia do Draco | 12 | Hostil só na rota boa |
+| Suplicante de Segredos | 3 | Godey | Cidade Baixa | 12 | Hostil em qualquer rota |
 | Bardo | 6 | Punho Norys | Cidade Baixa | 8 | Hostil só na rota maligna |
 | Bardo | 6 | Punho Arrinye | Cidade Baixa | 8 | Hostil em qualquer rota |
 | Bardo | 5 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
@@ -294,30 +252,6 @@ _**Alerta de spoiler**: contém nomes de sequências e ingredientes do romance e
 | Marinheiro | 4 | Manip Nestor | Rivington e Travessia do Draco | 10 | Hostil só na rota maligna |
 | Marinheiro | 3 | Manopla Negra Indora Ralston | Cidade Baixa | 12 | Hostil só na rota boa |
 | Marinheiro | 3 | Mirmidão da Água | Rivington e Travessia do Draco | 11 | Hostil em qualquer rota |
-| Combatente | 6 | Punho Brottor | Cidade Baixa | 8 | Hostil só na rota maligna |
-| Combatente | 6 | Sentinela Fredrichk | Cidade Baixa | 7 | Hostil em qualquer rota |
-| Combatente | 5 | Gujj | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Combatente | 5 | Vigia do Fogo Infernal | Cidade Baixa | 11 | Hostil só na rota boa |
-| Combatente | 4 | Invasor Veterano Ly'iss | Cidade Baixa | 9 | Hostil em qualquer rota |
-| Combatente | 4 | Punho Jara | Rivington e Travessia do Draco | 10 | Hostil só na rota maligna |
-| Combatente | 3 | Manopla Negra Ignur | Rivington e Travessia do Draco | 12 | Hostil só na rota boa |
-| Combatente | 3 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
-| Caçador | 6 | Caveira de Bhaal Spaulder | Cidade Baixa | 8 | Hostil só na rota boa |
-| Caçador | 6 | Soxx | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Caçador | 5 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
-| Caçador | 5 | Woyy | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Caçador | 4 | Manip Cragbender | Rivington e Travessia do Draco | 10 | Hostil só na rota maligna |
-| Caçador | 4 | Ulma | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
-| Caçador | 3 | Punho Creekrider | Rivington e Travessia do Draco | 10 | Hostil em qualquer rota |
-| Caçador | 3 | Cônsul de Ferro Yoonce Dentuço | Cidade Baixa | 11 | Hostil só na rota boa |
-| Insone | 6 | Fideliano Gloommask | Cidade Baixa | 7 | Hostil em qualquer rota |
-| Insone | 6 | Punho Okralope | Cidade Baixa | 8 | Hostil só na rota maligna |
-| Insone | 5 | Vigia de Aço | Rivington e Travessia do Draco | 11 | Hostil só na rota boa |
-| Insone | 5 | Garret Dortmell | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Insone | 4 | Punho de Bane Hyrriet | Cidade Baixa | 10 | Hostil só na rota boa |
-| Insone | 4 | Punho Moss | Cidade Baixa | 10 | Hostil só na rota maligna |
-| Insone | 3 | Merony | Cidade Baixa | 11 | Hostil em qualquer rota |
-| Insone | 3 | Cônsul de Ferro Chadd | Cidade Baixa | 11 | Hostil só na rota boa |
 | Leitor | 6 | Mirie | Cidade Baixa | 7 | Hostil em qualquer rota |
 | Leitor | 6 | Punho Osmund | Rivington e Travessia do Draco | 8 | Hostil só na rota maligna |
 | Leitor | 5 | Vigia de Aço | Rivington e Travessia do Draco | 11 | Hostil só na rota boa |
@@ -326,32 +260,40 @@ _**Alerta de spoiler**: contém nomes de sequências e ingredientes do romance e
 | Leitor | 4 | Pumler Grejit | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
 | Leitor | 3 | Manopla Negra Greyward | Rivington e Travessia do Draco | 12 | Hostil só na rota boa |
 | Leitor | 3 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
-| Bisbilhoteiro de Mistérios | 6 | Sue Tempestade | Cidade Baixa | 8 | Hostil só na rota maligna |
-| Bisbilhoteiro de Mistérios | 6 | Ludd | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Bisbilhoteiro de Mistérios | 5 | Elemental da Água | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
-| Bisbilhoteiro de Mistérios | 5 | Tomboldt, o Pálido | Cidade Baixa | 9 | Hostil só na rota boa |
-| Bisbilhoteiro de Mistérios | 4 | Punho de Bane Aminah | Cidade Baixa | 10 | Hostil só na rota boa |
-| Bisbilhoteiro de Mistérios | 4 | Punho Broko | Rivington e Travessia do Draco | 10 | Hostil só na rota maligna |
-| Bisbilhoteiro de Mistérios | 4 | Punho Curandeiro Duranga | Cidade Baixa | 10 | Hostil só na rota maligna |
-| Bisbilhoteiro de Mistérios | 3 | Titã Vigia de Aço | Cidade Baixa | 12 | Hostil só na rota boa |
-| Bisbilhoteiro de Mistérios | 3 | Mirmidão do Ar | Rivington e Travessia do Draco | 11 | Hostil em qualquer rota |
-| Ladrão | 6 | Punho Elthira Gossen | Cidade Baixa | 8 | Hostil só na rota maligna |
-| Ladrão | 6 | Punho Togarr | Cidade Baixa | 8 | Hostil só na rota maligna |
-| Ladrão | 6 | Harpista Sulian | Cidade Baixa | 8 | Hostil só na rota boa |
-| Ladrão | 5 | Olfaith Olumssdottir | Cidade Baixa | 8 | Hostil em qualquer rota |
-| Ladrão | 5 | Vigia do Fogo Infernal | Cidade Baixa | 11 | Hostil só na rota boa |
-| Ladrão | 4 | Cambion Vingativo | Cidade Baixa | 9 | Hostil em qualquer rota |
-| Ladrão | 4 | Punho Curandeiro Pagnola | Cidade Baixa | 10 | Hostil só na rota maligna |
-| Ladrão | 3 | Assassino Profano Rycke | Cidade Baixa | 11 | Hostil só na rota boa |
-| Ladrão | 3 | Phase | Cidade Baixa | 12 | Hostil em qualquer rota |
-| Suplicante de Segredos | 6 | Fideliana Lamona | Cidade Baixa | 7 | Hostil em qualquer rota |
-| Suplicante de Segredos | 6 | Punho Taraji | Rivington e Travessia do Draco | 8 | Hostil só na rota maligna |
-| Suplicante de Segredos | 5 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
-| Suplicante de Segredos | 5 | Cambion Vingativo | Cidade Baixa | 9 | Hostil em qualquer rota |
-| Suplicante de Segredos | 4 | Punho de Bane Volgu Drak | Cidade Baixa | 10 | Hostil só na rota boa |
-| Suplicante de Segredos | 4 | Cambion Vingativo | Cidade Baixa | 9 | Hostil em qualquer rota |
-| Suplicante de Segredos | 3 | Manopla Negra Mohlen | Rivington e Travessia do Draco | 12 | Hostil só na rota boa |
-| Suplicante de Segredos | 3 | Godey | Cidade Baixa | 12 | Hostil em qualquer rota |
+| Monstro | 6 | Punho Lochan | Rivington e Travessia do Draco | 8 | Hostil só na rota maligna |
+| Monstro | 6 | Funglesby | Rivington e Travessia do Draco | 8 | Hostil em qualquer rota |
+| Monstro | 5 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
+| Monstro | 5 | Punho Smithwynn | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Monstro | 4 | Punho Curandeiro Phanellis | Cidade Baixa | 10 | Hostil só na rota maligna |
+| Monstro | 4 | Katelyn Lerskin | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
+| Monstro | 3 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
+| Monstro | 3 | Punho Ivarus | Rivington e Travessia do Draco | 10 | Hostil em qualquer rota |
+| Coletor de Cadáveres | 6 | Caveira de Bhaal Unna | Cidade Baixa | 8 | Hostil só na rota boa |
+| Coletor de Cadáveres | 6 | Punho "Olho Certeiro" Mibbs | Cidade Baixa | 8 | Hostil só na rota maligna |
+| Coletor de Cadáveres | 6 | Punho Ernestus | Cidade Baixa | 8 | Hostil só na rota maligna |
+| Coletor de Cadáveres | 5 | Avery Sonshal | Cidade Baixa | 9 | Hostil só na rota boa |
+| Coletor de Cadáveres | 5 | Punho Aguta | Cidade Baixa | 8 | Hostil só na rota maligna |
+| Coletor de Cadáveres | 5 | Harpista Blaird | Cidade Baixa | 9 | Hostil só na rota boa |
+| Coletor de Cadáveres | 4 | Punho Curandeiro Syllving | Cidade Baixa | 10 | Hostil só na rota maligna |
+| Coletor de Cadáveres | 4 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
+| Coletor de Cadáveres | 3 | Reklan | Cidade Baixa | 11 | Hostil em qualquer rota |
+| Coletor de Cadáveres | 3 | Aquilo que Guarda | Cidade Baixa | 12 | Hostil só na rota boa |
+| Insone | 6 | Fideliano Gloommask | Cidade Baixa | 7 | Hostil em qualquer rota |
+| Insone | 6 | Punho Okralope | Cidade Baixa | 8 | Hostil só na rota maligna |
+| Insone | 5 | Vigia de Aço | Rivington e Travessia do Draco | 11 | Hostil só na rota boa |
+| Insone | 5 | Garret Dortmell | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Insone | 4 | Punho de Bane Hyrriet | Cidade Baixa | 10 | Hostil só na rota boa |
+| Insone | 4 | Punho Moss | Cidade Baixa | 10 | Hostil só na rota maligna |
+| Insone | 3 | Merony | Cidade Baixa | 11 | Hostil em qualquer rota |
+| Insone | 3 | Cônsul de Ferro Chadd | Cidade Baixa | 11 | Hostil só na rota boa |
+| Combatente | 6 | Punho Brottor | Cidade Baixa | 8 | Hostil só na rota maligna |
+| Combatente | 6 | Sentinela Fredrichk | Cidade Baixa | 7 | Hostil em qualquer rota |
+| Combatente | 5 | Gujj | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Combatente | 5 | Vigia do Fogo Infernal | Cidade Baixa | 11 | Hostil só na rota boa |
+| Combatente | 4 | Invasor Veterano Ly'iss | Cidade Baixa | 9 | Hostil em qualquer rota |
+| Combatente | 4 | Punho Jara | Rivington e Travessia do Draco | 10 | Hostil só na rota maligna |
+| Combatente | 3 | Manopla Negra Ignur | Rivington e Travessia do Draco | 12 | Hostil só na rota boa |
+| Combatente | 3 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
 | Boticário | 6 | Punho Malayah | Cidade Baixa | 8 | Hostil só na rota maligna |
 | Boticário | 6 | Koll | Cidade Baixa | 8 | Hostil em qualquer rota |
 | Boticário | 5 | Punho de Bane Zana Hade | Cidade Baixa | 10 | Hostil só na rota boa |
@@ -361,6 +303,14 @@ _**Alerta de spoiler**: contém nomes de sequências e ingredientes do romance e
 | Boticário | 4 | Cônsul de Ferro Mian | Rivington e Travessia do Draco | 11 | Hostil só na rota boa |
 | Boticário | 3 | Capitão Leafsong | Cidade Baixa | 12 | Hostil só na rota boa |
 | Boticário | 3 | Chatterteeth | Cidade Baixa | 12 | Hostil em qualquer rota |
+| Cultivador | 6 | Adrielle | Cidade Baixa | 7 | Hostil em qualquer rota |
+| Cultivador | 6 | Punho Havard | Rivington e Travessia do Draco | 8 | Hostil só na rota maligna |
+| Cultivador | 5 | Escrivã Tamara | Cidade Baixa | 9 | Hostil só na rota boa |
+| Cultivador | 5 | Máscara da Servidão | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Cultivador | 4 | Oliver Quarlic | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
+| Cultivador | 4 | Punho Ulinn | Cidade Baixa | 10 | Hostil só na rota maligna |
+| Cultivador | 3 | Manopla Negra Hahns Rives | Cidade Baixa | 12 | Hostil só na rota boa |
+| Cultivador | 3 | Jaryd | Cidade Baixa | 11 | Hostil em qualquer rota |
 | Árbitro | 6 | Cruzado Justicar Nightmist | Cidade Baixa | 7 | Hostil em qualquer rota |
 | Árbitro | 6 | Punho Meadows | Rivington e Travessia do Draco | 8 | Hostil só na rota maligna |
 | Árbitro | 5 | Punho de Bane Bagdog | Cidade Baixa | 10 | Hostil só na rota boa |
@@ -369,6 +319,56 @@ _**Alerta de spoiler**: contém nomes de sequências e ingredientes do romance e
 | Árbitro | 4 | Gish Veterana Zhendila | Cidade Baixa | 9 | Hostil em qualquer rota |
 | Árbitro | 3 | Manopla Negra Ifran | Cidade Baixa | 12 | Hostil só na rota boa |
 | Árbitro | 3 | Ch'r'ai Har'rak | Cidade Baixa | 11 | Hostil em qualquer rota |
+| Advogado | 6 | Wobb | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Advogado | 6 | Vigia do Fogo Infernal | Cidade Baixa | 11 | Hostil só na rota boa |
+| Advogado | 5 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
+| Advogado | 5 | Cambion Vingativo | Cidade Baixa | 9 | Hostil em qualquer rota |
+| Advogado | 4 | Punho de Bane Gudrun | Cidade Baixa | 10 | Hostil só na rota boa |
+| Advogado | 4 | Cambion Vingativo | Cidade Baixa | 9 | Hostil em qualquer rota |
+| Advogado | 3 | Manopla Negra Uva | Cidade Baixa | 12 | Hostil só na rota boa |
+| Advogado | 3 | Coveiro Karcen | Cidade Baixa | 12 | Hostil em qualquer rota |
+| Sábio | 6 | Vigia de Aço | Rivington e Travessia do Draco | 11 | Hostil só na rota boa |
+| Sábio | 6 | Cruzado Justicar Owltalon | Cidade Baixa | 7 | Hostil em qualquer rota |
+| Sábio | 5 | Vigia de Aço | Rivington e Travessia do Draco | 11 | Hostil só na rota boa |
+| Sábio | 5 | Rigg | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Sábio | 4 | Dominica Arsetz | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
+| Sábio | 4 | Feloguard Sigurd | Cidade Baixa | 10 | Hostil só na rota boa |
+| Sábio | 3 | Mirmidão da Água | Rivington e Travessia do Draco | 11 | Hostil em qualquer rota |
+| Sábio | 3 | Cônsul de Ferro Moosk | Cidade Baixa | 11 | Hostil só na rota boa |
+| Bisbilhoteiro de Mistérios | 6 | Sue Tempestade | Cidade Baixa | 8 | Hostil só na rota maligna |
+| Bisbilhoteiro de Mistérios | 6 | Ludd | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Bisbilhoteiro de Mistérios | 5 | Elemental da Água | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
+| Bisbilhoteiro de Mistérios | 5 | Tomboldt, o Pálido | Cidade Baixa | 9 | Hostil só na rota boa |
+| Bisbilhoteiro de Mistérios | 4 | Punho de Bane Aminah | Cidade Baixa | 10 | Hostil só na rota boa |
+| Bisbilhoteiro de Mistérios | 4 | Punho Broko | Rivington e Travessia do Draco | 10 | Hostil só na rota maligna |
+| Bisbilhoteiro de Mistérios | 4 | Punho Curandeiro Duranga | Cidade Baixa | 10 | Hostil só na rota maligna |
+| Bisbilhoteiro de Mistérios | 3 | Titã Vigia de Aço | Cidade Baixa | 12 | Hostil só na rota boa |
+| Bisbilhoteiro de Mistérios | 3 | Mirmidão do Ar | Rivington e Travessia do Draco | 11 | Hostil em qualquer rota |
+| Caçador | 6 | Caveira de Bhaal Spaulder | Cidade Baixa | 8 | Hostil só na rota boa |
+| Caçador | 6 | Soxx | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Caçador | 5 | Vigia de Aço | Cidade Baixa | 11 | Hostil só na rota boa |
+| Caçador | 5 | Woyy | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Caçador | 4 | Manip Cragbender | Rivington e Travessia do Draco | 10 | Hostil só na rota maligna |
+| Caçador | 4 | Ulma | Rivington e Travessia do Draco | 9 | Hostil em qualquer rota |
+| Caçador | 3 | Punho Creekrider | Rivington e Travessia do Draco | 10 | Hostil em qualquer rota |
+| Caçador | 3 | Cônsul de Ferro Yoonce Dentuço | Cidade Baixa | 11 | Hostil só na rota boa |
+| Assassino | 6 | Luke, o Estrangulador | Cidade Baixa | 8 | Hostil só na rota boa |
+| Assassino | 6 | Fideliano Hyrald | Cidade Baixa | 7 | Hostil em qualquer rota |
+| Assassino | 5 | Invocador de Bhaal Ellice | Cidade Baixa | 9 | Hostil só na rota boa |
+| Assassino | 5 | Invocador de Bhaal Horriss | Cidade Baixa | 9 | Hostil só na rota boa |
+| Assassino | 5 | Punho Nephel | Cidade Baixa | 8 | Hostil só na rota maligna |
+| Assassino | 4 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
+| Assassino | 4 | Aquilo que Vigia | Cidade Baixa | 10 | Hostil só na rota boa |
+| Assassino | 3 | Matador Distante de Bhaal Ghislev | Cidade Baixa | 11 | Hostil só na rota boa |
+| Assassino | 3 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
+| Prisioneiro | 6 | Punho Serrik | Rivington e Travessia do Draco | 8 | Hostil só na rota maligna |
+| Prisioneiro | 6 | Punho Jagic | Rivington e Travessia do Draco | 8 | Hostil em qualquer rota |
+| Prisioneiro | 5 | Invocador de Bhaal Grimlark | Cidade Baixa | 9 | Hostil só na rota boa |
+| Prisioneiro | 5 | Punho Corlos | Cidade Baixa | 8 | Hostil em qualquer rota |
+| Prisioneiro | 4 | Punho de Bane Polandulus | Cidade Baixa | 10 | Hostil só na rota boa |
+| Prisioneiro | 4 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
+| Prisioneiro | 3 | Manopla Negra Tamia Holzt | Cidade Baixa | 12 | Hostil só na rota boa |
+| Prisioneiro | 3 | Zumbi | Cidade Baixa | 10 | Hostil em qualquer rota |
 | Criminoso | 6 | Caveira de Bhaal Blythe | Cidade Baixa | 8 | Hostil só na rota boa |
 | Criminoso | 6 | Blunt Skuncher | Rivington e Travessia do Draco | 8 | Hostil em qualquer rota |
 | Criminoso | 5 | Invocador de Bhaal Hivune | Cidade Baixa | 9 | Hostil só na rota boa |

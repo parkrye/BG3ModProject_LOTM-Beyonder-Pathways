@@ -18,7 +18,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Za'krug (capitaine des pillards gobelins) (Acte 1), Pisteur Slice (Acte 1), Gobelin Œil-perçant (Acte 1)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +4, Avantage aux tests de Athlétisme, Limite de poids transportable ×1.5, Maîtrise de l'athlétisme, Tests de Athlétisme +2, Faiblesse : Désavantage aux tests de Arcanes, Désavantage aux jets de sauvegarde de Intelligence
-- **Capacités obtenues**: Maîtrise du combat, Reprendre son souffle, Posture de combat, Feinte
+- **Capacités obtenues**: Maîtrise du combat, Reprendre son souffle
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bandages imbibés de sang, Pierre à aiguiser usée, Heaume du vétéran
 
 ## Séquence 8 — Pugiliste
@@ -29,7 +29,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Corsaire Greymon (duergar) (Acte 1), Morghal (Acte 1), Minotaure (Acte 1)
 - **Changements corporels**: Maximum de points de vie +8, Spiritualité +3, Force +1, Distance de saut ×1.25, Maîtrise des acrobaties, Tests de Athlétisme +2
-- **Capacités obtenues**: Déluge de coups, Saisir et projeter, Mise à terre
+- **Capacités obtenues**: Saisir et projeter, Déluge de coups
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Preuve de gloire, Poings de fer, Écharpe du champion de l'arène
 
 ## Séquence 7 — Maître d'armes
@@ -39,8 +39,8 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Ingrédient secondaire**: Essence de Maître d'armes
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Duelliste reconstitué (Acte 2), Arcaniste reconstitué (Acte 2)
-- **Changements corporels**: Maximum de points de vie +9, Spiritualité +4, Classe d'armure +1, Maîtrise d'Escamotage, Avantage aux tests de Intimidation
-- **Capacités obtenues**: Libération de l'arme, Balayage, Flux du combat
+- **Changements corporels**: Maximum de points de vie +9, Spiritualité +4, Action bonus +1, Classe d'armure +1, Maîtrise d'Escamotage, Avantage aux tests de Intimidation
+- **Capacités obtenues**: Balayage, Libération de l'arme, Flux du combat
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Fourreau aux cent lames, Épée à deux mains de balayage, Cape du duelliste
 
 ## Séquence 6 — Paladin de l'Aube
@@ -51,7 +51,7 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Guetteur Fredrichk (Acte 3), Poing Brottor (Acte 3)
 - **Changements corporels**: Maximum de points de vie +10, Spiritualité +4, Résistance aux dégâts radiants, Constitution +1, Maîtrise de la religion, Avantage aux tests de Persuasion
-- **Capacités obtenues**: Lame de l'aube, Tempête de lumière, Aube, Armure de l'aube
+- **Capacités obtenues**: Tempête de lumière, Aube, Armure de l'aube
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Armure d'écailles de l'aube, Garde imprégnée d'aube, Heaume du lever du jour
 
 ## Séquence 5 — Gardien
@@ -61,8 +61,8 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Ingrédient secondaire**: Essence de Gardien
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Gujj (Acte 3), Garde d'acier du feu infernal (Acte 3)
-- **Changements corporels**: Maximum de points de vie +12, Spiritualité +4, Classe d'armure +1, Catégorie de poids +1 (plus dur à pousser), Maîtrise de la perspicacité, Avantage aux tests de Perception
-- **Capacités obtenues**: Indomptable, Serment de protection, Posture de garde, Protéger
+- **Changements corporels**: Maximum de points de vie +12, Spiritualité +4, Actions +1, Classe d'armure +1, Catégorie de poids +1 (plus dur à pousser), Maîtrise de la perspicacité, Avantage aux tests de Perception
+- **Capacités obtenues**: Indomptable, Serment de protection, Posture de garde
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Umbo du gardien, Anneau des serments, Bottes de l'inébranlable
 
 ## Séquence 4 — Chasseur de démons
@@ -83,6 +83,6 @@ Groupe: Insomniaque · Ramasseur de cadavres · Combattant
 - **Ingrédient secondaire**: Ambre renfermant un insecte ancien
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Zombie (Acte 3), Gantelet noir Ignur (Acte 3)
-- **Changements corporels**: Maximum de points de vie +18, Spiritualité +5, Classe d'armure +1, Limite de poids transportable ×1.5
+- **Changements corporels**: Maximum de points de vie +18, Spiritualité +5, Classe d'armure +1, Limite de poids transportable ×1.5, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Lame d'argent, Forme de mercure, Dissimulation lumineuse
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Épée longue de mercure, Cœur de mercure, Cuirasse d'écailles d'argent

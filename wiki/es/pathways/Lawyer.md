@@ -18,7 +18,7 @@ Grupo: Abogado · Árbitro
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Lur Jox (Acto 1), Guardia de piedra Kur (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +5, Ventaja en pruebas de Persuasión, Iniciativa +1, Competencia en Persuasión, Ventaja en pruebas de Perspicacia, Debilidad: Desventaja en pruebas de Atletismo
-- **Habilidades obtenidas**: Resquicio en el orden, Protesto, Resquicio legal, Refutación, Elocuencia
+- **Habilidades obtenidas**: Resquicio en el orden, Protesto, Refutación
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Pluma buscalagunas, Alfiler de corbata de lengua de plata, Anillo del alegato
 
 ## Secuencia 8 — Salvaje
@@ -29,7 +29,7 @@ Grupo: Abogado · Árbitro
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Nere (Tirano) (Acto 1), Novicio Grumm (Acto 1), Sargento Thrinn (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Fuerza +1, Ventaja en pruebas de Intimidación, Competencia en Atletismo, Pruebas de Intimidación +2
-- **Habilidades obtenidas**: Resiliencia bárbara, Cuerpo salvaje, Golpe salvaje, Rugido del Salvaje
+- **Habilidades obtenidas**: Resiliencia bárbara, Cuerpo salvaje
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Mano del miedo, Collar de colmillos, Cinta rugiente
 
 ## Secuencia 7 — Sobornador
@@ -39,8 +39,8 @@ Grupo: Abogado · Árbitro
 - **Ingrediente auxiliar**: Jugo de estramonio dorado
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Espectro Rencoroso (Acto 2), Vengador justiciero (Acto 2)
-- **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Ventaja en pruebas de Engaño, Competencia en Engaño, Pruebas de Persuasión +2
-- **Habilidades obtenidas**: Soborno: debilitar, Soborno: hechizar, Inducir confianza, Soborno: arrogancia, Soborno: vínculo
+- **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Carisma +1, Ventaja en pruebas de Engaño, Competencia en Engaño, Pruebas de Persuasión +2
+- **Habilidades obtenidas**: Soborno: debilitar, Soborno: hechizar, Soborno: arrogancia, Soborno: vínculo
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Moneda dorada, Libro de sobornos, Guantes de terciopelo
 
 ## Secuencia 6 — Barón de la Corrupción
@@ -50,8 +50,8 @@ Grupo: Abogado · Árbitro
 - **Ingrediente auxiliar**: Sangre de babuino de rostro humano
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Yurgir (orthon) (Acto 2), Wobb (Acto 3), Vigía del Fuego Infernal (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, CD de salvación de conjuros +1, Ventaja en salvaciones de Carisma, Competencia en Intimidación, Pruebas de Perspicacia +2
-- **Habilidades obtenidas**: Distorsión: trayectoria, Distorsión: sello, Distorsión: palabra, Corrupción
+- **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Acción adicional +1, CD de salvación de conjuros +1, Ventaja en salvaciones de Carisma, Competencia en Intimidación, Pruebas de Perspicacia +2
+- **Habilidades obtenidas**: Distorsión: trayectoria, Distorsión: palabra, Corrupción
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de sello podrido, Media máscara retorcida, Espada oxidada del barón
 
 ## Secuencia 5 — Mentor del Desorden
@@ -72,8 +72,8 @@ Grupo: Abogado · Árbitro
 - **Ingrediente auxiliar**: Uñas de sombra fantasmal con cara de gato
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Cambion vengativo (Acto 3), Puño de Perdición Gudrun (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Resistencia al daño Necrótico, Competencia en Historia, Pruebas de Intimidación +2
-- **Habilidades obtenidas**: Dádiva, Lanzar soborno, Aprovechar, Amplificar, Distorsionar la medida
+- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Acciones +1, Resistencia al daño Necrótico, Competencia en Historia, Pruebas de Intimidación +2
+- **Habilidades obtenidas**: Aprovechar, Amplificar, Distorsionar la medida
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Blasón del Conde Caído, Guantes de la concesión, Monóculo de medición
 
 ## Secuencia 3 — Mago Frenético
@@ -83,6 +83,6 @@ Grupo: Abogado · Árbitro
 - **Ingrediente auxiliar**: Dientes de hombre simio violento
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Gortash (Señor de la Tiranía) (Acto 3), Sepulturero Karcen (Acto 3), Guantelete negro Uva (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, CD de salvación de conjuros +1
+- **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Frenesí, Inversión de reglas, Veredicto de los Caídos
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Tambor del frenesí, Fetiche del veredicto caído, Pelaje del chamán

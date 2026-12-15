@@ -18,7 +18,7 @@ Gruppe: Seher · Lehrling · Dieb
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Jarg (Akt 1), Vol (Akt 1)
 - **Körperliche Veränderungen**: Spiritualität +6, Bewegungsrate +3 m, Vorteil bei Würfen auf Nachforschungen, Geübt: Akrobatik, Vorteil bei Würfen auf Arkane Kunde, Schwäche: Nachteil bei Rettungswürfen auf Stärke
-- **Erhaltene Fähigkeiten**: Vielseitigkeit des Lehrlings, Durch Türen gehen, Tür öffnen, Spirituelle Wahrnehmung, Spiritualitätsgeschoss
+- **Erhaltene Fähigkeiten**: Vielseitigkeit des Lehrlings, Durch Türen gehen, Tür öffnen, Spirituelle Wahrnehmung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schlüsselloser Schlüsselring, Türkreide, Graue Kapuze des Lehrlings
 
 ## Sequenz 8 — Trickmeister
@@ -28,8 +28,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Ätherisches Hainbuchenöl
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Lava-Elementar (Akt 1), Belebte Rüstung (Akt 1)
-- **Körperliche Veränderungen**: Spiritualität +5, Sprungweite ×1.5, Vorteil bei Würfen auf Fingerfertigkeit, Geübt: Fingerfertigkeit, Vorteil bei Würfen auf Auftreten
-- **Erhaltene Fähigkeiten**: Trick, Trick: Plätze tauschen, Trick: Blenden
+- **Körperliche Veränderungen**: Spiritualität +5, Vorteil bei Würfen auf Fingerfertigkeit, Geübt: Fingerfertigkeit, Vorteil bei Würfen auf Auftreten
+- **Erhaltene Fähigkeiten**: Trick, Trick: Plätze tauschen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Armband des Reisenden, Doppelköpfige Münze, Funkensprühende Handschuhe
 
 ## Sequenz 7 — Astrologe
@@ -39,8 +39,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Essenz eines Astrologen
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Veteranenkrieger Ma'athal (Akt 2), Veteranenplünderer Nimba'as (Akt 2)
-- **Körperliche Veränderungen**: Spiritualität +6, Würfe auf Arkane Kunde +4, Initiative +1, Geübt: Motiv erkennen
-- **Erhaltene Fähigkeiten**: Horoskop, Störung, Schutz der Sterne
+- **Körperliche Veränderungen**: Spiritualität +6, Intelligenz +1, Würfe auf Arkane Kunde +4, Initiative +1, Geübt: Motiv erkennen
+- **Erhaltene Fähigkeiten**: Horoskop, Störung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Gefaltete Sternkarte, Sternenlicht-Umhang, Meteoritensplitter-Ring
 
 ## Sequenz 6 — Schreiber
@@ -50,8 +50,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Essenz eines Schreibers
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Farlin (Akt 3), Faust Starrlet (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +6, Vorteil bei Würfen auf Geschichte, Bewegungsrate +1.5 m, Geübt: Geschichte, Würfe auf Nachforschungen +2
-- **Erhaltene Fähigkeiten**: Aufzeichnung, Observation, Glyphenschutz, Siegelglyphe
+- **Körperliche Veränderungen**: Spiritualität +6, Intelligenz +1, Vorteil bei Würfen auf Geschichte, Bewegungsrate +1.5 m, Geübt: Geschichte, Würfe auf Nachforschungen +2
+- **Erhaltene Fähigkeiten**: Aufzeichnung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Feder des Schreibers, Beobachtungsmonokel, Glyphenmantel
 
 ## Sequenz 5 — Reisender
@@ -61,7 +61,7 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Essenz eines Reisenden
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Pikk (Akt 3), Harfner Geraldus (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +6, Bewegungsrate +3 m, Halber Fallschaden, Tragekapazität ×1.25, Geübt: Überleben, Vorteil bei Würfen auf Wahrnehmung, Schwäche: Nachteil bei Rettungswürfen auf Konstitution
+- **Körperliche Veränderungen**: Spiritualität +6, Bonusaktion +1, Bewegungsrate +3 m, Halber Fallschaden, Tragekapazität ×1.25, Geübt: Überleben, Vorteil bei Würfen auf Wahrnehmung, Schwäche: Nachteil bei Rettungswürfen auf Konstitution
 - **Erhaltene Fähigkeiten**: Räumliches Ausweichen, Reisen, Blinzeln, Unsichtbare Hand
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Kompass ohne Nadel, Stiefel der Verirrten, Einzelner leerer Handschuh
 
@@ -72,8 +72,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Essenz eines Geheimnis-Zauberers
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Veteran-Gish Ghush'ins (Akt 3), Banes Faust Frode (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +6, Zauberrettungs-SG +1, Sprungweite ×1.5, Geübt: Naturkunde, Würfe auf Arkane Kunde +2
-- **Erhaltene Fähigkeiten**: Illusionäre Türbarriere, Raumsiegel, Raumschnitt, Raumverhüllung
+- **Körperliche Veränderungen**: Spiritualität +6, Aktionen +1, Zauberrettungs-SG +1, Geübt: Naturkunde, Würfe auf Arkane Kunde +2
+- **Erhaltene Fähigkeiten**: Raumsiegel, Raumriss, Raumverhüllung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Kiste des gefalteten Raums, Raumspalter-Schwert, Mantel der bodenlosen Taschen
 
 ## Sequenz 3 — Wanderer
@@ -83,6 +83,6 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Eiter einer Wandernden Haut
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Fischköder Arno (Akt 3), Schwarzer Panzerhandschuh Borri Paver (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +7, Bewegungsrate +3 m, Immun gegen Festgesetzt, Schwäche: Rüstungsklasse -1
-- **Erhaltene Fähigkeiten**: Astralwanderung, Sternentor, Weg des Wanderers
+- **Körperliche Veränderungen**: Spiritualität +7, Bewegungsrate +3 m, Immun gegen Festgesetzt, Alle Schwächen der Sequenzen dieses Pfades verschwinden
+- **Erhaltene Fähigkeiten**: Astralwanderung, Sternentor
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sternentor-Schlüssel, Sternenstaub-Umhang, Kreisender Ring

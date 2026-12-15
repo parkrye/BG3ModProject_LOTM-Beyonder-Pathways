@@ -18,11 +18,11 @@ _**Aviso de spoilers**: incluye nombres de secuencias e ingredientes de la novel
 | Caso | Resultado |
 |---|---|
 | Siguiente secuencia | Lote de habilidades (cambios corporales, Espiritualidad, habilidades) + pasiva de secuencia |
-| Misma secuencia o inferior | Solo un poco de Espiritualidad y riesgo de locura permanente |
-| Saltarse secuencias | Cada paso saltado dispara el riesgo de perder el control, además del riesgo de locura permanente |
-| Cambiar de camino | Solo es seguro dentro del mismo grupo y en secuencia 4 o superior; si no, rechazo de la Característica |
-| Perder el control | El riesgo sube si no has digerido del todo, estás por debajo del nivel recomendado o te saltas secuencias. Te conviertes en un monstruo hostil; derrótalo para recuperarte |
-| Tragar ingredientes crudos | Ingrediente principal: pérdida de cordura y locura permanente / Característica: pérdida de control y locura permanente |
+| Misma secuencia o inferior | Solo un poco de Espiritualidad. Mezcla leve: Locura moderada de grado 2 + locura permanente |
+| Saltarse secuencias | Un paso: Locura moderada de grado 2; dos o más: Locura grave de grado 2. Además, una locura permanente |
+| Cambiar de camino | Camino adyacente (mismo grupo, secuencia 4 o superior): Locura moderada de grado 2; si no, Locura grave de grado 2 + rechazo de la Característica |
+| Combinado | Mezcla o salto grave junto con cualquier otra cosa: Locura grave de grado 3. Sin penalización por digestión incompleta o nivel bajo |
+| Tragar ingredientes crudos | Ingrediente principal: Locura grave de grado 2 y locura permanente / Característica: Locura grave de grado 3 y locura permanente |
 
 ## Digestión (método de actuación)
 
@@ -34,4 +34,4 @@ Los descansos largos, usar habilidades del camino (las dos primeras veces entre 
 |---|---|---|---|---|---|---|---|
 | Nivel | 1 | 5 | 8 | 11 | 14 | 17 | 20 |
 
-Los niveles superiores a 12 requieren un mod que amplíe el límite, como UnlockLevelCurve (sin él puedes beber igualmente, pero el riesgo de perder el control es mayor).
+Los niveles superiores a 12 requieren un mod que amplíe el límite, como UnlockLevelCurve (sin él puedes beber igualmente, y beber por debajo del nivel no se penaliza).

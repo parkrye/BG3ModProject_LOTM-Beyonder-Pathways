@@ -18,7 +18,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Booyahg gobelin (Acte 1), Méphite de magma (Acte 1)
 - **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Avantage aux tests de Représentation, Résistance aux dégâts radiants, Maîtrise des représentations, Avantage aux tests de Persuasion, Faiblesse : Désavantage aux tests de Discrétion
-- **Capacités obtenues**: Hymne, Chant de courage, Chant d'inspiration, Petit rayon de soleil
+- **Capacités obtenues**: Louange, Hymne, Chant de courage
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Livret d'hymnes, Anneau de la lumière de l'aube, Gants de choriste
 
 ## Séquence 8 — Suppliant de la lumière
@@ -28,8 +28,8 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Tournesol à bord doré
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Méphite de magma (Acte 1), Méphite de magma (Acte 1)
-- **Changements corporels**: Maximum de points de vie +4, Spiritualité +4, Avantage aux tests de Religion, Maîtrise de la religion, Tests de Religion +2
-- **Capacités obtenues**: Appeler la lumière, Purification, Rayon solaire
+- **Changements corporels**: Maximum de points de vie +4, Spiritualité +4, Charisme +1, Avantage aux tests de Religion, Maîtrise de la religion, Tests de Religion +2
+- **Capacités obtenues**: Réponse de la lumière, Appeler la lumière, Purification
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lampe de supplique, Bourse de sel purificateur, Diadème de tournesols
 
 ## Séquence 7 — Grand Prêtre solaire
@@ -40,7 +40,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Tireur d'élite reconstitué (Acte 2), Duelliste reconstitué (Acte 2)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Avantage aux jets de sauvegarde de Charisme, Classe d'armure +1, Maîtrise de la médecine, Avantage aux tests de Perspicacité
-- **Capacités obtenues**: Frappe solaire, Feu du rayonnement, Lame purificatrice, Serment sacré, Bénédiction du Grand Prêtre solaire
+- **Capacités obtenues**: Feu du rayonnement, Lame purificatrice, Halo solaire, Serment sacré
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Broche solaire, Lampe à flamme dorée, Étole des serments
 
 ## Séquence 6 — Notaire
@@ -50,8 +50,8 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Jus de l'arbre du pacte spirituel du rayonnement
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Poing Arrinye (Acte 3), Poing Norys (Acte 3)
-- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Tests de Persuasion +2, Maîtrise de l'histoire, Tests de Perspicacité +2
-- **Capacités obtenues**: Corps du Soleil, Déclarer nul : sort, Déclarer valide, Déclarer nul, Certifier
+- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Action bonus +1, Tests de Persuasion +2, Maîtrise de l'histoire, Tests de Perspicacité +2
+- **Capacités obtenues**: Corps du Soleil, Déclarer nul : sort, Déclarer valide, Déclarer nul
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau-sceau de notaire, Gants à plume d'or, Masse d'armes de validité
 
 ## Séquence 5 — Prêtre de la lumière
@@ -61,8 +61,8 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Romarin
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Poing Saunder (Acte 3), Garde d'acier (Acte 3)
-- **Changements corporels**: Maximum de points de vie +6, Spiritualité +5, Résistance aux dégâts nécrotiques, DD des sorts +1, Maîtrise : Intimidation, Tests de Persuasion +2
-- **Capacités obtenues**: Lumière sacrée, Lumière purificatrice, Explosion de rayonnement
+- **Changements corporels**: Maximum de points de vie +6, Spiritualité +5, Résistance aux dégâts nécrotiques, Degré de difficulté des sorts +1, Maîtrise : Intimidation, Tests de Persuasion +2
+- **Capacités obtenues**: Lumière sacrée, Lumière purificatrice
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Ostensoir de lumière sacrée, Habit de radiance, Œil de cristal purificateur
 
 ## Séquence 4 — Sans-Ombre
@@ -72,7 +72,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Liquide de roche de brillance sacrée
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Élémentaire de l'air (Acte 3), Poing guérisseur Darbonna (Acte 3)
-- **Changements corporels**: Maximum de points de vie +8, Spiritualité +5, Immunisé : Effrayé, Maîtrise de la perception, Avantage aux tests de Perception
+- **Changements corporels**: Maximum de points de vie +8, Spiritualité +5, Actions +1, Immunisé : Effrayé, Maîtrise de la perception, Avantage aux tests de Perception
 - **Capacités obtenues**: Lance de lumière, Domaine de lumière, Armure de lumière, Soleil ardent
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cape sans ombre, Coutille de lumière, Cadran solaire de midi
 
@@ -83,6 +83,6 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Sang de géant radiant
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Myrmidon de l'air (Acte 3), Feloguard Maeve (Acte 3)
-- **Changements corporels**: Maximum de points de vie +9, Spiritualité +6, Classe d'armure +1, Initiative +2
+- **Changements corporels**: Maximum de points de vie +9, Spiritualité +6, Classe d'armure +1, Initiative +2, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Lumière de la justice, Déclaration de justice, Condamnation
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Poids de la justice, Gantelet de condamnation, Couronne du zénith

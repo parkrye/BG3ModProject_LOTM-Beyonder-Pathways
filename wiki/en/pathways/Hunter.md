@@ -18,7 +18,7 @@ Group: Hunter · Assassin
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Tracker (Act 1), Goblin Tracker (Act 1)
 - **Body changes**: Maximum Hit Points +4, Spirituality +4, Advantage on Survival checks, Initiative +2, Survival Proficiency, Advantage on Perception checks, Weakness: Disadvantage on Stealth checks
-- **Abilities gained**: Mark Prey, Set Trap, Tracking, Toss Embers
+- **Abilities gained**: Trail of the Prey, Mark Prey, Set Trap
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hunting Horn, Snare Gloves, Ember Tinder Pouch
 
 ## Sequence 8 — Provoker
@@ -28,8 +28,8 @@ Group: Hunter · Assassin
 - **Supplementary ingredient**: Distilled Liquor
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Flind (Gnoll Pack Leader) (Act 1), Gnoll Flesh Gnawer (Act 1), Gnoll Hunter (Act 1)
-- **Body changes**: Maximum Hit Points +5, Spirituality +3, Advantage on Intimidation checks, Performance Proficiency, Intimidation checks +2
-- **Abilities gained**: Provoke, Mock, Gaslighting
+- **Body changes**: Maximum Hit Points +5, Spirituality +3, Strength +1, Advantage on Intimidation checks, Performance Proficiency, Intimidation checks +2
+- **Abilities gained**: Challenge, Provoke
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Mocking Half-Mask, Red Bullfighter's Cape, Forked Tongue Brooch
 
 ## Sequence 7 — Pyromaniac
@@ -39,8 +39,8 @@ Group: Hunter · Assassin
 - **Supplementary ingredient**: Fire Salamander Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Minthara (Plots and War) (Act 1), Ch'r'ai Tska'an (Act 2), Justiciar Avenger (Act 2)
-- **Body changes**: Maximum Hit Points +6, Spirituality +4, Resistant to Fire Damage, Intimidation proficiency, Advantage on Athletics checks
-- **Abilities gained**: Hurl Flame, Flame Weapon, Flame Crows, Flame Spear, Wall of Fire
+- **Body changes**: Maximum Hit Points +6, Spirituality +4, Bonus Action +1, Resistant to Fire Damage, Intimidation proficiency, Advantage on Athletics checks
+- **Abilities gained**: Hurl Flame, Flame Weapon, Flame Crows
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Charred Sickle Blade, Arsonist's Matchbox, Crow Feather Longbow
 
 ## Sequence 6 — Conspirer
@@ -51,7 +51,7 @@ Group: Hunter · Assassin
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Soxx (Act 3), Death's Head of Bhaal Spaulder (Act 3)
 - **Body changes**: Maximum Hit Points +7, Spirituality +4, Advantage on Insight checks, Initiative +1, Deception Proficiency, Insight checks +2
-- **Abilities gained**: Oil Trap, Sow Discord, Reconnaissance
+- **Abilities gained**: Fog of War, Command, Flame Spear, Wall of Fire
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Schemer's Ledger, Scouting Monocle, Oiled Cloak
 
 ## Sequence 5 — Reaper
@@ -62,7 +62,7 @@ Group: Hunter · Assassin
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Woyy (Act 3), Steel Watcher (Act 3)
 - **Body changes**: Maximum Hit Points +8, Spirituality +4, Critical Hit range +1, Movement speed +1.5 m, Stealth Proficiency, Survival checks +2
-- **Abilities gained**: Flame Shift, Reap, Slaughter
+- **Abilities gained**: Reap, Flame Shift, Slaughter
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Reaper's Sickle, Butcher's Apron, Ash-Walker Boots
 
 ## Sequence 4 — Iron-blooded Knight
@@ -72,8 +72,8 @@ Group: Hunter · Assassin
 - **Supplementary ingredient**: Boiling Lava
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Ulma (Act 3), Manip Cragbender (Act 3)
-- **Body changes**: Maximum Hit Points +10, Spirituality +4, Armour Class +1, Immune to Frightened, Persuasion Proficiency, Intimidation checks +2
-- **Abilities gained**: Iron-Blooded Bond, Iron-Blooded Banner, Command, Iron-Blooded Weapon, Fire and Steel
+- **Body changes**: Maximum Hit Points +10, Spirituality +4, Actions +1, Armour Class +1, Immune to Frightened, Persuasion Proficiency, Intimidation checks +2
+- **Abilities gained**: Iron-Blooded Bond, Iron-Blooded Banner, Iron-Blooded Weapon, Fire and Steel
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Iron and Blood Breastplate, Iron and Blood Banner Glaive, Iron Ring of Bonds
 
 ## Sequence 3 — War Bishop
@@ -83,6 +83,6 @@ Group: Hunter · Assassin
 - **Supplementary ingredient**: Bipolar Centaur's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Fist Creekrider (Act 3), Iron Consul Underbite Yoonce (Act 3)
-- **Body changes**: Maximum Hit Points +12, Spirituality +5, Strength +1, Critical Hit range +1
+- **Body changes**: Maximum Hit Points +12, Spirituality +5, Strength +1, Critical Hit range +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Legion Empowerment, Focused Might, Flames of War
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: War Bishop's Mitre, Censer of War, Legion Feather Mantle

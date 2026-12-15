@@ -17,8 +17,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Rotwein
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Goblin-Krieger (Akt 1), Goblin-Frömmler (Akt 1)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +5, Vorteil bei Würfen auf Religion, Resistenz gegen Nekrotischen Schaden, Geübt: Religion, Würfe auf Religion +2, Schwäche: Nachteil bei Rettungswürfen auf Weisheit (Flüstern)
-- **Erhaltene Fähigkeiten**: Opfergabe und Offenbarung, Opfer darbringen, Blick des Grauens, Flehen, Dorn des Flüsterns
+- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +5, Vorteil bei Würfen auf Religion, Resistenz gegen Nekrotischen Schaden, Geübt: Religion, Würfe auf Religion +2, Schwäche: Nachteil bei Rettungswürfen auf Weisheit
+- **Erhaltene Fähigkeiten**: Opfergabe und Offenbarung, An Flüstern gewöhnte Ohren, Opfer darbringen, Bitte um geheimes Wissen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Versiegelte Bittschrift, Opfermesser, Gebetsaugenbinde
 
 ## Sequenz 8 — Lauscher
@@ -29,7 +29,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Maske der Rache (Akt 1), Uralter Schlamm-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Vorteil bei Würfen auf Wahrnehmung, Geübt: Wahrnehmung, Vorteil bei Würfen auf Motiv erkennen
-- **Erhaltene Fähigkeiten**: Wahnsinniges Lernen, Flüstern des Wahnsinns, Lauschen
+- **Erhaltene Fähigkeiten**: Geheimes Flüstern, Flüstern des Wahnsinns
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Messing-Hörrohr, Bekritzeltes Schriftfragment, Ring der zungenlosen Glocke
 
 ## Sequenz 7 — Einsiedler
@@ -40,7 +40,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Verfluchter Kuo-Toa-Häuptling (Akt 2), Justiziar-Seelenjäger (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Vorteil bei Würfen auf Heimlichkeit, Dunkelsicht 12 m, Geübt: Heimlichkeit, Würfe auf Heimlichkeit +2
-- **Erhaltene Fähigkeiten**: Schattentarnung, Schattengleiten, Schattenstich
+- **Erhaltene Fähigkeiten**: Schattentarnung, Schattengleiten
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Blutblume, Schattengewebter Umhang, Schattenheft
 
 ## Sequenz 6 — Rosenbischof
@@ -50,8 +50,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Symbiotische Ranke des Unsterblichen Fleischpilzes
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Jüngerin Z'rell (Henkerin) (Akt 2), Fidelian Lamona (Akt 3), Faust Taraji (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Vorteil bei Würfen auf Überzeugen, Zauberrettungs-SG +1, Geübt: Heilkunde, Würfe auf Überzeugen +2
-- **Erhaltene Fähigkeiten**: Fleischexplosion, Fleischregeneration, Fleischversteck
+- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Bonusaktion +1, Charisma +1, Fleischverkleidung (Verkleidung + temporäre TP), Zauberrettungs-SG +1, Geübt: Heilkunde, Vorteil bei Würfen auf Überzeugen
+- **Erhaltene Fähigkeiten**: Fleischersatz, Fleischregeneration, Fleischversteck
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Fleischrosen-Brosche, Handschuhe mit inneren Dornen, Geflickte Hautrobe
 
 ## Sequenz 5 — Hirte
@@ -61,8 +61,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Blut eines Herdenhüters
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Rachsüchtiger Cambion (Akt 3), Stahlwächter (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Resistent gegen Giftschaden., Geübt: Mit Tieren umgehen, Vorteil bei Würfen auf Einschüchtern
-- **Erhaltene Fähigkeiten**: Seelenhüten, Seelen freilassen, Seelenkraft, Verschlingen
+- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Resistent gegen Giftschaden., Würfe auf Überzeugen +2, Geübt: Mit Tieren umgehen, Vorteil bei Würfen auf Einschüchtern
+- **Erhaltene Fähigkeiten**: Seelenhüten, Seelenersatz, Seelenbrand, Verschlingen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schwarzer Hirtenstab, Glocke des verlorenen Schafs, Maske des zerrissenen Mundes
 
 ## Sequenz 4 — Schwarzer Ritter
@@ -72,8 +72,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Schwarze Flüssigkeit eines Schattenritters
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Rachsüchtiger Cambion (Akt 3), Banes Faust Volgu Drak (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Rüstungsklasse +1, Stärke +1, Geübt: Athletik, Würfe auf Einschüchtern +2
-- **Erhaltene Fähigkeiten**: Eid des Schwarzen Ritters, Spaltschlag des Schwarzen Ritters, Schattenkäfig, Teppich aus Fleisch und Blut
+- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Aktionen +1, Rüstungsklasse +1, Stärke +1, Geübt: Athletik, Würfe auf Einschüchtern +2
+- **Erhaltene Fähigkeiten**: Eid des Schwarzen Ritters, Schattenkäfig, Schleier aus Fleisch und Blut
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Eidbeschriftetes Langschwert, Käfiglaterne, Blutverkrustete Plattenrüstung
 
 ## Sequenz 3 — Dreihaupt-Templer
@@ -83,6 +83,6 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Blut eines Herdenherrschers
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Godey (Akt 3), Schwarzer Panzerhandschuh Mohlen (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Rüstungsklasse +1, Immun gegen Verängstigt
-- **Erhaltene Fähigkeiten**: Kunst des Schattentauschs, Dreifaltiges Hüten, Dreifaltiger Spaltschlag
+- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Rüstungsklasse +1, Immun gegen Verängstigt, Alle Schwächen der Sequenzen dieses Pfades verschwinden
+- **Erhaltene Fähigkeiten**: Kunst des Schattentauschs, Trinitisierung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Dreifaltiges Reliquiar, Gegabelter Krummsäbel, Schattendouble-Umhang

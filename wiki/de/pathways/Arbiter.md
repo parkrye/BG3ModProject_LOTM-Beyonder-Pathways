@@ -18,7 +18,7 @@ Gruppe: Anwalt · Schlichter
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Goblin-Scharfauge (Akt 1), Bellar (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Vorteil bei Würfen auf Einschüchtern, Vorteil bei Rettungswürfen auf Weisheit, Geübt: Überzeugen, Vorteil bei Würfen auf Motiv erkennen, Schwäche: Nachteil bei Würfen auf Täuschen
-- **Erhaltene Fähigkeiten**: Robustheit, Schlichten, Anklagen, Autorität, Tadel
+- **Erhaltene Fähigkeiten**: Robustheit, Würde des Schlichters, Schlichten, Anklagen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Armbinde des Schlichters, Richterhammer-Ring, Gerichtshandschuhe
 
 ## Sequenz 8 — Ordnungshüter
@@ -28,8 +28,8 @@ Gruppe: Anwalt · Schlichter
 - **Nebenzutat**: Blut eines Silbernen Kriegsbären
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Hauptmann der Krippe (Githyanki) (Akt 1), Belebte Rüstung (Akt 1), Belebte Rüstung (Akt 1)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +4, Rüstungsklasse +1, Übung in Nachforschungen, Vorteil bei Würfen auf Wahrnehmung
-- **Erhaltene Fähigkeiten**: Zuständigkeitsbereich, Verfolgung, Überwachung
+- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +4, Charisma +1, Rüstungsklasse +1, Übung in Nachforschungen, Vorteil bei Würfen auf Wahrnehmung
+- **Erhaltene Fähigkeiten**: Überwachung, Zuständigkeitsbereich
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Peitsche des Geistes, Streifenlaterne, Ordnungshüterstiefel
 
 ## Sequenz 7 — Verhörer
@@ -50,8 +50,8 @@ Gruppe: Anwalt · Schlichter
 - **Nebenzutat**: Zähne eines seltsam gemusterten Riesentigers
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Aufseher der Türme des Mondaufgangs (Akt 2), Justiziar-Kreuzritter Nightmist (Akt 3), Faust Meadows (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +7, Spiritualität +5, Zauberrettungs-SG +1, Immun gegen Bezaubert, Geübt: Geschichte, Vorteil bei Würfen auf Überzeugen
-- **Erhaltene Fähigkeiten**: Urteil, Freispruch, Geldstrafe
+- **Körperliche Veränderungen**: Trefferpunktemaximum +7, Spiritualität +5, Bonusaktion +1, Zauberrettungs-SG +1, Immun gegen Bezaubert, Geübt: Geschichte, Vorteil bei Würfen auf Überzeugen
+- **Erhaltene Fähigkeiten**: Urteil
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Robe des Richters, Hammer des Urteils, Freispruchurkunde
 
 ## Sequenz 5 — Strafritter
@@ -62,8 +62,8 @@ Gruppe: Anwalt · Schlichter
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Breva Brightmoon (Akt 3), Banes Faust Bagdog (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +5, Rüstungsklasse +1, Geübt: Athletik, Würfe auf Einschüchtern +2
-- **Erhaltene Fähigkeiten**: Disziplinarschlag, Verfolgende Disziplin, Bestrafung
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Panzerhandschuh der Disziplin, Kürass des Strafritters, Verfolgungssporen
+- **Erhaltene Fähigkeiten**: Maßregelung, Verfolgende Disziplin
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Panzerhandschuh der Disziplin, Kürass des Strafritters
 
 ## Sequenz 4 — Gebotsmagier
 
@@ -72,9 +72,9 @@ Gruppe: Anwalt · Schlichter
 - **Nebenzutat**: Blut eines Maskenelfen
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Veteran-Gish Zhendila (Akt 3), Banes Faust Anouk (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +5, Vorteil bei Rettungswürfen auf Charisma, Geübt: Arkane Kunde, Vorteil bei Würfen auf Geschichte
+- **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +5, Aktionen +1, Vorteil bei Rettungswürfen auf Charisma, Geübt: Arkane Kunde, Vorteil bei Würfen auf Geschichte
 - **Erhaltene Fähigkeiten**: Gesetzesvollzug, Massenurteil, Entziehen, Distanz tilgen
-- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Gesetzbuchfragment, Fessel des Entzugs, Mantel des Präzedenzfalls
+- **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Verfolgungssporen, Gesetzbuchfragment, Fessel des Entzugs, Mantel des Präzedenzfalls
 
 ## Sequenz 3 — Chaosjäger
 
@@ -83,6 +83,6 @@ Gruppe: Anwalt · Schlichter
 - **Nebenzutat**: Haar eines Bronzeelfen
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Ch'r'ai Har'rak (Akt 3), Schwarzer Panzerhandschuh Ifran (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +6, Zauberrettungs-SG +1
+- **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +6, Zauberrettungs-SG +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Großer Entzug, Chaos-Hinrichtung, Ordnung wiederherstellen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Großschwert der Hinrichtung, Glocke der Ordnung, Helm des Chaosjägers

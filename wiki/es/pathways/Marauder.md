@@ -18,7 +18,7 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Torturador Spike (Acto 1), Barton (Acto 1), Garias (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +5, Ventaja en pruebas de Juego de manos, Iniciativa +1, Competencia en Juego de manos, Pruebas de Juego de manos +2, Debilidad: Capacidad de carga ×0.9
-- **Habilidades obtenidas**: Ojos y manos del Merodeador, Saqueo, Manejo del cuchillo, Pies ligeros
+- **Habilidades obtenidas**: Ojos y manos del Merodeador, Saqueo
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Guantes de carterista, Zapatos silenciosos, Anillo de dueño desconocido
 
 ## Secuencia 8 — Estafador
@@ -28,8 +28,8 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Lágrimas ajenas
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Buthir (Acto 1), Fezzerk (Acto 1)
-- **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Ventaja en pruebas de Engaño, Competencia en Engaño, Pruebas de Engaño +2
-- **Habilidades obtenidas**: Desviar pensamientos, Estafa, Manos rápidas
+- **Cambios corporales**: Puntos de golpe máximos +2, Espiritualidad +4, Destreza +1, Ventaja en pruebas de Engaño, Competencia en Engaño, Pruebas de Engaño +2
+- **Habilidades obtenidas**: Desviar pensamientos
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Dedo cercenado, Dados cargados, Colgante de lengua de plata
 
 ## Secuencia 7 — Criptólogo
@@ -39,8 +39,8 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Sangre de esfinge
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Enano maldito por las sombras (Acto 2), Humano maldito por las sombras (Acto 2)
-- **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Ventaja en pruebas de Investigación, Ventaja en las pruebas de Sigilo, Competencia en Investigación, Pruebas de Investigación +2
-- **Habilidades obtenidas**: Descifrado, Doble fantasmal, Dolor fantasma, Ocultación ilusoria
+- **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Acción adicional +1, Ventaja en pruebas de Investigación, Ventaja en las pruebas de Sigilo, Competencia en Investigación, Pruebas de Investigación +2
+- **Habilidades obtenidas**: Descifrado, Doble fantasmal, Puntos débiles descifrados, Ocultación ilusoria
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anteojos de cifrado, Fragmento del espejo partido, Capa de niebla
 
 ## Secuencia 6 — Ladrón del Fuego
@@ -61,8 +61,8 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Sangre de rata devoradora de sueños
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Olfaith Olumssdottir (Acto 3), Vigía del Fuego Infernal (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Ventaja en salvaciones de Inteligencia, Competencia en Perspicacia, Pruebas de Sigilo +2
-- **Habilidades obtenidas**: Robar pensamientos, Implante onírico, Olvido
+- **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Inteligencia +1, Ventaja en salvaciones de Inteligencia, Competencia en Perspicacia, Pruebas de Sigilo +2
+- **Habilidades obtenidas**: Saqueo de dolor, Robar pensamientos, Implante onírico, Transferir el dolor
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Diadema de red de sueños, Tarro de pensamientos, Velo del olvido
 
 ## Secuencia 4 — Parásito
@@ -72,8 +72,8 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Secreción de insecto maligno títere
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Cambion vengativo (Acto 3), Puño Sanador Pagnola (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Rango de crítico +1, Iniciativa +2, Competencia en Persuasión, Pruebas de Sigilo +2
-- **Habilidades obtenidas**: Robo de cuerpo, Parasitar, Saqueo de vitalidad
+- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Acciones +1, Rango de crítico +1, Iniciativa +2, Competencia en Persuasión, Pruebas de Sigilo +2
+- **Habilidades obtenidas**: Robo de cuerpo, Parasitar, Parasitar enemigo
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de sanguijuela, Máscara del rostro prestado, Cueros que respiran por la espina
 
 ## Secuencia 3 — Mentor del Engaño
@@ -83,6 +83,6 @@ Grupo: Vidente · Aprendiz · Merodeador
 - **Ingrediente auxiliar**: Sudario de micelio de sacerdote blasfemo
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Phase (Acto 3), Asesino Impío Rycke (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, Ventaja en salvaciones de Sabiduría, CD de salvación de conjuros +1
+- **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +6, Ventaja en salvaciones de Sabiduría, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Engañar a las leyes, Gran engaño, Error de juicio
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corona falsa, Balanza inclinada, Cimitarra traicionera

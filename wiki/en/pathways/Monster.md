@@ -17,8 +17,8 @@ Group: Monster
 - **Supplementary ingredient**: Ordinary Four-Leaf Clover
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Brawler Brek (Act 1), Goblin Devout (Act 1)
-- **Body changes**: Maximum Hit Points +1, Spirituality +6, Initiative +2, Advantage on Perception checks, Perception Proficiency, Advantage on Insight checks, Weakness: Disadvantage on Strength Saving Throws
-- **Abilities gained**: Fate Value, Range of Luck, Glimpse the Future, Touch of Luck, Jinx, Arrow of Misfortune
+- **Body changes**: Maximum Hit Points +1, Spirituality +10, Initiative +5, Advantage on Perception checks, Perception Proficiency, Advantage on Insight checks, Weakness: Disadvantage on Strength saves
+- **Abilities gained**: Fate Value, Range of Luck, Omen Sense, Abnormal Inspiration
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Cracked Compass, Four-Leaf Locket, Crow Feather Ring
 
 ## Sequence 8 — Robot
@@ -28,8 +28,8 @@ Group: Monster
 - **Supplementary ingredient**: Young Unicorn Blood
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Minotaur (Act 1), Minotaur (Act 1)
-- **Body changes**: Maximum Hit Points +1, Spirituality +5, Armour Class +1, Resistant to Lightning Damage, Investigation proficiency, Advantage on Arcana checks
-- **Abilities gained**: Robotic Precision, Precise Calculation, Probability Calculation, Precise Strike
+- **Body changes**: Maximum Hit Points +1, Spirituality +5, Actions +1, Armour Class +1, Resistant to Lightning Damage, Investigation proficiency, Advantage on Arcana checks
+- **Abilities gained**: Robotic Precision, Precise Calculation
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Brass Abacus, Gear Monocle, Pendulum Pocket Watch
 
 ## Sequence 7 — Lucky One
@@ -39,8 +39,8 @@ Group: Monster
 - **Supplementary ingredient**: Silver-Eyed Serpent Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Daddy (Act 2), Doggy (Act 2)
-- **Body changes**: Maximum Hit Points +2, Spirituality +6, All saving throws +1, Sleight of Hand Proficiency, Advantage on Persuasion checks
-- **Abilities gained**: Serendipity, Luck in Advance, Lucky Strike, Coin of Fate
+- **Body changes**: Maximum Hit Points +2, Spirituality +6, Charisma +1, All saving throws +1, Sleight of Hand Proficiency, Advantage on Persuasion checks
+- **Abilities gained**: Serendipity, Luck in Advance, Lucky Strike, Lucky Strike: Spend Fate
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Probability Dice, Two-Headed Silver Coin, Inverted Horseshoe
 
 ## Sequence 6 — Calamity Priest
@@ -50,8 +50,8 @@ Group: Monster
 - **Supplementary ingredient**: One-Eyed White Bull Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Funglesby (Act 3), Fist Lochan (Act 3)
-- **Body changes**: Maximum Hit Points +2, Spirituality +6, Spell save DC +1, Religion Proficiency, Advantage on Intimidation checks
-- **Abilities gained**: Calamity Verdict, Mind Storm, Induce Calamity
+- **Body changes**: Maximum Hit Points +2, Spirituality +6, Bonus Action +1, Spell Save DC +1, Religion Proficiency, Advantage on Intimidation checks
+- **Abilities gained**: Calamity Verdict, Induce Calamity, Mind Storm
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Bell of Calamity, Storm Lens, Mirror Shard Cloak
 
 ## Sequence 5 — Winner
@@ -62,7 +62,7 @@ Group: Monster
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Fist Smithwynn (Act 3), Steel Watcher (Act 3)
 - **Body changes**: Maximum Hit Points +2, Spirituality +6, Attack rolls +1, Critical Hit range +1, Persuasion Proficiency, Advantage on Athletics checks
-- **Abilities gained**: Narrow Escape, Fate Interference, Fate Interference: Auto, Declare Victory, Share Luck, Winner's Grace
+- **Abilities gained**: Narrow Escape, Probability Distortion, Probability Distortion: Auto, Share Luck
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Shining Laurel Crown, Triumphal Dagger, Golden Thread of Fortune
 
 ## Sequence 4 — Misfortune Mage
@@ -72,7 +72,7 @@ Group: Monster
 - **Supplementary ingredient**: Misfortune Mage's Essence
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Katelyn Lerskin (Act 3), Fist Healer Phanellis (Act 3)
-- **Body changes**: Maximum Hit Points +2, Spirituality +6, All saving throws +1, Arcana Proficiency, Advantage on Deception checks
+- **Body changes**: Maximum Hit Points +2, Spirituality +6, Charisma +1, All saving throws +1, Arcana Proficiency, Advantage on Deception checks
 - **Abilities gained**: Chain of Misfortune, Field of Ill Fate, Misfortune Transfer
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Coffin Nail Ring, Black Cat Cloak, Scapegoat Doll
 
@@ -83,6 +83,6 @@ Group: Monster
 - **Supplementary ingredient**: Chaoswalker's Essence
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Fist Ivarus (Act 3), Steel Watcher (Act 3)
-- **Body changes**: Maximum Hit Points +3, Spirituality +7, Spell save DC +1
-- **Abilities gained**: Field of Chaos, Fate Reversal, Chaos Strike
+- **Body changes**: Maximum Hit Points +3, Spirituality +7, Spell Save DC +1, Fate Interference (Spirituality → Fate · no action), All weaknesses of this pathway's Sequences removed
+- **Abilities gained**: Fate Reversal
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Shifting Die, Inverted Hourglass, Kaleidoscope Helm

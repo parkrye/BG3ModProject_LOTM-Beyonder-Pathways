@@ -18,7 +18,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Goblin Booyahg (Ato 1), Mefite de Magma (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Vantagem em testes de Apresentação, Resistente a dano radiante, Proficiência em Apresentação, Vantagem em testes de Persuasão, Fraqueza: Desvantagem em testes de Furtividade
-- **Habilidades obtidas**: Hino, Canção da Coragem, Canção da Inspiração, Pequeno Raio de Sol
+- **Habilidades obtidas**: Louvor, Hino, Canção da Coragem
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Livreto de Hinos, Anel da Luz da Alvorada, Luvas do Coral
 
 ## Sequência 8 — Suplicante da Luz
@@ -28,8 +28,8 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Girassol de Borda Dourada
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Mefite de Magma (Ato 1), Mefite de Magma (Ato 1)
-- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Vantagem em testes de Religião, Proficiência em Religião, Testes de Religião +2
-- **Habilidades obtidas**: Chamar a Luz, Purificação, Raio Solar
+- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Carisma +1, Vantagem em testes de Religião, Proficiência em Religião, Testes de Religião +2
+- **Habilidades obtidas**: Resposta da Luz, Chamar a Luz, Purificação
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Lamparina da Súplica, Bolsa de Sal Purificador, Diadema de Girassóis
 
 ## Sequência 7 — Sumo Sacerdote Solar
@@ -40,7 +40,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Atirador Reconstituído (Ato 2), Duelista Reconstituído (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Vantagem em salvaguardas de Carisma, Classe de Armadura +1, Proficiência em Medicina, Vantagem em testes de Intuição
-- **Habilidades obtidas**: Golpe Solar, Fogo da Radiância, Lâmina Purificadora, Juramento Sagrado, Bênção do Sumo Sacerdote Solar
+- **Habilidades obtidas**: Fogo da Radiância, Lâmina Purificadora, Halo Solar, Juramento Sagrado
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Broche Solar, Lamparina da Chama Dourada, Estola dos Juramentos
 
 ## Sequência 6 — Notário
@@ -50,8 +50,8 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Suco da Árvore do Pacto Espiritual Radiante
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Punho Arrinye (Ato 3), Punho Norys (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Testes de Persuasão +2, Proficiência em História, Testes de Intuição +2
-- **Habilidades obtidas**: Corpo do Sol, Declarar Inválido: Magia, Declarar Válido, Declarar Inválido, Certificar
+- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Ação bônus +1, Testes de Persuasão +2, Proficiência em História, Testes de Intuição +2
+- **Habilidades obtidas**: Corpo do Sol, Declarar Inválido: Magia, Declarar Válido, Declarar Inválido
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel de Selo Notarial, Luvas da Pena de Ouro, Maça da Validade
 
 ## Sequência 5 — Sacerdote da Luz
@@ -62,7 +62,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Punho Saunder (Ato 3), Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +5, Resistência a dano Necrótico, CD para resistir magia +1, Proficiência em Intimidação, Testes de Persuasão +2
-- **Habilidades obtidas**: Luz Sagrada, Luz Purificadora, Explosão Radiante
+- **Habilidades obtidas**: Luz Sagrada, Luz Purificadora
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Ostensório da Luz Sagrada, Paramento da Radiância, Olho de Cristal Purificador
 
 ## Sequência 4 — Sem Trevas
@@ -72,7 +72,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Líquido da Rocha Brilhante Sagrada
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Elemental do Ar (Ato 3), Punho Curandeiro Darbonna (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +5, Imune a Medo, Proficiência em Percepção, Vantagem em testes de Percepção
+- **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +5, Ações +1, Imune a Medo, Proficiência em Percepção, Vantagem em testes de Percepção
 - **Habilidades obtidas**: Lança de Luz, Domínio da Luz, Armadura de Luz, Sol Escaldante
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Capa sem Sombra, Glaive de Luz, Relógio de Sol do Meio-Dia
 
@@ -83,6 +83,6 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Sangue de Gigante Radiante
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Mirmidão do Ar (Ato 3), Feloguard Maeve (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +9, Espiritualidade +6, Classe de Armadura +1, Iniciativa +2
+- **Mudanças no corpo**: Pontos de vida máximos +9, Espiritualidade +6, Classe de Armadura +1, Iniciativa +2, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Luz da Justiça, Declaração de Justiça, Condenação
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Peso da Justiça, Manopla da Condenação, Coroa do Zênite

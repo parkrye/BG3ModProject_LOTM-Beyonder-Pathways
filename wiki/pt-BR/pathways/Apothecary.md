@@ -17,8 +17,8 @@ Grupo: Cultivador · Boticário
 - **Ingrediente auxiliar**: Essência do Boticário
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Johl (Ato 1), Mefite de Lama Ancião (Ato 1)
-- **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Vantagem em testes de Medicina, Resistente a dano de veneno, Proficiência em Medicina, Vantagem em testes de Natureza
-- **Habilidades obtidas**: Percepção Espiritual da Saúde, Unguento Curativo, Receita de Ervas, Pó de Erva Tóxica
+- **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Sabedoria +1, Vantagem em testes de Medicina, Resistente a dano de veneno, Proficiência em Medicina, Vantagem em testes de Natureza
+- **Habilidades obtidas**: Percepção Espiritual da Saúde, Farmácia
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Pilão de Latão, Luvas de Erva Venenosa, Anel de Raiz Amarga
 
 ## Sequência 8 — Domador de Feras
@@ -29,7 +29,7 @@ Grupo: Cultivador · Boticário
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Máscara da Servidão (Ato 1), Woad de Madeira (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Vantagem em testes de Adestrar animais, Visão no Escuro de 12 m, Proficiência em Adestrar Animais, Testes de Adestrar animais +2
-- **Habilidades obtidas**: Companheiro Fera, Domar Fera, Sentidos de Fera
+- **Habilidades obtidas**: Comando do Domador de Feras, Domar Fera
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Apito de Osso, Botas de Pele de Lobo, Luvas de Couro com Marcas de Mordida
 
 ## Sequência 7 — Vampiro
@@ -40,7 +40,7 @@ Grupo: Cultivador · Boticário
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Malus Thorm (Cirurgião) (Ato 2), Zumbi Maior (Ato 2), Destruidor Apóstata (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Visão no Escuro 18 m, Distância de salto ×1.5, Velocidade de movimento +1.5 m, Proficiência em Furtividade, Vantagem em testes de Percepção, Fraqueza: Vulnerabilidade a dano de Radiante
-- **Habilidades obtidas**: Garras Corrosivas, Forma Vampírica, Drenar Sangue, Fascínio Vampírico, Criar Parente de Sangue, Artes Sombrias
+- **Habilidades obtidas**: Garras Corrosivas, Forma Vampírica, Drenar Sangue, Fascínio Vampírico, Artes Sombrias
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel da Lua Carmesim, Adaga Presa, Capa de Asa de Morcego
 
 ## Sequência 6 — Professor de Poções
@@ -50,8 +50,8 @@ Grupo: Cultivador · Boticário
 - **Ingrediente auxiliar**: Poção de Invenção Própria
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Koll (Ato 3), Punho Malayah (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, CD para resistir magia +1, Proficiência em Arcanismo, Testes de Medicina +2
-- **Habilidades obtidas**: Preparar Poção, Arremessar Poção, Elixir
+- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Ação bônus +1, CD para resistir magia +1, Proficiência em Arcanismo, Testes de Medicina +2
+- **Habilidades obtidas**: Arremessar Poção
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Armadura de Couro com Bandoleira de Poções, Óculos Coloridos do Professor, Medalhão de Elixir
 
 ## Sequência 5 — Erudito Escarlate
@@ -62,7 +62,7 @@ Grupo: Cultivador · Boticário
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Máscara da Vingança (Ato 3), Punho de Bane Zana Hade (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +5, Resistência a dano Necrótico, Constituição +1, Proficiência em História, Vantagem em testes de Arcanismo
-- **Habilidades obtidas**: Definhar a Vida, Véu da Escuridão, Passo do Luar, Corpo de Luar
+- **Habilidades obtidas**: Definhar a Vida, Véu da Escuridão, Corpo de Luar
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Tratado em Couro Carmesim, Capa de Seda do Luar, Anel do Cálice de Sangue
 
 ## Sequência 4 — Rei Xamã
@@ -72,8 +72,8 @@ Grupo: Cultivador · Boticário
 - **Ingrediente auxiliar**: Embrião de Criatura Sombria
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Cazador (Vampiro) (Ato 3), Cônsul de Ferro Mian (Ato 3), Cônsul de Ferro Marten, o Martelo (Ato 3), Manopla Devella Fountainhead (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +5, Vantagem em salvaguardas de Constituição, Proficiência em Intimidação, Vantagem em testes de Persuasão
-- **Habilidades obtidas**: Regeneração do Rei Xamã, Ascensão da Lua de Sangue, Maldição do Rei Xamã, Majestade do Conde
+- **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +5, Ações +1, Vantagem em salvaguardas de Constituição, Proficiência em Intimidação, Vantagem em testes de Persuasão
+- **Habilidades obtidas**: Regeneração do Rei Xamã, Ascensão da Lua de Sangue, Sortilégios do Rei Xamã
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Coroa Negra de Espinhos, Pingente da Lua de Sangue, Anel de Sinete do Conde
 
 ## Sequência 3 — Mestre Invocador
@@ -83,6 +83,6 @@ Grupo: Cultivador · Boticário
 - **Ingrediente auxiliar**: Essência do Mestre Invocador
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Chatterteeth (Ato 3), Capitão Leafsong (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +9, Espiritualidade +6, CD para resistir magia +1
-- **Habilidades obtidas**: Invocação do Mundo Espiritual, Asas da Escuridão, Maldição da Lua
+- **Mudanças no corpo**: Pontos de vida máximos +9, Espiritualidade +6, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
+- **Habilidades obtidas**: Asas da Escuridão, Maldição da Lua, Invocação do Mundo Espiritual
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Corrente de Prata de Invocação do Mundo Espiritual, Capa das Asas Sombrias, Adaga Amaldiçoada pela Lua

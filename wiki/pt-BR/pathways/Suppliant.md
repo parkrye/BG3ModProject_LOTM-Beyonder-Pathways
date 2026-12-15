@@ -17,8 +17,8 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Vinho Tinto
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Guerreiro Goblin (Ato 1), Goblin Devoto (Ato 1)
-- **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +5, Vantagem em testes de Religião, Resistência a dano Necrótico, Proficiência em Religião, Testes de Religião +2, Fraqueza: Desvantagem em testes de resistência de Sabedoria (Sussurros)
-- **Habilidades obtidas**: Oferenda e Revelação, Fazer Oferenda, Vislumbre do Horror, Súplica, Espinho dos Sussurros
+- **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +5, Vantagem em testes de Religião, Resistência a dano Necrótico, Proficiência em Religião, Testes de Religião +2, Fraqueza: Desvantagem em salvaguardas de Sabedoria
+- **Habilidades obtidas**: Oferenda e Revelação, Ouvidos Acostumados aos Sussurros, Fazer Oferenda, Súplica de Conhecimento Secreto
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Petição Selada, Faca de Oferenda, Venda de Oração
 
 ## Sequência 8 — Ouvinte
@@ -29,7 +29,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Máscara da Vingança (Ato 1), Mefite de Lama Ancião (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +4, Vantagem em testes de Percepção, Proficiência em Percepção, Vantagem em testes de Intuição
-- **Habilidades obtidas**: Aprendizado Enlouquecedor, Sussurros da Loucura, Escutar
+- **Habilidades obtidas**: Sussurros Secretos, Sussurros da Loucura
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Corneta Acústica de Latão, Fragmento de Escritura Rabiscada, Anel do Sino sem Badalo
 
 ## Sequência 7 — Asceta Recluso
@@ -40,7 +40,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Chefe Kuo-Toa Amaldiçoado (Ato 2), Caçador de Almas Justicar (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Vantagem em testes de Furtividade, Visão no Escuro de 12 m, Proficiência em Furtividade, Testes de Furtividade +2
-- **Habilidades obtidas**: Ocultação nas Sombras, Deslizar nas Sombras, Punhalada Sombria
+- **Habilidades obtidas**: Ocultação nas Sombras, Deslizar nas Sombras
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Flor de Sangue, Capa Tecida de Sombras, Punho Sombrio
 
 ## Sequência 6 — Bispo da Rosa
@@ -50,8 +50,8 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Vinha Simbiótica do Fungo de Carne Imortal
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Discípula Z'rell (Carrasca) (Ato 2), Fideliana Lamona (Ato 3), Punho Taraji (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Vantagem em testes de Persuasão, CD para resistir magia +1, Proficiência em Medicina, Testes de Persuasão +2
-- **Habilidades obtidas**: Explosão de Carne, Regeneração de Carne, Esconderijo de Carne
+- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Ação bônus +1, Carisma +1, Disfarce de Carne (disfarce + PV temporários), CD para resistir magia +1, Proficiência em Medicina, Vantagem em testes de Persuasão
+- **Habilidades obtidas**: Isca de Carne, Regeneração de Carne, Esconderijo de Carne
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Broche de Rosa de Carne, Luvas de Espinhos Internos, Túnica de Pele Remendada
 
 ## Sequência 5 — Pastor
@@ -61,8 +61,8 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Sangue do Guardião do Rebanho
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Cambion Vingativo (Ato 3), Vigia de Aço (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Resistente a dano de veneno, Proficiência em Adestrar Animais, Vantagem em testes de Intimidação
-- **Habilidades obtidas**: Pastoreio de Almas, Libertar Almas, Poder da Alma, Devorar
+- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Resistente a dano de veneno, Testes de Persuasão +2, Proficiência em Adestrar Animais, Vantagem em testes de Intimidação
+- **Habilidades obtidas**: Pastoreio de Almas, Substituto de Alma, Combustão de Alma, Devorar
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Cajado Negro de Pastor, Sino da Ovelha Perdida, Máscara da Boca Rasgada
 
 ## Sequência 4 — Cavaleiro Negro
@@ -72,8 +72,8 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Líquido Negro do Cavaleiro das Sombras
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Cambion Vingativo (Ato 3), Punho de Bane Volgu Drak (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Classe de Armadura +1, Força +1, Proficiência em Preparo Físico, Testes de Intimidação +2
-- **Habilidades obtidas**: Juramento do Cavaleiro Negro, Talho do Cavaleiro Negro, Gaiola de Sombras, Tapete de Carne e Sangue
+- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Ações +1, Classe de Armadura +1, Força +1, Proficiência em Preparo Físico, Testes de Intimidação +2
+- **Habilidades obtidas**: Juramento do Cavaleiro Negro, Gaiola de Sombras, Véu de Carne e Sangue
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Espada Longa Inscrita com Juramento, Lanterna-Gaiola, Armadura de Placas de Sangue Coagulado
 
 ## Sequência 3 — Templário de Três Cabeças
@@ -83,6 +83,6 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Sangue do Soberano do Rebanho
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Godey (Ato 3), Manopla Negra Mohlen (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, Classe de Armadura +1, Imune a Medo
-- **Habilidades obtidas**: Arte da Troca de Sombras, Pastoreio da Trindade, Talho da Trindade
+- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, Classe de Armadura +1, Imune a Medo, Todas as fraquezas das Sequências deste caminho desaparecem
+- **Habilidades obtidas**: Arte da Troca de Sombras, Trinitização
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Relicário Trino, Cimitarra Trifurcada, Capa do Substituto Sombrio

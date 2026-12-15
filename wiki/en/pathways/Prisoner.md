@@ -17,8 +17,8 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Stone of Silence Byproduct
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Morgya (Act 1), Elder Brithvar (Act 1)
-- **Body changes**: Maximum Hit Points +5, Spirituality +4, Advantage on Constitution saves, Immune to Restrained, Sleight of Hand Proficiency, Advantage on Deception checks, Weakness: Initiative -2
-- **Abilities gained**: Shackled Body, Power of Indulgence, Sealed Artifact Resistance, Unbound, Self-Binding, Throw Explosive
+- **Body changes**: Maximum Hit Points +5, Spirituality +4, Advantage on Constitution saves, Immune to Restrained, Unarmed damage + STR/CON modifier, Sleight of Hand Proficiency, Advantage on Deception checks, Weakness: Initiative -2
+- **Abilities gained**: Inhuman Body, Price of Desire, Endurance, Sealed Artifact Resistance, Unbound, Self-Binding
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Rusty Shackle Ring, Cell Key, Prisoner's Blanket
 
 ## Sequence 8 — Lunatic
@@ -28,8 +28,8 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Shapeshifter's Face
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Gnoll Fang of Yeenoghu (Act 1), Gnoll Hunter (Act 1)
-- **Body changes**: Maximum Hit Points +6, Spirituality +3, Resistant to Psychic Damage, Intimidation proficiency, Advantage on Athletics checks
-- **Abilities gained**: Madness Contagion, Madness Burst, Lunatic's Roar
+- **Body changes**: Maximum Hit Points +6, Spirituality +3, Constitution +1, Resistant to Psychic Damage, Intimidation proficiency, Advantage on Athletics checks
+- **Abilities gained**: Frenzy, Madness Contagion, Madness Burst
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Cracked Hand Mirror, Straitjacket Strap, Asylum Bell
 
 ## Sequence 7 — Werewolf
@@ -40,7 +40,7 @@ Group: Criminal · Prisoner
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Reconstituted Marksman (Act 2), Reconstituted Duellist (Act 2)
 - **Body changes**: Maximum Hit Points +8, Spirituality +4, Strength +1, Jump distance ×1.5, Darkvision 12m, Survival Proficiency, Advantage on Perception checks
-- **Abilities gained**: Werewolf Claws, Wolf Transformation, Werewolf Bite, Poison Control, Convert Minion
+- **Abilities gained**: Savagery, Wolf Transformation, Convert Minion
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Three-Edged Spike, Wolf Fang Necklace, Venom Gland Gloves
 
 ## Sequence 6 — Zombie
@@ -51,7 +51,7 @@ Group: Criminal · Prisoner
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Fist Jagic (Act 3), Fist Serrik (Act 3)
 - **Body changes**: Maximum Hit Points +9, Spirituality +4, Resistant to Poison Damage, Resistance to Necrotic damage, Religion Proficiency, Advantage on Intimidation checks
-- **Abilities gained**: Undying Body, Corpse Grip, Corpse Chill, Raise Corpse
+- **Abilities gained**: Undying Body, Corruption, Deathly Chill, Raise Corpse, Lurk
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Grave Shroud, Corpse's Hand, Stitched Heart
 
 ## Sequence 5 — Wraith
@@ -61,8 +61,8 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Dust Left Behind by a Wraith
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Fist Corlos (Act 3), Invoker of Bhaal Grimlark (Act 3)
-- **Body changes**: Maximum Hit Points +10, Spirituality +4, Resistant to Cold Damage, Stealth Proficiency, Advantage on Stealth Checks
-- **Abilities gained**: Wraith Blink, Possession, Wraith Shriek, Mirror Concealment, Soul Strike
+- **Body changes**: Maximum Hit Points +10, Spirituality +4, Bonus Action +1, Resistant to Cold Damage, Physical damage resistance, Stealth Proficiency, Advantage on Stealth Checks
+- **Abilities gained**: Resentment, Wraith Blink, Possession, Wraith Shriek
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Wraith Lantern, Black Mirror Shard, Sickle of Grudges
 
 ## Sequence 4 — Marionette
@@ -72,8 +72,8 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Puppet Hair
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Zombie (Act 3), Fist of Bane Polandulus (Act 3)
-- **Body changes**: Maximum Hit Points +12, Spirituality +4, Immune to Charmed, Constitution +1, Arcana Proficiency, Advantage on Investigation checks
-- **Abilities gained**: Puppetize, Source Curse, Curse of Self-Harm, Evil Spirit Form, Object Manipulation
+- **Body changes**: Maximum Hit Points +12, Spirituality +4, Actions +1, Immune to Charmed, Constitution +1, Arcana Proficiency, Advantage on Investigation checks
+- **Abilities gained**: Curse of Self-Harm, Numbness, Puppetize, Source Curse, Object Manipulation
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Puppet Thread Spool, Cursed Nail, Wooden Puppet Mask
 
 ## Sequence 3 — Disciple of Silence
@@ -83,6 +83,6 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Complete Sheepskin
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Zombie (Act 3), Black Gauntlet Tamia Holzt (Act 3)
-- **Body changes**: Maximum Hit Points +15, Spirituality +5, Advantage on Wisdom saves
-- **Abilities gained**: Curse of Mutation, Source Curse: Silence, Object Possession
+- **Body changes**: Maximum Hit Points +15, Spirituality +5, Advantage on Wisdom saves, All weaknesses of this pathway's Sequences removed
+- **Abilities gained**: Curse of Mutation, Source Curse: Silence, Spoken Curse
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Seal of Silence, Vial of Mutating Fluid, Prison Bar Axe

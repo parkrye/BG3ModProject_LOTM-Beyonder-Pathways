@@ -18,7 +18,7 @@ Group: Lawyer · Arbiter
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Lur Jox (Act 1), Stone Guard Kur (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +5, Advantage on Persuasion checks, Initiative +1, Persuasion Proficiency, Advantage on Insight checks, Weakness: Disadvantage on Athletics checks
-- **Abilities gained**: Loophole in Order, Objection, Legal Loophole, Refutation, Eloquence
+- **Abilities gained**: Loophole in Order, Objection, Refutation
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Loophole-Seeking Quill, Silver Tongue Tiepin, Ring of Pleading
 
 ## Sequence 8 — Barbarian
@@ -29,7 +29,7 @@ Group: Lawyer · Arbiter
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Nere (Tyrant) (Act 1), Novice Grumm (Act 1), Sergeant Thrinn (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +4, Strength +1, Advantage on Intimidation checks, Athletics Proficiency, Intimidation checks +2
-- **Abilities gained**: Barbaric Resilience, Savage Body, Savage Smash, Barbarian's Roar
+- **Abilities gained**: Barbaric Resilience, Savage Body
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hand of Fear, Fang Necklace, Roaring Headband
 
 ## Sequence 7 — Briber
@@ -39,8 +39,8 @@ Group: Lawyer · Arbiter
 - **Supplementary ingredient**: Golden Jimsonweed Juice
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Wraith (Act 2), Justiciar Avenger (Act 2)
-- **Body changes**: Maximum Hit Points +3, Spirituality +5, Advantage on Deception checks, Deception Proficiency, Persuasion checks +2
-- **Abilities gained**: Bribe: Weaken, Bribe: Charm, Induce Trust, Bribe: Arrogance, Bribe: Link
+- **Body changes**: Maximum Hit Points +3, Spirituality +5, Charisma +1, Advantage on Deception checks, Deception Proficiency, Persuasion checks +2
+- **Abilities gained**: Bribe: Weaken, Bribe: Charm, Bribe: Arrogance, Bribe: Link
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Gilded Coin, Bribe Ledger, Velvet Gloves
 
 ## Sequence 6 — Baron of Corruption
@@ -50,8 +50,8 @@ Group: Lawyer · Arbiter
 - **Supplementary ingredient**: Human-Faced Baboon Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Yurgir (Orthon) (Act 2), Wobb (Act 3), Hellfire Watcher (Act 3)
-- **Body changes**: Maximum Hit Points +4, Spirituality +5, Spell save DC +1, Advantage on Charisma saves, Intimidation proficiency, Insight checks +2
-- **Abilities gained**: Distortion: Trajectory, Distortion: Seal, Distortion: Speech, Corruption
+- **Body changes**: Maximum Hit Points +4, Spirituality +5, Bonus Action +1, Spell Save DC +1, Advantage on Charisma saves, Intimidation proficiency, Insight checks +2
+- **Abilities gained**: Distortion: Trajectory, Distortion: Speech, Corruption
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Rotten Signet Ring, Twisted Half-Mask, Rusted Baron's Sword
 
 ## Sequence 5 — Mentor of Disorder
@@ -72,8 +72,8 @@ Group: Lawyer · Arbiter
 - **Supplementary ingredient**: Cat-Faced Ghost Shadow's Nails
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Vengeful Cambion (Act 3), Fist of Bane Gudrun (Act 3)
-- **Body changes**: Maximum Hit Points +5, Spirituality +5, Resistance to Necrotic damage, History Proficiency, Intimidation checks +2
-- **Abilities gained**: Gift, Throw Bribe, Exploit, Amplify, Distort Measure
+- **Body changes**: Maximum Hit Points +5, Spirituality +5, Actions +1, Resistance to Necrotic damage, History Proficiency, Intimidation checks +2
+- **Abilities gained**: Exploit, Amplify, Distort Measure
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Crest of the Fallen Earl, Gloves of Bestowal, Measuring Monocle
 
 ## Sequence 3 — Frenzied Mage
@@ -83,6 +83,6 @@ Group: Lawyer · Arbiter
 - **Supplementary ingredient**: Violent Man-Ape Teeth
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Gortash (Lord of Tyranny) (Act 3), Gravedigger Karcen (Act 3), Black Gauntlet Uva (Act 3)
-- **Body changes**: Maximum Hit Points +6, Spirituality +6, Spell save DC +1
+- **Body changes**: Maximum Hit Points +6, Spirituality +6, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Frenzy, Rule Reversal, Verdict of the Fallen
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Drum of Frenzy, Fetish of the Fallen Verdict, Shaman's Pelt

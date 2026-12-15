@@ -11,24 +11,24 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 | Gruppe | Pfad | 9 → 3 |
 |---|---|---|
 | Seher · Lehrling · Dieb | [Seher](pathways/Seer.md) | Seher → Clown → Zauberkünstler → Gesichtsloser → Marionettenspieler → Trugzauberer → Gelehrter der Vorzeit |
-| Verbrecher · Gefangener | [Gefangener](pathways/Prisoner.md) | Gefangener → Wahnsinniger → Werwolf → Zombie → Grollgespenst → Marionette → Jünger der Stille |
-| Monster | [Monster](pathways/Monster.md) | Monster → Maschine → Glückspilz → Unheilspriester → Gewinner → Unglücksmagier → Chaoswandler |
-| Anwalt · Schlichter | [Anwalt](pathways/Lawyer.md) | Anwalt → Barbar → Bestecher → Baron der Verderbnis → Mentor der Unordnung → Graf der Gefallenen → Rasender Magier |
-| Ackerbauer · Apotheker | [Ackerbauer](pathways/Planter.md) | Ackerbauer → Arzt → Erntepriester → Biologe → Druide → Uralchemist → Sargträger |
-| Geheimnisspäher · Wissender | [Wissender](pathways/Savant.md) | Wissender → Archäologe → Gutachter → Kunsthandwerker → Astronom → Alchemist → Arkaner Gelehrter |
-| Jäger · Assassine | [Assassine](pathways/Assassin.md) | Assassine → Anstifter → Hexe → Dämonin der Lust → Dämonin der Pein → Dämonin der Verzweiflung → Dämonin der Alterslosigkeit |
-| Schlafloser · Leichensammler · Krieger | [Leichensammler](pathways/Corpse.md) | Leichensammler → Totengräber → Geistermedium → Geisterführer → Torwächter → Unsterblicher → Fährmann |
-| Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller | [Zuschauer](pathways/Spectator.md) | Zuschauer → Telepath → Psychiater → Hypnotiseur → Traumwandler → Manipulator → Traumweber |
+| Seher · Lehrling · Dieb | [Dieb](pathways/Marauder.md) | Dieb → Schwindler → Kryptologe → Feuerdieb → Traumdieb → Parasit → Mentor der Täuschung |
 | Seher · Lehrling · Dieb | [Lehrling](pathways/Apprentice.md) | Lehrling → Trickmeister → Astrologe → Schreiber → Reisender → Geheimnis-Zauberer → Wanderer |
+| Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller | [Zuschauer](pathways/Spectator.md) | Zuschauer → Telepath → Psychiater → Hypnotiseur → Traumwandler → Manipulator → Traumweber |
+| Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller | [Geheimnisbittsteller](pathways/Suppliant.md) | Geheimnisbittsteller → Lauscher → Einsiedler → Rosenbischof → Hirte → Schwarzer Ritter → Dreihaupt-Templer |
 | Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller | [Lobsänger](pathways/Sun.md) | Lobsänger → Lichtbittsteller → Sonnen-Hohepriester → Notar → Priester des Lichts → Schattenloser → Mentor der Gerechtigkeit |
 | Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller | [Seemann](pathways/Sailor.md) | Seemann → Volk des Zorns → Seefahrer → Windgesegneter → Ozeansänger → Katastrophen-Oberpriester → Meereskönig |
-| Schlafloser · Leichensammler · Krieger | [Krieger](pathways/Warrior.md) | Krieger → Faustkämpfer → Waffenmeister → Ritter der Morgenröte → Wächter → Dämonenjäger → Silberritter |
-| Jäger · Assassine | [Jäger](pathways/Hunter.md) | Jäger → Provokateur → Pyromane → Verschwörer → Schnitter → Eisenblut-Ritter → Kriegsbischof |
-| Schlafloser · Leichensammler · Krieger | [Schlafloser](pathways/Sleepless.md) | Schlafloser → Mitternachtsdichter → Albtraum → Seelenbesänftiger → Geisterschamane → Nachtwächter → Schreckensbischof |
 | Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller | [Leser](pathways/Reader.md) | Leser → Schüler der Schlussfolgerung → Detektiv → Universalgelehrter → Mentor der Mystik → Prophet → Erkennender |
-| Geheimnisspäher · Wissender | [Geheimnisspäher](pathways/Hermit.md) | Geheimnisspäher → Nahkampfgelehrter → Hexenmeister → Professor der Schriftrollen → Sterndeuter → Okkultist → Hellseher |
-| Seher · Lehrling · Dieb | [Dieb](pathways/Marauder.md) | Dieb → Schwindler → Kryptologe → Feuerdieb → Traumdieb → Parasit → Mentor der Täuschung |
-| Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller | [Geheimnisbittsteller](pathways/Suppliant.md) | Geheimnisbittsteller → Lauscher → Einsiedler → Rosenbischof → Hirte → Schwarzer Ritter → Dreihaupt-Templer |
+| Monster | [Monster](pathways/Monster.md) | Monster → Maschine → Glückspilz → Unheilspriester → Gewinner → Unglücksmagier → Chaoswandler |
+| Schlafloser · Leichensammler · Krieger | [Leichensammler](pathways/Corpse.md) | Leichensammler → Totengräber → Geistermedium → Geisterführer → Torwächter → Unsterblicher → Fährmann |
+| Schlafloser · Leichensammler · Krieger | [Schlafloser](pathways/Sleepless.md) | Schlafloser → Mitternachtsdichter → Albtraum → Seelenbesänftiger → Geisterschamane → Nachtwächter → Schreckensbischof |
+| Schlafloser · Leichensammler · Krieger | [Krieger](pathways/Warrior.md) | Krieger → Faustkämpfer → Waffenmeister → Ritter der Morgenröte → Wächter → Dämonenjäger → Silberritter |
 | Ackerbauer · Apotheker | [Apotheker](pathways/Apothecary.md) | Apotheker → Bestienbändiger → Vampir → Professor der Tränke → Scharlachroter Gelehrter → Schamanenkönig → Großbeschwörer |
+| Ackerbauer · Apotheker | [Ackerbauer](pathways/Planter.md) | Ackerbauer → Arzt → Erntepriester → Biologe → Druide → Uralchemist → Sargträger |
 | Anwalt · Schlichter | [Schlichter](pathways/Arbiter.md) | Schlichter → Ordnungshüter → Verhörer → Richter → Strafritter → Gebotsmagier → Chaosjäger |
-| Verbrecher · Gefangener | [Verbrecher](pathways/Criminal.md) | Verbrecher → Flügelloser Engel → Serienmörder → Teufel → Apostel der Begierde → Dämon → Flüsterer |
+| Anwalt · Schlichter | [Anwalt](pathways/Lawyer.md) | Anwalt → Barbar → Bestecher → Baron der Verderbnis → Mentor der Unordnung → Graf der Gefallenen → Rasender Magier |
+| Geheimnisspäher · Wissender | [Wissender](pathways/Savant.md) | Wissender → Archäologe → Gutachter → Kunsthandwerker → Astronom → Alchemist → Arkaner Gelehrter |
+| Geheimnisspäher · Wissender | [Geheimnisspäher](pathways/Hermit.md) | Geheimnisspäher → Nahkampfgelehrter → Hexenmeister → Professor der Schriftrollen → Sterndeuter → Okkultist → Hellseher |
+| Jäger · Assassine | [Jäger](pathways/Hunter.md) | Jäger → Provokateur → Pyromane → Verschwörer → Schnitter → Eisenblut-Ritter → Kriegsbischof |
+| Jäger · Assassine | [Assassine](pathways/Assassin.md) | Assassine → Anstifter → Hexe → Dämonin der Lust → Dämonin der Pein → Dämonin der Verzweiflung → Dämonin der Alterslosigkeit |
+| Verbrecher · Gefangener | [Gefangener](pathways/Prisoner.md) | Gefangener → Wahnsinniger → Werwolf → Zombie → Grollgespenst → Marionette → Jünger der Stille |
+| Verbrecher · Gefangener | [Verbrecher](pathways/Criminal.md) | Verbrecher → Flügelloser Engel → Serienmörder → Teufel → Apostel der Begierde → Dämon → Schwätzer |

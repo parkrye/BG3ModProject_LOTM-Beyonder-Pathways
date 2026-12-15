@@ -17,8 +17,8 @@ Group: Planter · Apothecary
 - **Supplementary ingredient**: Apothecary's Essence
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Johl (Act 1), Ancient Mud Mephit (Act 1)
-- **Body changes**: Maximum Hit Points +3, Spirituality +5, Advantage on Medicine checks, Resistant to Poison Damage, Medicine Proficiency, Advantage on Nature checks
-- **Abilities gained**: Spiritual Perception of Health, Healing Salve, Herbal Prescription, Toxic Herb Powder
+- **Body changes**: Maximum Hit Points +3, Spirituality +5, Wisdom +1, Advantage on Medicine checks, Resistant to Poison Damage, Medicine Proficiency, Advantage on Nature checks
+- **Abilities gained**: Spiritual Perception of Health, Compound
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Brass Mortar and Pestle, Poison Herb Gloves, Bitter Root Ring
 
 ## Sequence 8 — Beast Tamer
@@ -29,7 +29,7 @@ Group: Planter · Apothecary
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Mask of Servitude (Act 1), Wood Woad (Act 1)
 - **Body changes**: Maximum Hit Points +4, Spirituality +4, Advantage on Animal Handling checks, Darkvision 12m, Animal Handling Proficiency, Animal Handling checks +2
-- **Abilities gained**: Beast Companion, Tame Beast, Beast Senses
+- **Abilities gained**: Tamer's Command, Tame Beast
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Bone Whistle, Wolf Hide Boots, Bite-Marked Leather Gloves
 
 ## Sequence 7 — Vampire
@@ -40,7 +40,7 @@ Group: Planter · Apothecary
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Malus Thorm (Surgeon) (Act 2), Greater Zombie (Act 2), Apostate Destroyer (Act 2)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Darkvision 18 m, Jump distance ×1.5, Movement speed +1.5 m, Stealth Proficiency, Advantage on Perception checks, Weakness: Radiant vulnerability
-- **Abilities gained**: Corrosive Claws, Vampiric Form, Blood Drain, Vampiric Enthrallment, Make Blood Kin, Dark Arts
+- **Abilities gained**: Corrosive Claws, Vampiric Form, Blood Drain, Vampiric Enthrallment, Dark Arts
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Ring of the Crimson Moon, Fang Dagger, Bat Wing Cloak
 
 ## Sequence 6 — Potions Professor
@@ -50,8 +50,8 @@ Group: Planter · Apothecary
 - **Supplementary ingredient**: Self-Invented Potion
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Koll (Act 3), Fist Malayah (Act 3)
-- **Body changes**: Maximum Hit Points +5, Spirituality +5, Spell save DC +1, Arcana Proficiency, Medicine checks +2
-- **Abilities gained**: Brew Potion, Potion Toss, Elixir
+- **Body changes**: Maximum Hit Points +5, Spirituality +5, Bonus Action +1, Spell Save DC +1, Arcana Proficiency, Medicine checks +2
+- **Abilities gained**: Potion Toss
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Potion Bandolier Leathers, Professor's Tinted Spectacles, Elixir Locket
 
 ## Sequence 5 — Scarlet Scholar
@@ -62,7 +62,7 @@ Group: Planter · Apothecary
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Mask of Vengeance (Act 3), Fist of Bane Zana Hade (Act 3)
 - **Body changes**: Maximum Hit Points +6, Spirituality +5, Resistance to Necrotic damage, Constitution +1, History Proficiency, Advantage on Arcana checks
-- **Abilities gained**: Life Blight, Veil of Darkness, Moonlight Step, Moonlight Body
+- **Abilities gained**: Life Blight, Veil of Darkness, Moonlight Body
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Crimson Leather Treatise, Moonlight Silk Cloak, Blood Chalice Ring
 
 ## Sequence 4 — Shaman King
@@ -72,8 +72,8 @@ Group: Planter · Apothecary
 - **Supplementary ingredient**: Embryo of a Dark Creature
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Cazador (Vampire) (Act 3), Iron Consul Mian (Act 3), Iron Consul Marten the Hammer (Act 3), Gauntlet Devella Fountainhead (Act 3)
-- **Body changes**: Maximum Hit Points +8, Spirituality +5, Advantage on Constitution saves, Intimidation proficiency, Advantage on Persuasion checks
-- **Abilities gained**: Shaman King's Regeneration, Blood Moon Descent, Shaman King's Curse, Earl's Majesty
+- **Body changes**: Maximum Hit Points +8, Spirituality +5, Actions +1, Advantage on Constitution saves, Intimidation proficiency, Advantage on Persuasion checks
+- **Abilities gained**: Shaman King's Regeneration, Blood Moon Descent, Shaman King's Hexcraft
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Crown of Thorns, Blood Moon Pendant, Earl's Signet Ring
 
 ## Sequence 3 — High Summoner
@@ -83,6 +83,6 @@ Group: Planter · Apothecary
 - **Supplementary ingredient**: High Summoner's Essence
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Chatterteeth (Act 3), Captain Leafsong (Act 3)
-- **Body changes**: Maximum Hit Points +9, Spirituality +6, Spell save DC +1
-- **Abilities gained**: Spirit World Summoning, Wings of Darkness, Moon's Curse
+- **Body changes**: Maximum Hit Points +9, Spirituality +6, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
+- **Abilities gained**: Wings of Darkness, Moon's Curse, Spirit World Summoning
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Spirit World Summoning Silver Chain, Dark Wings Cloak, Moon-Cursed Dagger

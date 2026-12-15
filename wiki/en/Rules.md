@@ -18,11 +18,11 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 | Case | Result |
 |---|---|
 | Next sequence | Ability bundle (body changes, Spirituality, abilities) + sequence passive |
-| Same or lower sequence | Only a little Spirituality, with a risk of permanent madness |
-| Skipping sequences | Each skipped step sharply raises the risk of losing control, plus a risk of permanent madness |
-| Switching pathways | Safe only within the same group at Sequence 4 or higher; otherwise Characteristic rejection |
-| Losing control | Risk rises if not fully digested, below the recommended level, or skipping. You turn into a hostile monster; defeat it to recover |
-| Eating ingredients raw | Main ingredient: Sanity loss and permanent madness / Characteristic: losing control and permanent madness |
+| Same or lower sequence | Only a little Spirituality. Light mixing: Moderate Madness stage 2 + permanent madness |
+| Skipping sequences | One step: Moderate Madness stage 2; two or more: Severe Madness stage 2. Plus one permanent madness |
+| Switching pathways | Adjacent pathway (same group, Sequence 4 or higher): Moderate Madness stage 2; otherwise Severe Madness stage 2 + Characteristic rejection |
+| Combined | Heavy mixing or skipping combined with anything else: Severe Madness stage 3. No penalty for incomplete digestion or low level |
+| Eating ingredients raw | Main ingredient: Severe Madness stage 2 and permanent madness / Characteristic: Severe Madness stage 3 and permanent madness |
 
 ## Digestion (Acting Method)
 
@@ -34,4 +34,4 @@ Long rests, using pathway abilities (the first two times between long rests) and
 |---|---|---|---|---|---|---|---|
 | Level | 1 | 5 | 8 | 11 | 14 | 17 | 20 |
 
-Levels above 12 need a level-cap mod such as UnlockLevelCurve (you can still drink without it, but the risk of losing control is higher).
+Levels above 12 need a level-cap mod such as UnlockLevelCurve (you can still drink without it, and drinking below the level has no penalty).

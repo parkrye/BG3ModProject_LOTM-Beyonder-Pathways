@@ -18,7 +18,7 @@ Grupo: Caçador · Assassino
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Rastreador Goblin (Ato 1), Rastreador Goblin (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Vantagem em testes de Sobrevivência, Iniciativa +2, Proficiência em Sobrevivência, Vantagem em testes de Percepção, Fraqueza: Desvantagem em testes de Furtividade
-- **Habilidades obtidas**: Marcar Presa, Armar Armadilha, Rastreamento, Lançar Brasas
+- **Habilidades obtidas**: Rastro da presa, Marcar Presa, Armar Armadilha
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Trompa de Caça, Luvas de Laço, Bolsa de Isca de Brasas
 
 ## Sequência 8 — Provocador
@@ -28,8 +28,8 @@ Grupo: Caçador · Assassino
 - **Ingrediente auxiliar**: Destilado
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Flind (Líder da Matilha de Gnolls) (Ato 1), Roedor de Carne Gnoll (Ato 1), Caçador Gnoll (Ato 1)
-- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +3, Vantagem em testes de Intimidação, Proficiência em Apresentação, Testes de Intimidação +2
-- **Habilidades obtidas**: Provocar, Escarnecer, Manipulação Psicológica
+- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +3, Força +1, Vantagem em testes de Intimidação, Proficiência em Apresentação, Testes de Intimidação +2
+- **Habilidades obtidas**: Desafio, Provocar
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Meia-Máscara Zombeteira, Capa Vermelha de Toureiro, Broche de Língua Bífida
 
 ## Sequência 7 — Piromaníaco
@@ -39,8 +39,8 @@ Grupo: Caçador · Assassino
 - **Ingrediente auxiliar**: Sangue de Salamandra de Fogo
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Minthara (Intrigas e Guerra) (Ato 1), Ch'r'ai Tska'an (Ato 2), Vingador Justicar (Ato 2)
-- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +4, Resistente a dano de fogo, Proficiência em Intimidação, Vantagem em testes de Preparo Físico
-- **Habilidades obtidas**: Arremessar Chamas, Arma Flamejante, Corvos Flamejantes, Lança Flamejante, Muralha de Fogo
+- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +4, Ação bônus +1, Resistente a dano de fogo, Proficiência em Intimidação, Vantagem em testes de Preparo Físico
+- **Habilidades obtidas**: Arremessar Chamas, Arma Flamejante, Corvos Flamejantes
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Lâmina de Foice Carbonizada, Caixa de Fósforos do Incendiário, Arco Longo de Penas de Corvo
 
 ## Sequência 6 — Conspirador
@@ -51,7 +51,7 @@ Grupo: Caçador · Assassino
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Soxx (Ato 3), Caveira de Bhaal Spaulder (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +7, Espiritualidade +4, Vantagem em testes de Intuição, Iniciativa +1, Proficiência em Manipulação, Testes de Intuição +2
-- **Habilidades obtidas**: Armadilha de Óleo, Semear Discórdia, Reconhecimento
+- **Habilidades obtidas**: Névoa de Guerra, Comandar, Lança Flamejante, Muralha de Fogo
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Livro-Caixa do Maquinador, Monóculo de Reconhecimento, Capa Encerada
 
 ## Sequência 5 — Ceifador
@@ -62,7 +62,7 @@ Grupo: Caçador · Assassino
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Woyy (Ato 3), Vigia de Aço (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +4, Margem de Acerto crítico +1, Velocidade de movimento +1.5 m, Proficiência em Furtividade, Testes de Sobrevivência +2
-- **Habilidades obtidas**: Deslocamento Flamejante, Ceifar, Massacre
+- **Habilidades obtidas**: Ceifar, Deslocamento Flamejante, Massacre
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Foice do Ceifador, Avental do Açougueiro, Botas de Caminhar nas Cinzas
 
 ## Sequência 4 — Cavaleiro de Sangue de Ferro
@@ -72,8 +72,8 @@ Grupo: Caçador · Assassino
 - **Ingrediente auxiliar**: Lava Fervente
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Ulma (Ato 3), Manip Cragbender (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +4, Classe de Armadura +1, Imune a Medo, Proficiência em Persuasão, Testes de Intimidação +2
-- **Habilidades obtidas**: Laço de Sangue de Ferro, Estandarte de Sangue de Ferro, Comandar, Arma de Sangue de Ferro, Fogo e Aço
+- **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +4, Ações +1, Classe de Armadura +1, Imune a Medo, Proficiência em Persuasão, Testes de Intimidação +2
+- **Habilidades obtidas**: Laço de Sangue de Ferro, Estandarte de Sangue de Ferro, Arma de Sangue de Ferro, Fogo e Aço
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Peitoral de Ferro e Sangue, Glaive-Estandarte de Ferro e Sangue, Argola de Ferro dos Laços
 
 ## Sequência 3 — Bispo da Guerra
@@ -83,6 +83,6 @@ Grupo: Caçador · Assassino
 - **Ingrediente auxiliar**: Sangue de Centauro Bipolar
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Punho Creekrider (Ato 3), Cônsul de Ferro Yoonce Dentuço (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +5, Força +1, Margem de Acerto crítico +1
+- **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +5, Força +1, Margem de Acerto crítico +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Fortalecimento da Legião, Poder Concentrado, Chamas da Guerra
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Mitra do Bispo da Guerra, Incensário da Guerra, Manto de Penas da Legião

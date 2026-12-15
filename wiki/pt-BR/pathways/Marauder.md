@@ -18,7 +18,7 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Torturador Spike (Ato 1), Barton (Ato 1), Garias (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +5, Vantagem em testes de Prestidigitação, Iniciativa +1, Proficiência em Prestidigitação, Testes de Prestidigitação +2, Fraqueza: Capacidade de carga ×0.9
-- **Habilidades obtidas**: Olhos e Mãos do Ladrão, Pilhagem, Manejo de Faca, Pés Ligeiros
+- **Habilidades obtidas**: Olhos e Mãos do Ladrão, Pilhagem
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Luvas do Batedor de Carteiras, Sapatos sem Som, Anel de Dono Desconhecido
 
 ## Sequência 8 — Trapaceiro
@@ -28,8 +28,8 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Lágrimas Alheias
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Buthir (Ato 1), Fezzerk (Ato 1)
-- **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +4, Vantagem em testes de Manipulação, Proficiência em Manipulação, Testes de Manipulação +2
-- **Habilidades obtidas**: Desviar Pensamentos, Trapaça, Mãos Rápidas
+- **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +4, Destreza +1, Vantagem em testes de Manipulação, Proficiência em Manipulação, Testes de Manipulação +2
+- **Habilidades obtidas**: Desviar Pensamentos
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Dedo Decepado, Dados Viciados, Pingente de Língua de Prata
 
 ## Sequência 7 — Criptólogo
@@ -39,8 +39,8 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Sangue de Esfinge
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Anão Malsombrado (Ato 2), Humano Malsombrado (Ato 2)
-- **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Vantagem em testes de Investigação, Vantagem em testes de Furtividade, Proficiência em Investigação, Testes de Investigação +2
-- **Habilidades obtidas**: Decifração, Duplo Fantasma, Dor Fantasma, Ocultação Ilusória
+- **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Ação bônus +1, Vantagem em testes de Investigação, Vantagem em testes de Furtividade, Proficiência em Investigação, Testes de Investigação +2
+- **Habilidades obtidas**: Decifração, Duplo Fantasma, Pontos Fracos Decifrados, Ocultação Ilusória
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Óculos de Cifra, Caco de Espelho Partido, Capa de Neblina
 
 ## Sequência 6 — Ladrão do Fogo
@@ -61,8 +61,8 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Sangue de Rato Devorador de Sonhos
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Olfaith Olumssdottir (Ato 3), Vigia do Fogo Infernal (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Vantagem em salvaguardas de Inteligência, Proficiência em Intuição, Testes de Furtividade +2
-- **Habilidades obtidas**: Roubar Pensamentos, Implantar Sonho, Esquecimento
+- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Inteligência +1, Vantagem em salvaguardas de Inteligência, Proficiência em Intuição, Testes de Furtividade +2
+- **Habilidades obtidas**: Pilhagem de Dor, Roubar Pensamentos, Implantar Sonho, Transferir a Dor
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Diadema da Rede de Sonhos, Frasco de Pensamentos, Véu do Esquecimento
 
 ## Sequência 4 — Parasita
@@ -72,8 +72,8 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Secreção do Inseto Maligno Fantoche
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Cambion Vingativo (Ato 3), Punho Curandeiro Pagnola (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Margem de Acerto crítico +1, Iniciativa +2, Proficiência em Persuasão, Testes de Furtividade +2
-- **Habilidades obtidas**: Roubo de Corpo, Parasitar, Pilhagem de Vitalidade
+- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Ações +1, Margem de Acerto crítico +1, Iniciativa +2, Proficiência em Persuasão, Testes de Furtividade +2
+- **Habilidades obtidas**: Roubo de Corpo, Parasitar, Parasitar Inimigo
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel da Sanguessuga, Máscara de Rosto Alheio, Roupa de Couro que Respira pela Espinha
 
 ## Sequência 3 — Mentor do Engano
@@ -83,6 +83,6 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Mortalha de Micélio do Sacerdote Blasfemo
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Phase (Ato 3), Assassino Profano Rycke (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, Vantagem em salvaguardas de Sabedoria, CD para resistir magia +1
+- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, Vantagem em salvaguardas de Sabedoria, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Enganar as Leis, Grande Engano, Erro de Julgamento
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Coroa Falsa, Balança Inclinada, Cimitarra Traiçoeira

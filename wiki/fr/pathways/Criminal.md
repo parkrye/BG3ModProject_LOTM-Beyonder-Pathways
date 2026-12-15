@@ -17,8 +17,8 @@ Groupe: Criminel · Prisonnier
 - **Ingrédient secondaire**: Sang de chien féroce
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Torgga (Acte 1), Karad (Acte 1)
-- **Changements corporels**: Maximum de points de vie +4, Spiritualité +4, Avantage aux tests de Supercherie, Avantage aux tests de Discrétion, Maîtrise d'Escamotage, Tests de Discrétion +2, Faiblesse : Désavantage aux jets de sauvegarde de Sagesse (Désir)
-- **Capacités obtenues**: Instinct criminel, Maîtrise des armes, Coup de surin, Rôder, Menacer
+- **Changements corporels**: Maximum de points de vie +4, Spiritualité +4, Avantage aux tests de Supercherie, Avantage aux tests de Discrétion, Maîtrise d'Escamotage, Tests de Discrétion +2, Faiblesse : Désavantage aux jets de sauvegarde de Sagesse
+- **Capacités obtenues**: Instinct criminel, Maîtrise des armes, Menacer
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Surin de manche, Capuche de ruelle, Coup-de-poing clouté
 
 ## Séquence 8 — Ange aux ailes brisées
@@ -28,8 +28,8 @@ Groupe: Criminel · Prisonnier
 - **Ingrédient secondaire**: Sang du Roi des rats
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Dror Ragzlin (Acte 1), Gobelours maigrichon (Acte 1), Grenouille déboussolée (Acte 1)
-- **Changements corporels**: Maximum de points de vie +5, Spiritualité +3, Avantage aux tests de Intimidation, Maîtrise de la supercherie, Tests de Supercherie +2
-- **Capacités obtenues**: Chute, Marque de dépravation, Grâce déchue
+- **Changements corporels**: Maximum de points de vie +5, Spiritualité +3, Force +1, Avantage aux tests de Intimidation, Maîtrise de la supercherie, Tests de Supercherie +2
+- **Capacités obtenues**: Préparer un enduit toxique, Lancer de brume toxique
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Auréole brisée, Plume roussie, Anneau-chapelet du pécheur
 
 ## Séquence 7 — Tueur en série
@@ -39,8 +39,8 @@ Groupe: Criminel · Prisonnier
 - **Ingrédient secondaire**: Sang de vautour mangeur d'hommes
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Chef kuo-toa maudit (Acte 2), Maman (Acte 2)
-- **Changements corporels**: Maximum de points de vie +6, Spiritualité +4, Plage de coup critique +1, Maîtrise de la survie, Tests de Discrétion +2
-- **Capacités obtenues**: Odeur du sang, Meurtre, Désigner une proie, Boucherie
+- **Changements corporels**: Maximum de points de vie +6, Spiritualité +4, Action bonus +1, Plage de coup critique +1, Maîtrise de la survie, Tests de Discrétion +2
+- **Capacités obtenues**: Pulsion meurtrière, Mépris des faibles, Choisir une victime, Traque
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Marque de dépravation, Couperet du meurtrier, Collier de trophées
 
 ## Séquence 6 — Diable
@@ -51,7 +51,7 @@ Groupe: Criminel · Prisonnier
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Blunt Skuncher (Acte 3), Tête de mort de Bhaal Blythe (Acte 3)
 - **Changements corporels**: Maximum de points de vie +7, Spiritualité +4, Résistance aux dégâts de feu, Force +1, Vision dans le noir 18 m, Maîtrise des Arcanes, Tests de Intimidation +2
-- **Capacités obtenues**: Feu infernal, Ténèbres abyssales, Langue du Diable, Forme de Diable, Rite sacrificiel
+- **Capacités obtenues**: Feu infernal, Ténèbres abyssales, Langue de l'ordure : lenteur, Forme de Diable
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cornes de feu infernal, Globe oculaire abyssal, Armure en peau de démon
 
 ## Séquence 5 — Apôtre du désir
@@ -61,8 +61,8 @@ Groupe: Criminel · Prisonnier
 - **Ingrédient secondaire**: Sang de succube
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Helsik (Agente du diable) (Acte 3), Invocateur de Bhaal Hivune (Acte 3), Ménestrel Glist (Acte 3), Poing Ghainemeir (Acte 3)
-- **Changements corporels**: Maximum de points de vie +8, Spiritualité +4, Avantage aux tests de Persuasion, DD des sorts +1, Maîtrise de la persuasion, Tests de Persuasion +2
-- **Capacités obtenues**: Attiser le désir, Murmure de la cupidité, Vague de tentation
+- **Changements corporels**: Maximum de points de vie +8, Spiritualité +4, Avantage aux tests de Persuasion, Degré de difficulté des sorts +1, Maîtrise de la persuasion, Tests de Persuasion +2
+- **Capacités obtenues**: Attiser le désir, Ombre du désir
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pendentif du calice du désir, Anneau d'or de l'avidité, Gants de velours du tentateur
 
 ## Séquence 4 — Démon
@@ -72,8 +72,8 @@ Groupe: Criminel · Prisonnier
 - **Ingrédient secondaire**: Sang de démon du désir
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Sarevok Anchev (Élu de Bhaal) (Acte 3), Cambion vengeur (Acte 3), Ce qui rôde (Acte 3)
-- **Changements corporels**: Maximum de points de vie +10, Spiritualité +4, Résistance aux dégâts de poison, Plage de coup critique +1, Maîtrise : Intimidation, Avantage aux tests de Perspicacité
-- **Capacités obtenues**: Dépravation, Domination du Démon, Contrôle du sang et des fluides
+- **Changements corporels**: Maximum de points de vie +10, Spiritualité +4, Actions +1, Résistance aux dégâts de poison, Plage de coup critique +1, Maîtrise : Intimidation, Avantage aux tests de Perspicacité
+- **Capacités obtenues**: Chair du Démon, Dépravation, Domination, Souillure abyssale
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Hache du démon, Fiole remplie de sang, Couronne cornue du tyran
 
 ## Séquence 3 — Radoteur
@@ -83,6 +83,6 @@ Groupe: Criminel · Prisonnier
 - **Ingrédient secondaire**: Fluides corporels de diable du verbe
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Inatra la Rusée (Acte 3), Assassin impie Mitchia (Acte 3)
-- **Changements corporels**: Maximum de points de vie +12, Spiritualité +5, DD des sorts +1
-- **Capacités obtenues**: Radotage, Pacte du Diable, Parole de corruption
+- **Changements corporels**: Maximum de points de vie +12, Spiritualité +5, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
+- **Capacités obtenues**: Radotage, Pacte du Diable, Parole de corruption, Langue de l'ordure : mort
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Langue d'argent du radoteur, Anneau signé de sang, Manteau abyssal

@@ -18,7 +18,7 @@ Groupe: Cultivateur · Apothicaire
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Pisteur gobelin (Acte 1), Bagarreur gobelin (Acte 1)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Avantage aux tests de Nature, Avantage aux tests de Survie, Maîtrise de la nature, Tests de Survie +2, Faiblesse : Vitesse de déplacement -1.5 m
-- **Capacités obtenues**: Graine de guérison, Graine de liane, Graine d'épines, Prévisions météo
+- **Capacités obtenues**: Prévisions météo, Graine de croissance, Arme de ronces
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bourse de graines à terre humide, Chapeau de paille usé par les intempéries, Gants de ronces
 
 ## Séquence 8 — Médecin
@@ -28,8 +28,8 @@ Groupe: Cultivateur · Apothicaire
 - **Ingrédient secondaire**: Peuplier béni
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Wren (Acte 1), Masque du regret (Acte 1)
-- **Changements corporels**: Maximum de points de vie +5, Spiritualité +4, Avantage aux tests de Médecine, Maîtrise de la médecine, Tests de Médecine +2
-- **Capacités obtenues**: Graine à spores anesthésiantes, Graine d'herbes, Guérison des maladies, Suture de l'âme
+- **Changements corporels**: Maximum de points de vie +5, Spiritualité +4, Sagesse +1, Avantage aux tests de Médecine, Maîtrise de la médecine, Tests de Médecine +2
+- **Capacités obtenues**: Graine à spores, Guérison des maladies
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau vert, Tube de roseau à écouter, Aiguille de suture en argent
 
 ## Séquence 7 — Prêtre des moissons
@@ -50,8 +50,8 @@ Groupe: Cultivateur · Apothicaire
 - **Ingrédient secondaire**: Sang de chauve-souris venimeuse
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Adrielle (Acte 3), Poing Havard (Acte 3)
-- **Changements corporels**: Maximum de points de vie +7, Spiritualité +5, Avantage aux jets de sauvegarde de Constitution, Maîtrise : Investigation, Tests de Médecine +2
-- **Capacités obtenues**: Combinaison de Graines, Hybridation, Champignon de chair
+- **Changements corporels**: Maximum de points de vie +7, Spiritualité +5, Action bonus +1, Avantage aux jets de sauvegarde de Constitution, Maîtrise : Investigation, Tests de Médecine +2
+- **Capacités obtenues**: Combinaison de Graines, Hybridation
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Couteau à greffer, Bocal à spécimen grouillant, Cape de mousse humide
 
 ## Séquence 5 — Druide
@@ -62,7 +62,7 @@ Groupe: Cultivateur · Apothicaire
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Masque de servitude (Acte 3), Greffière Tamara (Acte 3)
 - **Changements corporels**: Maximum de points de vie +8, Spiritualité +5, Avantage aux tests de Dressage, Immunisé : Empoisonné, Maîtrise du dressage, Avantage aux tests de Discrétion
-- **Capacités obtenues**: Bestialisation, Gaz toxique noir, Lianes mutées, Art de la terre, Graine du Druide
+- **Capacités obtenues**: Bestialisation, Gaz toxique noir, Art de la terre
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Peau de vieil ours, Bâton de gui, Encensoir à spores noires
 
 ## Séquence 4 — Alchimiste antique
@@ -72,7 +72,7 @@ Groupe: Cultivateur · Apothicaire
 - **Ingrédient secondaire**: Sang de prêtre géant des moissons
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Oliver Quarlic (Acte 3), Poing Ulinn (Acte 3)
-- **Changements corporels**: Maximum de points de vie +10, Spiritualité +5, Constitution +1, DD des sorts +1, Maîtrise des Arcanes, Tests de Dressage +2
+- **Changements corporels**: Maximum de points de vie +10, Spiritualité +5, Actions +1, Constitution +1, Degré de difficulté des sorts +1, Maîtrise des Arcanes, Tests de Dressage +2
 - **Capacités obtenues**: Contrôle des créatures inférieures, Graine de vie, Déferlement de vie, Créer la vie, Mutagenèse
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Alambic de vie, Gants de mutation, Anneau en bois de cerf
 
@@ -83,6 +83,6 @@ Groupe: Cultivateur · Apothicaire
 - **Ingrédient secondaire**: Sang de l'ancien géant des moissons
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Jaryd (Acte 3), Gantelet noir Hahns Rives (Acte 3)
-- **Changements corporels**: Maximum de points de vie +12, Spiritualité +6, Résistance aux dégâts nécrotiques
+- **Changements corporels**: Maximum de points de vie +12, Spiritualité +6, Résistance aux dégâts nécrotiques, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Drain de vie, Cycle de la vie, Cortège funèbre
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lanterne de cortège funèbre, Faucille de fleurs fanées, Graine du cycle

@@ -18,7 +18,7 @@ Gruppe: Jäger · Assassine
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Goblin-Fährtenleser (Akt 1), Goblin-Fährtenleser (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Vorteil bei Würfen auf Überlebenskunst, Initiative +2, Geübt: Überleben, Vorteil bei Würfen auf Wahrnehmung, Schwäche: Nachteil bei Würfen auf Heimlichkeit
-- **Erhaltene Fähigkeiten**: Beute markieren, Falle stellen, Verfolgung, Glut werfen
+- **Erhaltene Fähigkeiten**: Spur der Beute, Beute markieren, Falle stellen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Jagdhorn, Schlingenhandschuhe, Glutzunderbeutel
 
 ## Sequenz 8 — Provokateur
@@ -28,8 +28,8 @@ Gruppe: Jäger · Assassine
 - **Nebenzutat**: Destillierter Schnaps
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Flind (Anführerin des Gnollrudels) (Akt 1), Gnoll-Fleischnager (Akt 1), Gnoll-Jäger (Akt 1)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +3, Vorteil bei Würfen auf Einschüchtern, Geübt: Auftreten, Würfe auf Einschüchtern +2
-- **Erhaltene Fähigkeiten**: Provozieren, Verspotten, Gaslighting
+- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +3, Stärke +1, Vorteil bei Würfen auf Einschüchtern, Geübt: Auftreten, Würfe auf Einschüchtern +2
+- **Erhaltene Fähigkeiten**: Herausforderung, Provozieren
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Spöttische Halbmaske, Rotes Stierkämpfercape, Brosche der gespaltenen Zunge
 
 ## Sequenz 7 — Pyromane
@@ -39,8 +39,8 @@ Gruppe: Jäger · Assassine
 - **Nebenzutat**: Blut eines Feuersalamanders
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Minthara (Ränke und Krieg) (Akt 1), Ch'r'ai Tska'an (Akt 2), Justiziar-Rächer (Akt 2)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +4, Resistent gegen Feuerschaden., Übung in Einschüchtern, Vorteil bei Würfen auf Athletisch
-- **Erhaltene Fähigkeiten**: Flamme schleudern, Flammenwaffe, Flammenkrähen, Flammenspeer, Feuerwand
+- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +4, Bonusaktion +1, Resistent gegen Feuerschaden., Übung in Einschüchtern, Vorteil bei Würfen auf Athletisch
+- **Erhaltene Fähigkeiten**: Flamme schleudern, Flammenwaffe, Flammenkrähen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Verkohlte Sichelklinge, Streichholzschachtel des Pyromanen, Krähenfeder-Langbogen
 
 ## Sequenz 6 — Verschwörer
@@ -51,7 +51,7 @@ Gruppe: Jäger · Assassine
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Soxx (Akt 3), Todeshaupt Bhaals Spaulder (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +7, Spiritualität +4, Vorteil bei Würfen auf Motiv erkennen, Initiative +1, Geübt: Täuschen, Würfe auf Motiv erkennen +2
-- **Erhaltene Fähigkeiten**: Ölfalle, Zwietracht säen, Aufklärung
+- **Erhaltene Fähigkeiten**: Nebel des Krieges, Kommando, Flammenspeer, Feuerwand
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Kontobuch des Verschwörers, Späher-Monokel, Geölter Umhang
 
 ## Sequenz 5 — Schnitter
@@ -62,7 +62,7 @@ Gruppe: Jäger · Assassine
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Woyy (Akt 3), Stahlwächter (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +4, Bereich für Kritische Treffer +1, Bewegungsrate +1.5 m, Geübt: Heimlichkeit, Würfe auf Überlebenskunst +2
-- **Erhaltene Fähigkeiten**: Flammenversetzung, Ernten, Gemetzel
+- **Erhaltene Fähigkeiten**: Ernten, Flammenversetzung, Gemetzel
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sichel des Schnitters, Schlachterschürze, Aschewandler-Stiefel
 
 ## Sequenz 4 — Eisenblut-Ritter
@@ -72,8 +72,8 @@ Gruppe: Jäger · Assassine
 - **Nebenzutat**: Kochende Lava
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Ulma (Akt 3), Manip Cragbender (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +4, Rüstungsklasse +1, Immun gegen Verängstigt, Geübt: Überzeugen, Würfe auf Einschüchtern +2
-- **Erhaltene Fähigkeiten**: Eisenblut-Bund, Eisenblut-Banner, Kommando, Eisenblut-Waffe, Feuer und Stahl
+- **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +4, Aktionen +1, Rüstungsklasse +1, Immun gegen Verängstigt, Geübt: Überzeugen, Würfe auf Einschüchtern +2
+- **Erhaltene Fähigkeiten**: Eisenblut-Bund, Eisenblut-Banner, Eisenblut-Waffe, Feuer und Stahl
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Eisenblut-Brustplatte, Eisenblut-Bannergleve, Eisenring der Bande
 
 ## Sequenz 3 — Kriegsbischof
@@ -83,6 +83,6 @@ Gruppe: Jäger · Assassine
 - **Nebenzutat**: Blut eines bipolaren Kentauren
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Faust Creekrider (Akt 3), Eiserner Konsul Unterbiss Yoonce (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +5, Stärke +1, Bereich für Kritische Treffer +1
+- **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +5, Stärke +1, Bereich für Kritische Treffer +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Legionsverstärkung, Gebündelte Macht, Flammen des Krieges
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Mitra des Kriegsbischofs, Räuchergefäß des Krieges, Legionsfedermantel

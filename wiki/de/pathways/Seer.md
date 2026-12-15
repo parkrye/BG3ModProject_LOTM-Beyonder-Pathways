@@ -17,8 +17,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Nachtvanille
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Olly (Akt 1), Cefrey (Akt 1)
-- **Körperliche Veränderungen**: Spiritualität +6, Initiative +2, Vorteil bei Würfen auf Wahrnehmung, Geübt: Arkane Kunde, Vorteil bei Würfen auf Motiv erkennen, Schwäche: Nachteil bei Rettungswürfen auf Konstitution
-- **Erhaltene Fähigkeiten**: Gefahrenahnung, Wahrsagung, Geistersicht, Traumwahrsagung, Wahrsagenadel
+- **Körperliche Veränderungen**: Spiritualität +6, Weisheit +1, Vorteil bei Würfen auf Wahrnehmung, Geübt: Arkane Kunde, Vorteil bei Würfen auf Motiv erkennen, Schwäche: Nachteil bei Rettungswürfen auf Konstitution
+- **Erhaltene Fähigkeiten**: Gründliche Vorbereitung, Hohe Spiritualität, Wahrsagung, Geistersicht, Traumwahrsagung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Kristallpendel der Wahrsagung, Abgegriffenes Tarotdeck, Schlafmütze der Wahrträume
 
 ## Sequenz 8 — Clown
@@ -29,7 +29,7 @@ Gruppe: Seher · Lehrling · Dieb
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Holzwaid (Akt 1), Uralter Schlamm-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Spiritualität +5, Sprungweite ×1.5, Halber Fallschaden, Vorteil bei Würfen auf Akrobatik, Geübt: Akrobatik, Vorteil bei Würfen auf Auftreten
-- **Erhaltene Fähigkeiten**: Spirituelle Intuition, Bewegungsvorhersage, Wurfkunst des Clowns, Gelassenheit des Clowns, Papierdolch, Komische Beinarbeit, Possen
+- **Erhaltene Fähigkeiten**: Bewegungsvorhersage, Wurfkunst des Clowns, Gelassenheit des Clowns, Papierdolch, Possen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Wasserspeier-Brille, Rote Nase des Spaßmachers, Papierklingen-Handschuhe
 
 ## Sequenz 7 — Zauberkünstler
@@ -39,7 +39,7 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Tropfenförmiges Edelsteinpulver
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Höherer Zombie (Akt 2), Wiederhergestellter Scharfschütze (Akt 2)
-- **Körperliche Veränderungen**: Spiritualität +6, Vorteil bei Würfen auf Fingerfertigkeit, Bewegungsrate +1.5 m, Geübt: Fingerfertigkeit, Vorteil bei Würfen auf Täuschen
+- **Körperliche Veränderungen**: Spiritualität +6, Bonusaktion +1, Vorteil bei Würfen auf Fingerfertigkeit, Bewegungsrate +1.5 m, Geübt: Fingerfertigkeit, Vorteil bei Würfen auf Täuschen
 - **Erhaltene Fähigkeiten**: Papierfigur-Ersatz, Flammensprung, Luftgeschoss, Requisiten des Zauberkünstlers, Flammenkontrolle, Wundübertragung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Zylinder des Zauberkünstlers, Stellvertreter-Lumpenpuppe, Handschuhe der verborgenen Glut
 
@@ -50,8 +50,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Blut eines Tausendgesichtigen Jägers
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Shiv Dahlia (Akt 3), Faust Griff (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +6, Würfe auf Täuschen +4, Würfe auf Auftreten +2, Geübt: Täuschen
-- **Erhaltene Fähigkeiten**: Maske des Gesichtslosen, Gesicht wechseln, Falsches Gesicht, Verfolgung
+- **Körperliche Veränderungen**: Spiritualität +6, Charisma +1, Würfe auf Täuschen +4, Würfe auf Auftreten +2, Geübt: Täuschen
+- **Erhaltene Fähigkeiten**: Maske des Gesichtslosen, Gesicht wechseln
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Maske ohne Gesichtszüge, Handschuhe der fremden Hand, Spurensucher-Kompass
 
 ## Sequenz 5 — Marionettenspieler
@@ -61,8 +61,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Goldquellwasser der Insel Sonia
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Maske des Schreckens (Akt 3), Stahlwächter (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +6, Zauberrettungs-SG +1, Übung in Nachforschungen, Würfe auf Fingerfertigkeit +2, Schwäche: Nachteil bei Rettungswürfen auf Stärke
-- **Erhaltene Fähigkeiten**: Marionetten-Ersatz, Kontrolle der Geistkörperfäden, Befehl über die Fäden, Fäden des Geistkörpers sehen
+- **Körperliche Veränderungen**: Spiritualität +6, Bonusaktion +1, Zauberrettungs-SG +1, Übung in Nachforschungen, Würfe auf Fingerfertigkeit +2, Schwäche: Nachteil bei Rettungswürfen auf Stärke
+- **Erhaltene Fähigkeiten**: Marionetten-Ersatz, Kontrolle der Geistkörperfäden: Marionettisierung, Kontrolle der Geistkörperfäden: Völlige Kampfunfähigkeit, Befehl über die Fäden, Fäden des Geistkörpers sehen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Spule der Fäden des Geistkörpers, Marionettenkreuz, Gefädelter Frack
 
 ## Sequenz 4 — Trugzauberer
@@ -72,8 +72,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Blut des Bizarro-Gestaltwandlers
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Cassivora Dophir (Akt 3), Banes Faust Gasper Throaks (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +6, Initiative +2, Vorteil bei Rettungswürfen auf Weisheit, Geübt: Überzeugen, Vorteil bei Würfen auf Arkane Kunde
-- **Erhaltene Fähigkeiten**: Geisterwürmer, Marionettentausch, Trugzauberei, Seelenwürmer, Gestaltwandel: Tier, Große Gehörhalluzination
+- **Körperliche Veränderungen**: Spiritualität +6, Weisheit +1, Vorteil bei Rettungswürfen auf Weisheit, Geübt: Überzeugen, Vorteil bei Würfen auf Arkane Kunde
+- **Erhaltene Fähigkeiten**: Seelenwürmer, Marionettentausch, Trugzauberei, Seelenwürmer einpflanzen, Gestaltwandel: Tier
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Rückwärtslaufende Taschenuhr, Ring der windenden Würmer, Verdrehtes Tierfell
 
 ## Sequenz 3 — Gelehrter der Vorzeit
@@ -83,6 +83,6 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Blut des Hundes von Fulgrim
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Orin die Rote (Gesichtslose) (Akt 3), Boss Friol (Akt 3), Felogarde Liadan (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +7, Zauberrettungs-SG +1, Resistent gegen psychischen Schaden., Schwäche: Nachteil bei Würfen auf Athletisch
-- **Erhaltene Fähigkeiten**: Vergangenes Selbst, Historische Projektion, Lücke in der Geschichte
+- **Körperliche Veränderungen**: Spiritualität +7, Zauberrettungs-SG +1, Resistent gegen psychischen Schaden., Alle Schwächen der Sequenzen dieses Pfades verschwinden
+- **Erhaltene Fähigkeiten**: Vergangenes Selbst, Historische Projektion
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Verblasste Chronik, Medaillon mit dem Bildnis von gestern, Mantel der Geschichtslücken

@@ -18,7 +18,7 @@ Groupe: Avocat · Arbitre
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Lur Jox (Acte 1), Garde de pierre Kur (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +5, Avantage aux tests de Persuasion, Initiative +1, Maîtrise de la persuasion, Avantage aux tests de Perspicacité, Faiblesse : Désavantage aux tests de Athlétisme
-- **Capacités obtenues**: Faille dans l'ordre, Objection, Vide juridique, Réfutation, Éloquence
+- **Capacités obtenues**: Faille dans l'ordre, Objection, Réfutation
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Plume chercheuse de failles, Épingle de cravate à langue d'argent, Anneau de plaidoirie
 
 ## Séquence 8 — Barbare
@@ -29,7 +29,7 @@ Groupe: Avocat · Arbitre
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Nere (Tyran) (Acte 1), Novice Grumm (Acte 1), Sergent Thrinn (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +4, Force +1, Avantage aux tests de Intimidation, Maîtrise de l'athlétisme, Tests de Intimidation +2
-- **Capacités obtenues**: Résilience barbare, Corps sauvage, Frappe sauvage, Rugissement du Barbare
+- **Capacités obtenues**: Résilience barbare, Corps sauvage
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Main de la peur, Collier de crocs, Bandeau rugissant
 
 ## Séquence 7 — Corrupteur
@@ -39,8 +39,8 @@ Groupe: Avocat · Arbitre
 - **Ingrédient secondaire**: Jus de datura doré
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Âme-en-peine (Acte 2), Vengeur justicier (Acte 2)
-- **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Avantage aux tests de Supercherie, Maîtrise de la supercherie, Tests de Persuasion +2
-- **Capacités obtenues**: Pot-de-vin : affaiblissement, Pot-de-vin : charme, Inspirer confiance, Pot-de-vin : arrogance, Pot-de-vin : lien
+- **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Charisme +1, Avantage aux tests de Supercherie, Maîtrise de la supercherie, Tests de Persuasion +2
+- **Capacités obtenues**: Pot-de-vin : affaiblissement, Pot-de-vin : charme, Pot-de-vin : arrogance, Pot-de-vin : lien
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Pièce dorée, Registre des pots-de-vin, Gants de velours
 
 ## Séquence 6 — Baron de la Corruption
@@ -50,8 +50,8 @@ Groupe: Avocat · Arbitre
 - **Ingrédient secondaire**: Sang de babouin à visage humain
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Yurgir (orthon) (Acte 2), Wobb (Acte 3), Garde d'acier du feu infernal (Acte 3)
-- **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, DD des sorts +1, Avantage aux jets de sauvegarde de Charisme, Maîtrise : Intimidation, Tests de Perspicacité +2
-- **Capacités obtenues**: Distorsion : trajectoire, Distorsion : sceau, Distorsion : paroles, Corruption
+- **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Action bonus +1, Degré de difficulté des sorts +1, Avantage aux jets de sauvegarde de Charisme, Maîtrise : Intimidation, Tests de Perspicacité +2
+- **Capacités obtenues**: Distorsion : trajectoire, Distorsion : paroles, Corruption
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Chevalière pourrie, Demi-masque difforme, Épée rouillée du baron
 
 ## Séquence 5 — Mentor du Désordre
@@ -72,8 +72,8 @@ Groupe: Avocat · Arbitre
 - **Ingrédient secondaire**: Ongles d'ombre fantôme à tête de chat
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Cambion vengeur (Acte 3), Poing de Baine Gudrun (Acte 3)
-- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Résistance aux dégâts nécrotiques, Maîtrise de l'histoire, Tests de Intimidation +2
-- **Capacités obtenues**: Don, Lancer un pot-de-vin, Exploiter, Amplifier, Fausser la mesure
+- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Actions +1, Résistance aux dégâts nécrotiques, Maîtrise de l'histoire, Tests de Intimidation +2
+- **Capacités obtenues**: Exploiter, Amplifier, Fausser la mesure
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Blason du comte déchu, Gants de largesse, Monocle de mesure
 
 ## Séquence 3 — Mage frénétique
@@ -83,6 +83,6 @@ Groupe: Avocat · Arbitre
 - **Ingrédient secondaire**: Dents d'homme-singe violent
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Gortash (Seigneur de la tyrannie) (Acte 3), Fossoyeur Karcen (Acte 3), Gantelet noir Uva (Acte 3)
-- **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, DD des sorts +1
+- **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Frénésie, Inversion des règles, Verdict des Déchus
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Tambour de frénésie, Fétiche du verdict déchu, Peau du chaman

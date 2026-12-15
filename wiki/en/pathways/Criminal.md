@@ -17,8 +17,8 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Savage Dog's Blood
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Torgga (Act 1), Karad (Act 1)
-- **Body changes**: Maximum Hit Points +4, Spirituality +4, Advantage on Deception checks, Advantage on Stealth Checks, Sleight of Hand Proficiency, Stealth checks +2, Weakness: Disadvantage on Wisdom Saving Throws (Desire)
-- **Abilities gained**: Criminal Instinct, Weapon Mastery, Shank, Lurk, Threaten
+- **Body changes**: Maximum Hit Points +4, Spirituality +4, Advantage on Deception checks, Advantage on Stealth Checks, Sleight of Hand Proficiency, Stealth checks +2, Weakness: Disadvantage on Wisdom saves
+- **Abilities gained**: Criminal Instinct, Weapon Mastery, Threaten
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sleeve Shiv, Back Alley Hood, Studded Knuckle Duster
 
 ## Sequence 8 — Unwinged Angel
@@ -28,8 +28,8 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Rat King's Blood
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Dror Ragzlin (Act 1), Scrawny Bugbear (Act 1), Addled Frog (Act 1)
-- **Body changes**: Maximum Hit Points +5, Spirituality +3, Advantage on Intimidation checks, Deception Proficiency, Deception checks +2
-- **Abilities gained**: Fall, Brand of Depravity, Fallen Grace
+- **Body changes**: Maximum Hit Points +5, Spirituality +3, Strength +1, Advantage on Intimidation checks, Deception Proficiency, Deception checks +2
+- **Abilities gained**: Brew Toxin, Throw Poison Fog
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Broken Halo, Charred Feather, Sinner's Rosary Ring
 
 ## Sequence 7 — Serial Killer
@@ -39,8 +39,8 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Man-Eating Vulture's Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Cursed Kuo-Toa Chief (Act 2), Mummy (Act 2)
-- **Body changes**: Maximum Hit Points +6, Spirituality +4, Critical Hit range +1, Survival Proficiency, Stealth checks +2
-- **Abilities gained**: Scent of Blood, Murder, Designate Prey, Butcher
+- **Body changes**: Maximum Hit Points +6, Spirituality +4, Bonus Action +1, Critical Hit range +1, Survival Proficiency, Stealth checks +2
+- **Abilities gained**: Murderous Urge, Contempt for the Weak, Seek Victim, Stalk
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Brand of Depravity, Murderer's Cleaver, Trophy Necklace
 
 ## Sequence 6 — Devil
@@ -51,7 +51,7 @@ Group: Criminal · Prisoner
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Blunt Skuncher (Act 3), Death's Head of Bhaal Blythe (Act 3)
 - **Body changes**: Maximum Hit Points +7, Spirituality +4, Resistant to Fire Damage, Strength +1, Darkvision 18 m, Arcana Proficiency, Intimidation checks +2
-- **Abilities gained**: Hellfire, Abyssal Darkness, Devil's Tongue, Devil Form, Sacrificial Rite
+- **Abilities gained**: Hellfire, Abyssal Darkness, Filthy Tongue: Slow, Devil Form
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hellfire Horns, Abyssal Eyeball, Demon Hide Armour
 
 ## Sequence 5 — Desire Apostle
@@ -61,8 +61,8 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Succubus's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Helsik (Devil's Agent) (Act 3), Invoker of Bhaal Hivune (Act 3), Harper Glist (Act 3), Fist Ghainemeir (Act 3)
-- **Body changes**: Maximum Hit Points +8, Spirituality +4, Advantage on Persuasion checks, Spell save DC +1, Persuasion Proficiency, Persuasion checks +2
-- **Abilities gained**: Incite Desire, Whisper of Greed, Wave of Temptation
+- **Body changes**: Maximum Hit Points +8, Spirituality +4, Advantage on Persuasion checks, Spell Save DC +1, Persuasion Proficiency, Persuasion checks +2
+- **Abilities gained**: Incite Desire, Shadow of Desire
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Chalice of Desire Pendant, Gold Ring of Greed, Tempter's Velvet Gloves
 
 ## Sequence 4 — Demon
@@ -72,8 +72,8 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Desire Demon's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Sarevok Anchev (Chosen of Bhaal) (Act 3), Vengeful Cambion (Act 3), That Which Lurks (Act 3)
-- **Body changes**: Maximum Hit Points +10, Spirituality +4, Resistant to Poison Damage, Critical Hit range +1, Intimidation proficiency, Advantage on Insight checks
-- **Abilities gained**: Depravity, Demon's Domination, Blood and Fluid Control
+- **Body changes**: Maximum Hit Points +10, Spirituality +4, Actions +1, Resistant to Poison Damage, Critical Hit range +1, Intimidation proficiency, Advantage on Insight checks
+- **Abilities gained**: Demon Flesh, Depravity, Domination, Abyssal Pollution
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Fiend's Axe, Blood-Filled Vial, Tyrant's Horned Crown
 
 ## Sequence 3 — Blatherer
@@ -83,6 +83,6 @@ Group: Criminal · Prisoner
 - **Supplementary ingredient**: Word Devil's Bodily Fluids
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Slick Inatra (Act 3), Unholy Assassin Mitchia (Act 3)
-- **Body changes**: Maximum Hit Points +12, Spirituality +5, Spell save DC +1
-- **Abilities gained**: Blather, Devil's Covenant, Word of Corruption
+- **Body changes**: Maximum Hit Points +12, Spirituality +5, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
+- **Abilities gained**: Blather, Devil's Covenant, Word of Corruption, Filthy Tongue: Death
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Blatherer's Silver Tongue, Blood-Signed Ring, Abyssal Mantle

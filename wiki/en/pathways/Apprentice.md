@@ -17,8 +17,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Goat's Beard Hydrosol
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Jarg (Act 1), Vol (Act 1)
-- **Body changes**: Spirituality +6, Movement speed +3 m, Advantage on Investigation checks, Acrobatics Proficiency, Advantage on Arcana checks, Weakness: Disadvantage on Strength Saving Throws
-- **Abilities gained**: Apprentice's Versatility, Pass Through Door, Open Door, Spiritual Perception, Spirituality Bullet
+- **Body changes**: Spirituality +6, Movement speed +3 m, Advantage on Investigation checks, Acrobatics Proficiency, Advantage on Arcana checks, Weakness: Disadvantage on Strength saves
+- **Abilities gained**: Apprentice's Versatility, Pass Through Door, Open Door, Spiritual Perception
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Keyless Key Ring, Door-Drawing Chalk, Apprentice's Grey Hood
 
 ## Sequence 8 — Trickmaster
@@ -28,8 +28,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Hornbeam Essential Oil
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Lava Elemental (Act 1), Animated Armour (Act 1)
-- **Body changes**: Spirituality +5, Jump distance ×1.5, Advantage on Sleight of Hand checks, Sleight of Hand Proficiency, Advantage on Performance checks
-- **Abilities gained**: Trick, Trick: Swap Places, Trick: Dazzle
+- **Body changes**: Spirituality +5, Advantage on Sleight of Hand checks, Sleight of Hand Proficiency, Advantage on Performance checks
+- **Abilities gained**: Trick, Trick: Swap Places
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Traveler's Bracelet, Double-Headed Coin, Sparking Gloves
 
 ## Sequence 7 — Astrologer
@@ -39,8 +39,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Astrologer's Essence
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Veteran Warrior Ma'athal (Act 2), Veteran Raider Nimba'as (Act 2)
-- **Body changes**: Spirituality +6, Arcana checks +4, Initiative +1, Insight Proficiency
-- **Abilities gained**: Horoscope, Disruption, Star's Protection
+- **Body changes**: Spirituality +6, Intelligence +1, Arcana checks +4, Initiative +1, Insight Proficiency
+- **Abilities gained**: Horoscope, Disruption
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Folded Star Chart, Starlit Cloak, Meteorite Fragment Ring
 
 ## Sequence 6 — Scribe
@@ -50,8 +50,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Scribe's Essence
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Farlin (Act 3), Fist Starrlet (Act 3)
-- **Body changes**: Spirituality +6, Advantage on History checks, Movement speed +1.5 m, History Proficiency, Investigation checks +2
-- **Abilities gained**: Record, Observation, Glyph Ward, Seal Glyph
+- **Body changes**: Spirituality +6, Intelligence +1, Advantage on History checks, Movement speed +1.5 m, History Proficiency, Investigation checks +2
+- **Abilities gained**: Record
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Scribe's Quill, Observation Monocle, Glyph-Carved Coat
 
 ## Sequence 5 — Traveler
@@ -61,7 +61,7 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Traveler's Essence
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Pikk (Act 3), Harper Geraldus (Act 3)
-- **Body changes**: Spirituality +6, Movement speed +3 m, Half fall damage, Carrying capacity ×1.25, Survival Proficiency, Advantage on Perception checks, Weakness: Disadvantage on Constitution saves
+- **Body changes**: Spirituality +6, Bonus Action +1, Movement speed +3 m, Half fall damage, Carrying capacity ×1.25, Survival Proficiency, Advantage on Perception checks, Weakness: Disadvantage on Constitution saves
 - **Abilities gained**: Spatial Evasion, Travel, Blink, Invisible Hand
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Needleless Compass, Boots of the Lost, Single Empty Glove
 
@@ -72,8 +72,8 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Secrets Sorcerer's Essence
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Veteran Gish Ghush'ins (Act 3), Fist of Bane Frode (Act 3)
-- **Body changes**: Spirituality +6, Spell save DC +1, Jump distance ×1.5, Nature Proficiency, Arcana checks +2
-- **Abilities gained**: Illusory Door Barrier, Space Seal, Spatial Cut, Space Concealment
+- **Body changes**: Spirituality +6, Actions +1, Spell Save DC +1, Nature Proficiency, Arcana checks +2
+- **Abilities gained**: Space Seal, Spatial Rift, Space Concealment
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Folded Space Box, Space-Rending Sword, Bottomless Pocket Coat
 
 ## Sequence 3 — Wanderer
@@ -83,6 +83,6 @@ Group: Seer · Apprentice · Marauder
 - **Supplementary ingredient**: Wandering Skin's Pus
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Fishbait Arno (Act 3), Black Gauntlet Borri Paver (Act 3)
-- **Body changes**: Spirituality +7, Movement speed +3 m, Immune to Restrained, Weakness: Armour Class -1
-- **Abilities gained**: Astral Wandering, Star Gate, Wanderer's Path
+- **Body changes**: Spirituality +7, Movement speed +3 m, Immune to Restrained, All weaknesses of this pathway's Sequences removed
+- **Abilities gained**: Astral Wandering, Star Gate
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Star Gate Key, Stardust Cloak, Orbiting Ring

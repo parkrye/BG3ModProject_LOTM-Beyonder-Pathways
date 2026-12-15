@@ -18,7 +18,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Goblin-Booyahg (Akt 1), Magma-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Vorteil bei Würfen auf Auftreten, Resistent gegen gleißenden Schaden., Geübt: Auftreten, Vorteil bei Würfen auf Überzeugen, Schwäche: Nachteil bei Würfen auf Heimlichkeit
-- **Erhaltene Fähigkeiten**: Hymne, Lied des Mutes, Lied der Inspiration, Kleiner Sonnenstrahl
+- **Erhaltene Fähigkeiten**: Lobpreis, Hymne, Lied des Mutes
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Hymnenheft, Morgenlichtring, Chorhandschuhe
 
 ## Sequenz 8 — Lichtbittsteller
@@ -28,8 +28,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Goldgeränderte Sonnenblume
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Magma-Mephit (Akt 1), Magma-Mephit (Akt 1)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Vorteil bei Würfen auf Religion, Geübt: Religion, Würfe auf Religion +2
-- **Erhaltene Fähigkeiten**: Licht rufen, Reinigung, Sonnenstrahl
+- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Charisma +1, Vorteil bei Würfen auf Religion, Geübt: Religion, Würfe auf Religion +2
+- **Erhaltene Fähigkeiten**: Antwort des Lichts, Licht rufen, Reinigung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Bittlampe, Läuterungssalz-Beutel, Sonnenblumenkranz
 
 ## Sequenz 7 — Sonnen-Hohepriester
@@ -40,7 +40,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wiederhergestellter Scharfschütze (Akt 2), Wiederhergestellter Duellant (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Vorteil bei Rettungswürfen auf Charisma, Rüstungsklasse +1, Geübt: Heilkunde, Vorteil bei Würfen auf Motiv erkennen
-- **Erhaltene Fähigkeiten**: Sonnenschlag, Feuer des Glanzes, Klinge der Reinigung, Heiliger Eid, Segen des Sonnen-Hohepriesters
+- **Erhaltene Fähigkeiten**: Feuer des Glanzes, Klinge der Reinigung, Sonnenhalo, Heiliger Eid
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sonnenbrosche, Goldflammenlampe, Stola der Eide
 
 ## Sequenz 6 — Notar
@@ -50,8 +50,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Saft des Strahlenden Geisterpaktbaums
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Faust Arrinye (Akt 3), Faust Norys (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Würfe auf Überzeugen +2, Geübt: Geschichte, Würfe auf Motiv erkennen +2
-- **Erhaltene Fähigkeiten**: Körper der Sonne, Für ungültig erklären: Zauber, Für gültig erklären, Für ungültig erklären, Beglaubigen
+- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Bonusaktion +1, Würfe auf Überzeugen +2, Geübt: Geschichte, Würfe auf Motiv erkennen +2
+- **Erhaltene Fähigkeiten**: Körper der Sonne, Für ungültig erklären: Zauber, Für gültig erklären, Für ungültig erklären
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Notarsiegelring, Goldfeder-Handschuhe, Streitkolben der Gültigkeit
 
 ## Sequenz 5 — Priester des Lichts
@@ -62,7 +62,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Faust Saunder (Akt 3), Stahlwächter (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +5, Resistenz gegen Nekrotischen Schaden, Zauberrettungs-SG +1, Übung in Einschüchtern, Würfe auf Überzeugen +2
-- **Erhaltene Fähigkeiten**: Heiliges Licht, Reinigendes Licht, Gleißender Ausbruch
+- **Erhaltene Fähigkeiten**: Heiliges Licht, Reinigendes Licht
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Monstranz des heiligen Lichts, Gleißendes Gewand, Läuterndes Kristallauge
 
 ## Sequenz 4 — Schattenloser
@@ -72,7 +72,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Gesteinsflüssigkeit des Heiligen Glanzfelses
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Luftelementar (Akt 3), Faust-Heiler Darbonna (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +5, Immun gegen Verängstigt, Geübt: Wahrnehmung, Vorteil bei Würfen auf Wahrnehmung
+- **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +5, Aktionen +1, Immun gegen Verängstigt, Geübt: Wahrnehmung, Vorteil bei Würfen auf Wahrnehmung
 - **Erhaltene Fähigkeiten**: Lichtspeer, Domäne des Lichts, Rüstung des Lichts, Lodernde Sonne
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schattenloser Umhang, Gleve des Lichts, Mittagssonnenuhr
 
@@ -83,6 +83,6 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Blut eines Strahlenden Riesen
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Luft-Myrmidone (Akt 3), Felogarde Maeve (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +9, Spiritualität +6, Rüstungsklasse +1, Initiative +2
+- **Körperliche Veränderungen**: Trefferpunktemaximum +9, Spiritualität +6, Rüstungsklasse +1, Initiative +2, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Licht der Gerechtigkeit, Verkündung der Gerechtigkeit, Verdammung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Gewicht der Gerechtigkeit, Panzerhandschuh der Verdammung, Zenitkrone

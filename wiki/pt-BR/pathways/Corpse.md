@@ -18,7 +18,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Aranha de Fase (Ato 1), Aranha de Fase (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Resistência a dano Necrótico, Vantagem em testes de Medicina, Proficiência em Medicina, Vantagem em testes de Religião, Fraqueza: Desvantagem em testes de Persuasão
-- **Habilidades obtidas**: Aura Cadavérica, Cadáveres e Almas, Foice da Morte, Coleta de Cadáveres, Corpo Cadavérico, Frio da Sepultura
+- **Habilidades obtidas**: Aura Cadavérica, Cadáveres e Almas, Frio da Sepultura, Coleta de Cadáveres
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Luvas com Fedor de Cadáver, Moeda Gelada da Sepultura, Agulha de Osso
 
 ## Sequência 8 — Coveiro
@@ -29,7 +29,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Matriarca das Aranhas de Fase (Ato 1), Caçador Gnoll (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Resistente a dano de frio, Capacidade de carga ×1.25, Proficiência em Religião, Vantagem em testes de Intuição
-- **Habilidades obtidas**: Olho da Morte, Comunhão Espiritual, Sepultamento, Auxílio Espiritual
+- **Habilidades obtidas**: Olho da Morte, Sepultamento, Foice da Morte, Comunhão Espiritual
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Prego de Caixão Sujo de Terra, Fragmento de Epitáfio Gasto, Sino do Enlutado
 
 ## Sequência 7 — Médium Espiritual
@@ -40,7 +40,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Destruidor Apóstata (Ato 2), Carne (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Testes de Religião +4, Visão no Escuro de 12 m, Proficiência em Intuição
-- **Habilidades obtidas**: Flecha da Alma, Maldição do Espírito Vingativo, Chamar Espírito Vingativo, Informante Fantasma
+- **Habilidades obtidas**: Informante Fantasma, Espírito Vingativo Aderido, Maldição do Espírito Vingativo, Chamar Espírito Vingativo
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Máscara do Crepúsculo, Véu de Sessão Espírita, Boneca do Rancor
 
 ## Sequência 6 — Mentor dos Mortos
@@ -50,7 +50,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Ingrediente auxiliar**: Fluido de Decomposição dos Mortos
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Camareiro do Palácio de Cazador (Ato 3), Balthazar (Necromante) (Ato 2), Caveira de Bhaal Unna (Ato 3), Punho "Olho Certeiro" Mibbs (Ato 3), Punho Ernestus (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Vantagem em salvaguardas de Sabedoria, Proficiência em Arcanismo, Vantagem em testes de Intimidação
+- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Sabedoria +1, Vantagem em salvaguardas de Sabedoria, Proficiência em Arcanismo, Vantagem em testes de Intimidação
 - **Habilidades obtidas**: Erguer os Mortos, Invocar Cadáver, Palavras dos Mortos
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Lanterna Guia de Almas, Língua dos Mortos, Glaive do Pastor dos Mortos
 
@@ -61,8 +61,8 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Ingrediente auxiliar**: Carne Podre de Andarilho do Submundo
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Mystic Carrion (Necromante) (Ato 3), Ketheric Thorm (Escolhido de Myrkul) (Ato 2), Avery Sonshal (Ato 3), Harpista Blaird (Ato 3), Punho Aguta (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +5, Imune a Medo, CD para resistir magia +1, Proficiência em Percepção, Vantagem em testes de Percepção
-- **Habilidades obtidas**: Portão do Submundo, Abrir o Submundo, Banimento ao Submundo, Vinhas do Submundo, Recolher os Mortos
+- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +5, Ação bônus +1, Imune a Medo, CD para resistir magia +1, Proficiência em Percepção, Vantagem em testes de Percepção
+- **Habilidades obtidas**: Portão do Submundo, Abrir o Submundo, Vinhas do Submundo, Recolher os Mortos, Exército de Mortos-Vivos
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Chave do Portão do Submundo, Bracelete de Vinhas do Submundo, Armadura de Ferrolho
 
 ## Sequência 4 — Imperecível
@@ -72,8 +72,8 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Ingrediente auxiliar**: Fluido Corporal da Serpente Emplumada em Decomposição
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Apóstolo de Myrkul (Ato 2), Zumbi (Ato 3), Punho Curandeiro Syllving (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +5, Resistente a dano de veneno, Imune a Envenenamento, Proficiência em História, Testes de Intimidação +2
-- **Habilidades obtidas**: Imperecível, Forma Espiritual, Toque do Ceifador, Viagem ao Mundo Espiritual
+- **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +5, Ações +1, Resistente a dano de veneno, Imune a Envenenamento, Proficiência em História, Testes de Intimidação +2
+- **Habilidades obtidas**: Imperecível, Toque do Ceifador, Forma Espiritual, Viagem ao Mundo Espiritual
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Coração Parado, Anel do Anjo da Morte, Mortalha do Corpo Espiritual
 
 ## Sequência 3 — Barqueiro
@@ -83,6 +83,6 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Ingrediente auxiliar**: Essência do Barqueiro
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Reklan (Ato 3), Aquilo que Guarda (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +9, Espiritualidade +6, CD para resistir magia +1
+- **Mudanças no corpo**: Pontos de vida máximos +9, Espiritualidade +6, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Olhar da Morte, Tempestade Crepuscular, Viagem pelo Submundo
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Remo do Rio dos Mortos, Lampião de Barco do Crepúsculo, Olho que Viu a Morte

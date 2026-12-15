@@ -17,8 +17,8 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Bebida Forte
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Lur Xanta (Ato 1), Mefite de Magma (Ato 1)
-- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Velocidade de movimento +1.5 m, Vantagem em testes de Preparo Físico, Capacidade de carga ×1.25, Proficiência em Preparo Físico, Testes de Preparo Físico +2, Fraqueza: Desvantagem em testes de resistência de Sabedoria (Pavio curto)
-- **Habilidades obtidas**: Equilíbrio do Marinheiro, Pele Escamosa, Pernas de Marinheiro, Punho de Marinheiro, Canção de Marujo
+- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Velocidade de movimento +1.5 m, Vantagem em testes de Preparo Físico, Capacidade de carga ×1.25, Proficiência em Preparo Físico, Testes de Preparo Físico +2, Fraqueza: Desvantagem em salvaguardas de Sabedoria
+- **Habilidades obtidas**: Equilíbrio a Bordo, Pele Escamosa, Força de Marinheiro
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Bracelete de Corda Salgada, Botas de Convés Molhado, Concha da Cantiga de Marujo
 
 ## Sequência 8 — Povo da Ira
@@ -29,7 +29,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Mefite de Magma (Ato 1), Mefite de Magma (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +3, Força +1, Proficiência em Intimidação, Vantagem em testes de Intimidação
-- **Habilidades obtidas**: Cólera, Golpe de Cólera, Grito de Ira
+- **Habilidades obtidas**: Golpe de Cólera, Cólera
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Soqueiras da Cólera, Brinco da Tempestade, Cantil de Água Salgada
 
 ## Sequência 7 — Navegador
@@ -40,7 +40,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Zumbi Maior (Ato 2), Duelista Reconstituído (Ato 2)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +4, Resistente a dano elétrico, Resistente a dano de frio, Proficiência em Sobrevivência, Vantagem em testes de Percepção
-- **Habilidades obtidas**: Armas de Água e Vento, Chicote d'Água, Vento a Favor, Cavalgar a Correnteza
+- **Habilidades obtidas**: Armas de Água e Vento, Chicote d'Água, Vento a Favor
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Rugido do Deus do Trovão, Sextante do Navegador, Alfanje da Maré
 
 ## Sequência 6 — Abençoado pelo Vento
@@ -50,8 +50,8 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Bebida de Alta Pureza
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Fideliano Uttermask (Ato 3), Punho Equidna (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +7, Espiritualidade +4, Distância de salto ×1.5, Resistência a dano de trovão, Proficiência em Acrobacia, Vantagem em testes de Acrobacia
-- **Habilidades obtidas**: Almofada de Ar, Cavalgar o Vento, Lançar Longe, Lâmina de Vento
+- **Mudanças no corpo**: Pontos de vida máximos +7, Espiritualidade +4, Ação bônus +1, Distância de salto ×1.5, Resistência a dano de trovão, Proficiência em Acrobacia, Vantagem em testes de Acrobacia
+- **Habilidades obtidas**: Almofada de Ar, Cavalgar o Vento, Lâmina de Vento, Rajada
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Capa de Sinos de Vento, Pena de Petrel da Tempestade, Colete de Lona de Vela
 
 ## Sequência 5 — Cantor do Oceano
@@ -62,7 +62,7 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Elemental da Água (Ato 3), Zumbi (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +4, Capacidade de carga ×1.25, Constituição +1, Proficiência em Apresentação, Vantagem em testes de Persuasão
-- **Habilidades obtidas**: Convocar Relâmpagos, Canção do Mar, Rugido Trovejante, Dissonância, Canção da Prontidão
+- **Habilidades obtidas**: Convocar Relâmpagos, Rugido Trovejante, Canção da Prontidão, Canção do Mar
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Corda de Harpa do Cantor, Baqueta do Trovão, Coroa de Coral
 
 ## Sequência 4 — Sumo Sacerdote do Cataclismo
@@ -72,8 +72,8 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Suco Gástrico de Baleia
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Elemental do Ar (Ato 3), Manip Nestor (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +4, CD para resistir magia +1, Proficiência em Natureza, Testes de Intimidação +2
-- **Habilidades obtidas**: Invocar Tempestade, Tornado, Maremoto, Barreira de Relâmpago Prateado, Calamidade da Terra
+- **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +4, Ações +1, CD para resistir magia +1, Proficiência em Natureza, Testes de Intimidação +2
+- **Habilidades obtidas**: Invocar Tempestade, Maremoto, Terremoto, Erupção de Lava
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Ídolo da Tempestade, Tridente do Tsunami, Túnica de Vela de Naufrágio
 
 ## Sequência 3 — Rei do Mar
@@ -83,6 +83,6 @@ Grupo: Espectador · Bardo · Marinheiro · Leitor · Suplicante de Segredos
 - **Ingrediente auxiliar**: Presa de Píton das Profundezas
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Mirmidão da Água (Ato 3), Manopla Negra Indora Ralston (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +5, Categoria de peso +1 (difícil de empurrar), Força +1
-- **Habilidades obtidas**: Furacão, Floresta de Relâmpagos, Estrondo Sônico
+- **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +5, Categoria de peso +1 (difícil de empurrar), Força +1, Todas as fraquezas das Sequências deste caminho desaparecem
+- **Habilidades obtidas**: Floresta de Relâmpagos, Furacão, Estrondo Sônico
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Coroa das Marés, Âncora Abissal, Olho Atingido por Relâmpago

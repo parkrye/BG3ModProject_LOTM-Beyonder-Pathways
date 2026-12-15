@@ -18,7 +18,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Pisteur gobelin (Acte 1), Pisteur gobelin (Acte 1)
 - **Changements corporels**: Spiritualité +7, Avantage aux tests de Histoire, Avantage aux tests de Investigation, Maîtrise de l'histoire, Tests de Investigation +2, Faiblesse : Désavantage aux tests de Athlétisme
-- **Capacités obtenues**: Sorts de l'Érudit, Lecture rapide, Désigner la faiblesse, Partage du savoir, Frapper la faiblesse
+- **Capacités obtenues**: Sorts de l'Érudit, Lecture rapide, Mémoire
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Loupe de lecture rapide, Plume d'annotations, Fiche des faiblesses
 
 ## Séquence 8 — Étudiant en raisonnement
@@ -39,8 +39,8 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Sang de naga à six bras
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Flagelleur mental (Acte 2), Flagelleur mental (Acte 2)
-- **Changements corporels**: Spiritualité +7, Avantage aux tests de Arcanes, Intelligence +1, Maîtrise des Arcanes, Tests de Histoire +2
-- **Capacités obtenues**: Arts martiaux du Détective, Barrière du savoir, Frappe du savoir, Posture défensive, Trouver la faille, Frappe du savoir : balayage
+- **Changements corporels**: Spiritualité +7, Avantage aux tests de Arcanes, Intelligence +1, Capacités précédentes renforcées (Déduction · Conseil · Observation minutieuse · Lecture rapide · Sorts de l'érudit), Maîtrise des Arcanes, Tests de Histoire +2
+- **Capacités obtenues**: Arts martiaux du Détective
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Grimoire relié de fer, Clé des archives interdites, Cape grise du bibliothécaire
 
 ## Séquence 6 — Polymathe
@@ -50,8 +50,8 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Sang de renard roux à queue blanche
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Mirie (Acte 3), Poing Osmund (Acte 3)
-- **Changements corporels**: Spiritualité +7, DD des sorts +1, Avantage aux tests de Nature, Maîtrise de la nature, Tests de Arcanes +2
-- **Capacités obtenues**: Mimétisme, Analyse, Érudition, Cours magistral
+- **Changements corporels**: Spiritualité +7, Degré de difficulté des sorts +1, Avantage aux tests de Nature, Puissance de l'érudition (attaque · dégâts · DD des sorts selon les sorts appris), Maîtrise de la nature, Tests de Arcanes +2
+- **Capacités obtenues**: Mimétisme, Érudition, Puissance de l'érudition, Analyse
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lunettes multifocales, Craie inusable, Anneau d'errata
 
 ## Séquence 5 — Magister du mysticisme
@@ -61,7 +61,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Écailles de jeune dragon d'airain
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Rull (Acte 3), Garde d'acier (Acte 3)
-- **Changements corporels**: Spiritualité +7, Initiative +2, Maîtrise de la religion, Tests de Investigation +2, Faiblesse : Désavantage aux jets de sauvegarde de Force
+- **Changements corporels**: Spiritualité +7, Action bonus +1, Initiative +2, Maîtrise de la religion, Tests de Investigation +2, Faiblesse : Désavantage aux jets de sauvegarde de Force
 - **Capacités obtenues**: Art arcanique : explosion de savoir, Art arcanique : verrou conceptuel, Art arcanique : chaînes de mana
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Manuel enchaîné, Gants à encre de scellement, Cape à feuillets volants
 
@@ -72,8 +72,8 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Sang de dragon d'airain adulte
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Pumler Grejit (Acte 3), Poing guérisseur Madstene (Acte 3)
-- **Changements corporels**: Spiritualité +7, Avantage aux jets de sauvegarde de Sagesse, DD des sorts +1, Maîtrise de la perspicacité, Avantage aux tests de Perception
-- **Capacités obtenues**: Prophétie, Vision de l'avenir, Ruine prophétisée
+- **Changements corporels**: Spiritualité +7, Actions +1, Avantage aux jets de sauvegarde de Sagesse, Degré de difficulté des sorts +1, Maîtrise de la perspicacité, Avantage aux tests de Perception
+- **Capacités obtenues**: Prophétie, Vision de l'avenir, Prophétie funeste
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Parchemin de prophétie, Plume écrit-ruine, Anneau au sablier rembobiné
 
 ## Séquence 3 — Connaisseur
@@ -83,6 +83,6 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Sève du Grand Arbre de la Ruine écrite
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Zombie (Acte 3), Gantelet noir Greyward (Acte 3)
-- **Changements corporels**: Spiritualité +8, Intelligence +1, Faiblesse : Désavantage aux jets de sauvegarde de Dextérité
+- **Changements corporels**: Spiritualité +8, Intelligence +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Cognition : toutes les faiblesses, Levier du monde, Percevoir les lois
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Œil de verre de la cognition, Codex des lois, Anneau-levier

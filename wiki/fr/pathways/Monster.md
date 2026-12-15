@@ -17,8 +17,8 @@ Groupe: Monstre
 - **Ingrédient secondaire**: Trèfle à quatre feuilles ordinaire
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Bagarreur Brek (Acte 1), Fidèle gobelin (Acte 1)
-- **Changements corporels**: Maximum de points de vie +1, Spiritualité +6, Initiative +2, Avantage aux tests de Perception, Maîtrise de la perception, Avantage aux tests de Perspicacité, Faiblesse : Désavantage aux jets de sauvegarde de Force
-- **Capacités obtenues**: Valeur de destin, Amplitude de la chance, Entrevoir l'avenir, Toucher de chance, Porte-poisse, Flèche d'infortune
+- **Changements corporels**: Maximum de points de vie +1, Spiritualité +10, Initiative +5, Avantage aux tests de Perception, Maîtrise de la perception, Avantage aux tests de Perspicacité, Faiblesse : Désavantage aux jets de sauvegarde de Force
+- **Capacités obtenues**: Valeur de destin, Amplitude de la chance, Pressentiment funeste, Inspiration anormale
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Boussole fêlée, Médaillon à quatre feuilles, Anneau en plume de corbeau
 
 ## Séquence 8 — Robot
@@ -28,8 +28,8 @@ Groupe: Monstre
 - **Ingrédient secondaire**: Sang de jeune licorne
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Minotaure (Acte 1), Minotaure (Acte 1)
-- **Changements corporels**: Maximum de points de vie +1, Spiritualité +5, Classe d'armure +1, Résistance aux dégâts de foudre, Maîtrise : Investigation, Avantage aux tests de Arcanes
-- **Capacités obtenues**: Précision robotique, Calcul précis, Calcul des probabilités, Frappe précise
+- **Changements corporels**: Maximum de points de vie +1, Spiritualité +5, Actions +1, Classe d'armure +1, Résistance aux dégâts de foudre, Maîtrise : Investigation, Avantage aux tests de Arcanes
+- **Capacités obtenues**: Précision robotique, Calcul précis
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Boulier en laiton, Monocle à engrenages, Montre de poche à balancier
 
 ## Séquence 7 — Chanceux
@@ -39,8 +39,8 @@ Groupe: Monstre
 - **Ingrédient secondaire**: Sang de serpent aux yeux d'argent
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Papa (Acte 2), Toutou (Acte 2)
-- **Changements corporels**: Maximum de points de vie +2, Spiritualité +6, Tous les jets de sauvegarde +1, Maîtrise d'Escamotage, Avantage aux tests de Persuasion
-- **Capacités obtenues**: Heureux hasard, Chance par anticipation, Coup de chance, Pièce du destin
+- **Changements corporels**: Maximum de points de vie +2, Spiritualité +6, Charisme +1, Tous les jets de sauvegarde +1, Maîtrise d'Escamotage, Avantage aux tests de Persuasion
+- **Capacités obtenues**: Heureux hasard, Chance par anticipation, Coup de chance, Coup de chance : Dépense du destin
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Dés de probabilité, Pièce d'argent à deux faces, Fer à cheval renversé
 
 ## Séquence 6 — Prêtre des calamités
@@ -50,8 +50,8 @@ Groupe: Monstre
 - **Ingrédient secondaire**: Sang de taureau blanc borgne
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Funglesby (Acte 3), Poing Lochan (Acte 3)
-- **Changements corporels**: Maximum de points de vie +2, Spiritualité +6, DD des sorts +1, Maîtrise de la religion, Avantage aux tests de Intimidation
-- **Capacités obtenues**: Verdict de calamité, Tempête mentale, Provoquer la calamité
+- **Changements corporels**: Maximum de points de vie +2, Spiritualité +6, Action bonus +1, Degré de difficulté des sorts +1, Maîtrise de la religion, Avantage aux tests de Intimidation
+- **Capacités obtenues**: Verdict de calamité, Provoquer la calamité, Tempête mentale
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Clochette de calamité, Lentille des tempêtes, Cape à éclats de miroir
 
 ## Séquence 5 — Gagnant
@@ -62,7 +62,7 @@ Groupe: Monstre
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Poing Smithwynn (Acte 3), Garde d'acier (Acte 3)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +6, Jets d'attaque +1, Plage de coup critique +1, Maîtrise de la persuasion, Avantage aux tests de Athlétisme
-- **Capacités obtenues**: Évasion de justesse, Interférence du destin, Interférence du destin : auto, Proclamer la victoire, Partage de chance, Grâce du Gagnant
+- **Capacités obtenues**: Évasion de justesse, Distorsion des probabilités, Distorsion des probabilités : auto, Partage de chance
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Couronne de laurier éclatante, Dague triomphale, Fil d'or de la fortune
 
 ## Séquence 4 — Mage de l'infortune
@@ -72,7 +72,7 @@ Groupe: Monstre
 - **Ingrédient secondaire**: Essence de Mage de l'infortune
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Katelyn Lerskin (Acte 3), Poing guérisseur Phanellis (Acte 3)
-- **Changements corporels**: Maximum de points de vie +2, Spiritualité +6, Tous les jets de sauvegarde +1, Maîtrise des Arcanes, Avantage aux tests de Supercherie
+- **Changements corporels**: Maximum de points de vie +2, Spiritualité +6, Charisme +1, Tous les jets de sauvegarde +1, Maîtrise des Arcanes, Avantage aux tests de Supercherie
 - **Capacités obtenues**: Chaîne d'infortunes, Champ de mauvais sort, Transfert d'infortune
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau en clou de cercueil, Cape du chat noir, Poupée bouc émissaire
 
@@ -83,6 +83,6 @@ Groupe: Monstre
 - **Ingrédient secondaire**: Essence d'Arpenteur du chaos
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Poing Ivarus (Acte 3), Garde d'acier (Acte 3)
-- **Changements corporels**: Maximum de points de vie +3, Spiritualité +7, DD des sorts +1
-- **Capacités obtenues**: Champ du chaos, Inversion du destin, Frappe du chaos
+- **Changements corporels**: Maximum de points de vie +3, Spiritualité +7, Degré de difficulté des sorts +1, Interférence du destin (Spiritualité → Destin · sans action), Toutes les faiblesses des Séquences de cette voie disparaissent
+- **Capacités obtenues**: Inversion du destin
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Dé changeant, Sablier inversé, Heaume kaléidoscope

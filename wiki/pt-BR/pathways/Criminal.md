@@ -17,8 +17,8 @@ Grupo: Criminoso · Prisioneiro
 - **Ingrediente auxiliar**: Sangue de Cão Feroz
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Torgga (Ato 1), Karad (Ato 1)
-- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Vantagem em testes de Manipulação, Vantagem em testes de Furtividade, Proficiência em Prestidigitação, Testes de Furtividade +2, Fraqueza: Desvantagem em testes de resistência de Sabedoria (Desejo)
-- **Habilidades obtidas**: Instinto Criminoso, Maestria com Armas, Estocada Traiçoeira, Espreitar, Ameaçar
+- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +4, Vantagem em testes de Manipulação, Vantagem em testes de Furtividade, Proficiência em Prestidigitação, Testes de Furtividade +2, Fraqueza: Desvantagem em salvaguardas de Sabedoria
+- **Habilidades obtidas**: Instinto Criminoso, Maestria com Armas, Ameaçar
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Estilete de Manga, Capuz de Beco, Soqueira Tachonada
 
 ## Sequência 8 — Anjo de Asas Partidas
@@ -28,8 +28,8 @@ Grupo: Criminoso · Prisioneiro
 - **Ingrediente auxiliar**: Sangue do Rei dos Ratos
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Dror Ragzlin (Ato 1), Bugbear Mirrado (Ato 1), Sapo Confuso (Ato 1)
-- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +3, Vantagem em testes de Intimidação, Proficiência em Manipulação, Testes de Manipulação +2
-- **Habilidades obtidas**: Queda, Marca da Depravação, Graça Caída
+- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +3, Força +1, Vantagem em testes de Intimidação, Proficiência em Manipulação, Testes de Manipulação +2
+- **Habilidades obtidas**: Preparar Peçonha, Arremessar Névoa Venenosa
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Auréola Quebrada, Pena Chamuscada, Anel do Rosário do Pecador
 
 ## Sequência 7 — Assassino em Série
@@ -39,8 +39,8 @@ Grupo: Criminoso · Prisioneiro
 - **Ingrediente auxiliar**: Sangue de Abutre Devorador de Homens
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Chefe Kuo-Toa Amaldiçoado (Ato 2), Mamãe (Ato 2)
-- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +4, Margem de Acerto crítico +1, Proficiência em Sobrevivência, Testes de Furtividade +2
-- **Habilidades obtidas**: Cheiro de Sangue, Assassinato, Designar Presa, Retalhar
+- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +4, Ação bônus +1, Margem de Acerto crítico +1, Proficiência em Sobrevivência, Testes de Furtividade +2
+- **Habilidades obtidas**: Impulso Assassino, Desprezo pelos Fracos, Escolher Vítima, Espreita
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Marca da Depravação, Cutelo do Homicida, Colar de Troféus
 
 ## Sequência 6 — Diabo
@@ -51,7 +51,7 @@ Grupo: Criminoso · Prisioneiro
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Blunt Skuncher (Ato 3), Caveira de Bhaal Blythe (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +7, Espiritualidade +4, Resistente a dano de fogo, Força +1, Visão no Escuro 18 m, Proficiência em Arcanismo, Testes de Intimidação +2
-- **Habilidades obtidas**: Fogo Infernal, Escuridão Abissal, Língua do Diabo, Forma de Diabo, Rito Sacrificial
+- **Habilidades obtidas**: Fogo Infernal, Escuridão Abissal, Língua Imunda: Lentidão, Forma de Diabo
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Chifres do Fogo Infernal, Globo Ocular Abissal, Armadura de Pele de Demônio
 
 ## Sequência 5 — Apóstolo do Desejo
@@ -62,7 +62,7 @@ Grupo: Criminoso · Prisioneiro
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Helsik (Agente do Diabo) (Ato 3), Invocador de Bhaal Hivune (Ato 3), Harpista Glist (Ato 3), Punho Ghainemeir (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +4, Vantagem em testes de Persuasão, CD para resistir magia +1, Proficiência em Persuasão, Testes de Persuasão +2
-- **Habilidades obtidas**: Incitar Desejo, Sussurro da Ganância, Onda de Tentação
+- **Habilidades obtidas**: Incitar Desejo, Sombra do Desejo
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Pingente do Cálice do Desejo, Anel de Ouro da Ganância, Luvas de Seda do Tentador
 
 ## Sequência 4 — Demônio
@@ -72,8 +72,8 @@ Grupo: Criminoso · Prisioneiro
 - **Ingrediente auxiliar**: Sangue de Demônio do Desejo
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Sarevok Anchev (Escolhido de Bhaal) (Ato 3), Cambion Vingativo (Ato 3), Aquilo que Espreita (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +4, Resistente a dano de veneno, Margem de Acerto crítico +1, Proficiência em Intimidação, Vantagem em testes de Intuição
-- **Habilidades obtidas**: Depravação, Dominação do Demônio, Controle de Sangue e Fluidos
+- **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +4, Ações +1, Resistente a dano de veneno, Margem de Acerto crítico +1, Proficiência em Intimidação, Vantagem em testes de Intuição
+- **Habilidades obtidas**: Carne do Demônio, Depravação, Dominação, Contaminação Abissal
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Machado do Demônio, Frasco Cheio de Sangue, Coroa Chifruda do Tirano
 
 ## Sequência 3 — Balbuciador
@@ -83,6 +83,6 @@ Grupo: Criminoso · Prisioneiro
 - **Ingrediente auxiliar**: Fluidos Corporais de Diabo das Palavras
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Inatra Escorregadia (Ato 3), Assassino Profano Mitchia (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +5, CD para resistir magia +1
-- **Habilidades obtidas**: Tagarelice Venenosa, Pacto do Diabo, Palavra da Corrupção
+- **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +5, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
+- **Habilidades obtidas**: Balbucio, Pacto do Diabo, Palavra da Corrupção, Língua Imunda: Morte
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Língua de Prata do Balbuciador, Anel Assinado com Sangue, Manto Abissal

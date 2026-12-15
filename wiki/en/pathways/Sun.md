@@ -18,7 +18,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Booyahg (Act 1), Magma Mephit (Act 1)
 - **Body changes**: Maximum Hit Points +3, Spirituality +5, Advantage on Performance checks, Resistant to Radiant Damage, Performance Proficiency, Advantage on Persuasion checks, Weakness: Disadvantage on Stealth checks
-- **Abilities gained**: Hymn, Song of Courage, Song of Inspiration, Little Sunbeam
+- **Abilities gained**: Praise, Hymn, Song of Courage
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Hymn Booklet, Dawnlight Ring, Choir Gloves
 
 ## Sequence 8 — Light Suppliant
@@ -28,8 +28,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Golden-Rimmed Sunflower
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Magma Mephit (Act 1), Magma Mephit (Act 1)
-- **Body changes**: Maximum Hit Points +4, Spirituality +4, Advantage on Religion checks, Religion Proficiency, Religion checks +2
-- **Abilities gained**: Call Light, Purification, Solar Ray
+- **Body changes**: Maximum Hit Points +4, Spirituality +4, Charisma +1, Advantage on Religion checks, Religion Proficiency, Religion checks +2
+- **Abilities gained**: Light's Answer, Call Light, Purification
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Petition Lamp, Purifying Salt Pouch, Sunflower Circlet
 
 ## Sequence 7 — Solar High Priest
@@ -40,7 +40,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Reconstituted Marksman (Act 2), Reconstituted Duellist (Act 2)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Advantage on Charisma saves, Armour Class +1, Medicine Proficiency, Advantage on Insight checks
-- **Abilities gained**: Sun Strike, Fire of Radiance, Purifying Blade, Sacred Oath, Solar High Priest's Blessing
+- **Abilities gained**: Fire of Radiance, Purifying Blade, Solar Halo, Sacred Oath
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sun Brooch, Golden Flame Lamp, Stole of Oaths
 
 ## Sequence 6 — Notary
@@ -50,8 +50,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Radiance Spirit Pact Tree Juice
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Fist Arrinye (Act 3), Fist Norys (Act 3)
-- **Body changes**: Maximum Hit Points +5, Spirituality +5, Persuasion checks +2, History Proficiency, Insight checks +2
-- **Abilities gained**: Body of the Sun, Declare Invalid: Spell, Declare Valid, Declare Invalid, Certify
+- **Body changes**: Maximum Hit Points +5, Spirituality +5, Bonus Action +1, Persuasion checks +2, History Proficiency, Insight checks +2
+- **Abilities gained**: Body of the Sun, Declare Invalid: Spell, Declare Valid, Declare Invalid
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Notary Seal Ring, Gold Nib Gloves, Mace of Validity
 
 ## Sequence 5 — Priest of Light
@@ -61,8 +61,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Rosemary
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Fist Saunder (Act 3), Steel Watcher (Act 3)
-- **Body changes**: Maximum Hit Points +6, Spirituality +5, Resistance to Necrotic damage, Spell save DC +1, Intimidation proficiency, Persuasion checks +2
-- **Abilities gained**: Holy Light, Purifying Light, Radiance Burst
+- **Body changes**: Maximum Hit Points +6, Spirituality +5, Resistance to Necrotic damage, Spell Save DC +1, Intimidation proficiency, Persuasion checks +2
+- **Abilities gained**: Holy Light, Purifying Light
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Holy Light Monstrance, Vestment of Radiance, Purifying Crystal Eye
 
 ## Sequence 4 — Unshadowed
@@ -72,7 +72,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Holy Brilliance Rock Liquid
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Air Elemental (Act 3), Fist Healer Darbonna (Act 3)
-- **Body changes**: Maximum Hit Points +8, Spirituality +5, Immune to Frightened, Perception Proficiency, Advantage on Perception checks
+- **Body changes**: Maximum Hit Points +8, Spirituality +5, Actions +1, Immune to Frightened, Perception Proficiency, Advantage on Perception checks
 - **Abilities gained**: Spear of Light, Domain of Light, Armour of Light, Blazing Sun
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Shadowless Cloak, Glaive of Light, Noon Sundial
 
@@ -83,6 +83,6 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Radiant Giant Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Air Myrmidon (Act 3), Feloguard Maeve (Act 3)
-- **Body changes**: Maximum Hit Points +9, Spirituality +6, Armour Class +1, Initiative +2
+- **Body changes**: Maximum Hit Points +9, Spirituality +6, Armour Class +1, Initiative +2, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Light of Justice, Declaration of Justice, Condemnation
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Weight of Justice, Gauntlet of Condemnation, Zenith Crown

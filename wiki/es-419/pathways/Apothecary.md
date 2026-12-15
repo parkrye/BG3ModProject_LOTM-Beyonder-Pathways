@@ -17,8 +17,8 @@ Grupo: Cultivador · Boticario
 - **Ingrediente auxiliar**: Esencia de Boticario
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Johl (Acto 1), Mephit de barro antiguo (Acto 1)
-- **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Ventaja en pruebas de Medicina, Resistente al daño de veneno, Competencia en Medicina, Ventaja en pruebas de Naturaleza
-- **Habilidades obtenidas**: Percepción espiritual de la salud, Ungüento curativo, Receta de hierbas, Polvo de hierba tóxica
+- **Cambios corporales**: Puntos de golpe máximos +3, Espiritualidad +5, Sabiduría +1, Ventaja en pruebas de Medicina, Resistente al daño de veneno, Competencia en Medicina, Ventaja en pruebas de Naturaleza
+- **Habilidades obtenidas**: Percepción espiritual de la salud, Elaborar remedios
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Mortero de latón, Guantes de hierba venenosa, Anillo de raíz amarga
 
 ## Secuencia 8 — Domador de Bestias
@@ -29,7 +29,7 @@ Grupo: Cultivador · Boticario
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Máscara de servidumbre (Acto 1), Woad de madera (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Ventaja en pruebas de Trato con animales, Visión en la oscuridad 12 m, Competencia en Trato con animales, Pruebas de Trato con animales +2
-- **Habilidades obtenidas**: Compañero bestial, Domar bestia, Sentidos de bestia
+- **Habilidades obtenidas**: Mando del Domador de Bestias, Domar bestia
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Silbato de hueso, Botas de piel de lobo, Guantes de cuero con marcas de mordiscos
 
 ## Secuencia 7 — Vampiro
@@ -40,7 +40,7 @@ Grupo: Cultivador · Boticario
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Malus Thorm (cirujano) (Acto 2), Zombi mayor (Acto 2), Destructor apóstata (Acto 2)
 - **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +5, Visión en la oscuridad 18 m, Distancia de salto ×1.5, Velocidad de movimiento +1.5 m, Competencia en Sigilo, Ventaja en pruebas de Percepción, Debilidad: Vulnerabilidad al daño de Radiante
-- **Habilidades obtenidas**: Garras corrosivas, Forma vampírica, Drenaje de sangre, Embelesamiento vampírico, Crear pariente de sangre, Artes oscuras
+- **Habilidades obtenidas**: Garras corrosivas, Forma vampírica, Drenaje de sangre, Embelesamiento vampírico, Artes oscuras
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Anillo de la luna carmesí, Daga colmillo, Capa de alas de murciélago
 
 ## Secuencia 6 — Profesor de Pociones
@@ -50,8 +50,8 @@ Grupo: Cultivador · Boticario
 - **Ingrediente auxiliar**: Poción de invención propia
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Koll (Acto 3), Puño Malayah (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, CD de salvación de conjuros +1, Competencia en Conocimiento arcano, Pruebas de Medicina +2
-- **Habilidades obtenidas**: Elaborar poción, Lanzar poción, Elixir
+- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +5, Acción adicional +1, CD de salvación de conjuros +1, Competencia en Conocimiento arcano, Pruebas de Medicina +2
+- **Habilidades obtenidas**: Lanzar poción
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuero con bandolera de pociones, Anteojos tintados del profesor, Relicario de elixir
 
 ## Secuencia 5 — Erudito Carmesí
@@ -62,7 +62,7 @@ Grupo: Cultivador · Boticario
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Máscara de la venganza (Acto 3), Puño de Perdición Zana Hade (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +5, Resistencia al daño Necrótico, Constitución +1, Competencia en Historia, Ventaja en pruebas de Conocimiento arcano
-- **Habilidades obtenidas**: Marchitar la vida, Velo de oscuridad, Paso de luz de luna, Cuerpo de luz de luna
+- **Habilidades obtenidas**: Marchitar la vida, Velo de oscuridad, Cuerpo de luz de luna
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Tratado de cuero carmesí, Capa de seda lunar, Anillo del cáliz de sangre
 
 ## Secuencia 4 — Rey Chamán
@@ -72,8 +72,8 @@ Grupo: Cultivador · Boticario
 - **Ingrediente auxiliar**: Embrión de una criatura oscura
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Cazador (Vampiro) (Acto 3), Cónsul de Hierro Mian (Acto 3), Cónsul de Hierro Marten el Martillo (Acto 3), Guantelete Devella Fountainhead (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +8, Espiritualidad +5, Ventaja en salvaciones de Constitución, Competencia en Intimidación, Ventaja en pruebas de Persuasión
-- **Habilidades obtenidas**: Regeneración del Rey Chamán, Descenso de la luna de sangre, Maldición del Rey Chamán, Majestad del Conde
+- **Cambios corporales**: Puntos de golpe máximos +8, Espiritualidad +5, Acciones +1, Ventaja en salvaciones de Constitución, Competencia en Intimidación, Ventaja en pruebas de Persuasión
+- **Habilidades obtenidas**: Regeneración del Rey Chamán, Descenso de la luna de sangre, Embrujos del Rey Chamán
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Corona negra de espinas, Colgante de la luna de sangre, Anillo de sello del conde
 
 ## Secuencia 3 — Sumo Invocador
@@ -83,6 +83,6 @@ Grupo: Cultivador · Boticario
 - **Ingrediente auxiliar**: Esencia de Sumo Invocador
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Chatterteeth (Acto 3), Capitán Leafsong (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +9, Espiritualidad +6, CD de salvación de conjuros +1
-- **Habilidades obtenidas**: Invocación del Mundo Espiritual, Alas de oscuridad, Maldición de la luna
+- **Cambios corporales**: Puntos de golpe máximos +9, Espiritualidad +6, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
+- **Habilidades obtenidas**: Alas de oscuridad, Maldición de la luna, Invocación del Mundo Espiritual
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cadena de plata de invocación del mundo espiritual, Capa de alas oscuras, Daga maldita por la luna

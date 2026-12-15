@@ -18,7 +18,7 @@ Gruppe: Anwalt · Schlichter
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Lur Jox (Akt 1), Steinwächter Kur (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +5, Vorteil bei Würfen auf Überzeugen, Initiative +1, Geübt: Überzeugen, Vorteil bei Würfen auf Motiv erkennen, Schwäche: Nachteil bei Würfen auf Athletisch
-- **Erhaltene Fähigkeiten**: Lücke in der Ordnung, Einspruch, Gesetzeslücke, Widerlegung, Redegewandtheit
+- **Erhaltene Fähigkeiten**: Lücke in der Ordnung, Einspruch, Widerlegung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Feder der Gesetzeslücken, Krawattennadel der Silberzunge, Ring des Plädoyers
 
 ## Sequenz 8 — Barbar
@@ -29,7 +29,7 @@ Gruppe: Anwalt · Schlichter
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Nere (Tyrann) (Akt 1), Novize Grumm (Akt 1), Feldwebel Thrinn (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Stärke +1, Vorteil bei Würfen auf Einschüchtern, Geübt: Athletik, Würfe auf Einschüchtern +2
-- **Erhaltene Fähigkeiten**: Barbarische Zähigkeit, Barbarischer Körper, Wilder Schlag, Gebrüll des Barbaren
+- **Erhaltene Fähigkeiten**: Barbarische Zähigkeit, Barbarischer Körper
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Hand der Furcht, Reißzahn-Halskette, Stirnband des Gebrülls
 
 ## Sequenz 7 — Bestecher
@@ -39,8 +39,8 @@ Gruppe: Anwalt · Schlichter
 - **Nebenzutat**: Saft des Goldenen Stechapfels
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Todesalb (Akt 2), Justiziar-Rächer (Akt 2)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Vorteil bei Würfen auf Täuschen, Geübt: Täuschen, Würfe auf Überzeugen +2
-- **Erhaltene Fähigkeiten**: Bestechung: Schwächen, Bestechung: Betören, Vertrauen erwecken, Bestechung: Hochmut, Bestechung: Verbindung
+- **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Charisma +1, Vorteil bei Würfen auf Täuschen, Geübt: Täuschen, Würfe auf Überzeugen +2
+- **Erhaltene Fähigkeiten**: Bestechung: Schwächen, Bestechung: Betören, Bestechung: Hochmut, Bestechung: Verbindung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Vergoldete Münze, Bestechungsbuch, Samthandschuhe
 
 ## Sequenz 6 — Baron der Verderbnis
@@ -50,8 +50,8 @@ Gruppe: Anwalt · Schlichter
 - **Nebenzutat**: Blut eines menschengesichtigen Pavians
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Yurgir (Orthon) (Akt 2), Wobb (Akt 3), Höllenfeuer-Wächter (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Zauberrettungs-SG +1, Vorteil bei Rettungswürfen auf Charisma, Übung in Einschüchtern, Würfe auf Motiv erkennen +2
-- **Erhaltene Fähigkeiten**: Verzerrung: Flugbahn, Verzerrung: Siegel, Verzerrung: Worte, Verderbnis
+- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Bonusaktion +1, Zauberrettungs-SG +1, Vorteil bei Rettungswürfen auf Charisma, Übung in Einschüchtern, Würfe auf Motiv erkennen +2
+- **Erhaltene Fähigkeiten**: Verzerrung: Flugbahn, Verzerrung: Worte, Verderbnis
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Verrotteter Siegelring, Verzerrte Halbmaske, Rostiges Baronsschwert
 
 ## Sequenz 5 — Mentor der Unordnung
@@ -72,8 +72,8 @@ Gruppe: Anwalt · Schlichter
 - **Nebenzutat**: Krallen eines katzengesichtigen Geisterschattens
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Rachsüchtiger Cambion (Akt 3), Banes Faust Gudrun (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Resistenz gegen Nekrotischen Schaden, Geübt: Geschichte, Würfe auf Einschüchtern +2
-- **Erhaltene Fähigkeiten**: Schenkung, Bestechung werfen, Ausnutzen, Verstärken, Maß verzerren
+- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Aktionen +1, Resistenz gegen Nekrotischen Schaden, Geübt: Geschichte, Würfe auf Einschüchtern +2
+- **Erhaltene Fähigkeiten**: Ausnutzen, Verstärken, Maß verzerren
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Wappen des Grafen der Gefallenen, Handschuhe der Gabe, Maßstab-Monokel
 
 ## Sequenz 3 — Rasender Magier
@@ -83,6 +83,6 @@ Gruppe: Anwalt · Schlichter
 - **Nebenzutat**: Zähne eines gewalttätigen Menschenaffen
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Gortash (Herr der Tyrannei) (Akt 3), Totengräber Karcen (Akt 3), Schwarzer Panzerhandschuh Uva (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Zauberrettungs-SG +1
+- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Zauberrettungs-SG +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Tobsucht, Regelumkehr, Urteil der Gefallenen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Rasende Trommel, Talisman des gefallenen Urteils, Fell des Schamanen

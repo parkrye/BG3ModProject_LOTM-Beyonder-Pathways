@@ -18,7 +18,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Goblin-Fährtenleser (Akt 1), Goblin-Fährtenleser (Akt 1)
 - **Körperliche Veränderungen**: Spiritualität +7, Vorteil bei Würfen auf Geschichte, Vorteil bei Würfen auf Nachforschungen, Geübt: Geschichte, Würfe auf Nachforschungen +2, Schwäche: Nachteil bei Würfen auf Athletisch
-- **Erhaltene Fähigkeiten**: Zauber des Gelehrten, Schnelllesen, Schwäche aufzeigen, Wissen teilen, Schwachstelle treffen
+- **Erhaltene Fähigkeiten**: Zauber des Gelehrten, Schnelllesen, Gedächtnis
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schnelllese-Lupe, Randnotiz-Schreibfeder, Schwächen-Karteikarte
 
 ## Sequenz 8 — Schüler der Schlussfolgerung
@@ -39,8 +39,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Blut eines sechsarmigen Naga
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Gedankenschinder (Akt 2), Gedankenschinder (Akt 2)
-- **Körperliche Veränderungen**: Spiritualität +7, Vorteil bei Würfen auf Arkane Kunde, Intelligenz +1, Geübt: Arkane Kunde, Würfe auf Geschichte +2
-- **Erhaltene Fähigkeiten**: Kampfkunst des Detektivs, Barriere des Wissens, Schlag des Wissens, Verteidigungshaltung, Lücke finden, Schlag des Wissens: Rundumschlag
+- **Körperliche Veränderungen**: Spiritualität +7, Vorteil bei Würfen auf Arkane Kunde, Intelligenz +1, Frühere Fähigkeiten verstärkt (Deduktion · Rat · Genaue Beobachtung · Schnelllesen · Zauber des Gelehrten), Geübt: Arkane Kunde, Würfe auf Geschichte +2
+- **Erhaltene Fähigkeiten**: Kampfkunst des Detektivs
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Eisenbeschlagener Foliant, Schlüssel zum verbotenen Archiv, Grauer Umhang des Bibliothekars
 
 ## Sequenz 6 — Universalgelehrter
@@ -50,8 +50,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Blut eines weißschwänzigen Rotfuchses
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Mirie (Akt 3), Faust Osmund (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +7, Zauberrettungs-SG +1, Vorteil bei Würfen auf Natur, Geübt: Naturkunde, Würfe auf Arkane Kunde +2
-- **Erhaltene Fähigkeiten**: Nachahmung, Analyse, Gelehrsamkeit, Vorlesung
+- **Körperliche Veränderungen**: Spiritualität +7, Zauberrettungs-SG +1, Vorteil bei Würfen auf Natur, Macht der Gelehrsamkeit (Zauberangriff · Schaden · SG je gelernte Zauber), Geübt: Naturkunde, Würfe auf Arkane Kunde +2
+- **Erhaltene Fähigkeiten**: Nachahmung, Gelehrsamkeit, Macht der Gelehrsamkeit, Analyse
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Mehrstärkenbrille, Unverbrauchbare Kreide, Errata-Ring
 
 ## Sequenz 5 — Mentor der Mystik
@@ -61,7 +61,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Schuppen eines jungen Messingdrachen
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Rull (Akt 3), Stahlwächter (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +7, Initiative +2, Geübt: Religion, Würfe auf Nachforschungen +2, Schwäche: Nachteil bei Rettungswürfen auf Stärke
+- **Körperliche Veränderungen**: Spiritualität +7, Bonusaktion +1, Initiative +2, Geübt: Religion, Würfe auf Nachforschungen +2, Schwäche: Nachteil bei Rettungswürfen auf Stärke
 - **Erhaltene Fähigkeiten**: Arkane Kunst: Wissensexplosion, Arkane Kunst: Konzeptsperre, Arkane Kunst: Manaketten
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Angekettete Fibel, Siegeltinten-Handschuhe, Loseblatt-Umhang
 
@@ -72,8 +72,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Blut eines ausgewachsenen Messingdrachen
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Pumler Grejit (Akt 3), Faust-Heiler Madstene (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +7, Vorteil bei Rettungswürfen auf Weisheit, Zauberrettungs-SG +1, Geübt: Motiv erkennen, Vorteil bei Würfen auf Wahrnehmung
-- **Erhaltene Fähigkeiten**: Prophezeiung, Zukunftsblick, Prophezeiter Untergang
+- **Körperliche Veränderungen**: Spiritualität +7, Aktionen +1, Vorteil bei Rettungswürfen auf Weisheit, Zauberrettungs-SG +1, Geübt: Motiv erkennen, Vorteil bei Würfen auf Wahrnehmung
+- **Erhaltene Fähigkeiten**: Prophezeiung, Zukunftsblick, Unheilvolle Prophezeiung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Prophezeiungsschriftrolle, Feder des Untergangs, Ring der zurücklaufenden Sanduhr
 
 ## Sequenz 3 — Erkennender
@@ -83,6 +83,6 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Saft des Großbaums des geschriebenen Untergangs
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Zombie (Akt 3), Schwarzer Panzerhandschuh Greyward (Akt 3)
-- **Körperliche Veränderungen**: Spiritualität +8, Intelligenz +1, Schwäche: Nachteil bei Rettungswürfen auf Geschicklichkeit
+- **Körperliche Veränderungen**: Spiritualität +8, Intelligenz +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Erkenntnis: Alle Schwächen, Hebel der Welt, Gesetze wahrnehmen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Glasauge der Erkenntnis, Kodex der Gesetze, Hebelring

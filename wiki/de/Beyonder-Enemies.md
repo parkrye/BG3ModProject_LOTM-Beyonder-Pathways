@@ -56,42 +56,22 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 | Seher | 9 | Olly | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
 | Seher | 8 | Uralter Schlamm-Mephit | Teehaus am Fluss | 3 | Auf jedem Weg feindlich |
 | Seher | 8 | Holzwaid | Teehaus am Fluss | 4 | Auf jedem Weg feindlich |
-| Gefangener | 9 | Morgya | Unterreich | 4 | Auf jedem Weg feindlich |
-| Gefangener | 9 | Ältester Brithvar | Unterreich | 5 | Auf jedem Weg feindlich |
-| Gefangener | 8 | Gnoll-Jäger | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
-| Gefangener | 8 | Gnoll-Reißzahn Yeenoghus | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
-| Monster | 9 | Goblin-Frömmler | Wald & Wege | 2 | Auf jedem Weg feindlich |
-| Monster | 9 | Raufbold Brek | Wald & Wege | 1 | Auf jedem Weg feindlich |
-| Monster | 8 | Minotaurus | Unterreich | 4 | Auf jedem Weg feindlich |
-| Monster | 8 | Minotaurus | Unterreich | 4 | Auf jedem Weg feindlich |
-| Anwalt | 9 | Lur Jox | Unterreich | 1 | Auf jedem Weg feindlich |
-| Anwalt | 9 | Steinwächter Kur | Unterreich | 5 | Auf jedem Weg feindlich |
-| Anwalt | 8 | Feldwebel Thrinn | Unterreich | 5 | Auf jedem Weg feindlich |
-| Anwalt | 8 | Novize Grumm | Unterreich | 5 | Auf jedem Weg feindlich |
-| Ackerbauer | 9 | Goblin-Raufbold | Wald & Wege | 1 | Auf jedem Weg feindlich |
-| Ackerbauer | 9 | Goblin-Fährtenleser | Wald & Wege | 1 | Auf jedem Weg feindlich |
-| Ackerbauer | 8 | Wren | Smaragdhain | 5 | Auf jedem Weg feindlich |
-| Ackerbauer | 8 | Maske der Reue | Teehaus am Fluss | 4 | Auf jedem Weg feindlich |
-| Wissender | 9 | Lur Otan | Unterreich | 1 | Auf jedem Weg feindlich |
-| Wissender | 9 | Lur Fu | Unterreich | 1 | Auf jedem Weg feindlich |
-| Wissender | 8 | Danna | Unterreich | 5 | Auf jedem Weg feindlich |
-| Wissender | 8 | Alchemist Argram | Unterreich | 5 | Auf jedem Weg feindlich |
-| Assassine | 9 | Uralter Schlamm-Mephit | Teehaus am Fluss | 3 | Auf jedem Weg feindlich |
-| Assassine | 9 | Demir | Teehaus am Fluss | 1 | Auf jedem Weg feindlich |
-| Assassine | 8 | Maske des Schreckens | Teehaus am Fluss | 4 | Auf jedem Weg feindlich |
-| Assassine | 8 | Tantchen Ethel | Teehaus am Fluss | 3 | Auf jedem Weg feindlich |
-| Leichensammler | 9 | Phasenspinne | Wald & Wege | 3 | Auf jedem Weg feindlich |
-| Leichensammler | 9 | Phasenspinne | Wald & Wege | 3 | Auf jedem Weg feindlich |
-| Leichensammler | 8 | Gnoll-Jäger | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
-| Leichensammler | 8 | Phasenspinnen-Matriarchin | Wald & Wege | 5 | Auf jedem Weg feindlich |
-| Zuschauer | 9 | Salazon | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
-| Zuschauer | 9 | Haseid | Kapelleneingang (verfallene Kapelle) | 2 | Auf jedem Weg feindlich |
-| Zuschauer | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
-| Zuschauer | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
+| Dieb | 9 | Garias | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
+| Dieb | 9 | Barton | Kapelleneingang (verfallene Kapelle) | 2 | Auf jedem Weg feindlich |
+| Dieb | 8 | Buthir | Wald & Wege | 4 | Auf jedem Weg feindlich |
+| Dieb | 8 | Fezzerk | Wald & Wege | 3 | Auf jedem Weg feindlich |
 | Lehrling | 9 | Vol | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
 | Lehrling | 9 | Jarg | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
 | Lehrling | 8 | Lava-Elementar | Unterreich | 6 | Auf jedem Weg feindlich |
 | Lehrling | 8 | Belebte Rüstung | Unterreich | 4 | Auf jedem Weg feindlich |
+| Zuschauer | 9 | Salazon | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
+| Zuschauer | 9 | Haseid | Kapelleneingang (verfallene Kapelle) | 2 | Auf jedem Weg feindlich |
+| Zuschauer | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
+| Zuschauer | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
+| Geheimnisbittsteller | 9 | Goblin-Frömmler | Wald & Wege | 2 | Auf jedem Weg feindlich |
+| Geheimnisbittsteller | 9 | Goblin-Krieger | Wald & Wege | 2 | Auf jedem Weg feindlich |
+| Geheimnisbittsteller | 8 | Uralter Schlamm-Mephit | Teehaus am Fluss | 3 | Auf jedem Weg feindlich |
+| Geheimnisbittsteller | 8 | Maske der Rache | Teehaus am Fluss | 4 | Auf jedem Weg feindlich |
 | Lobsänger | 9 | Goblin-Booyahg | Wald & Wege | 2 | Auf jedem Weg feindlich |
 | Lobsänger | 9 | Magma-Mephit | Gefährte | 3 | Auf jedem Weg feindlich |
 | Lobsänger | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
@@ -100,42 +80,62 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 | Seemann | 9 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
 | Seemann | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
 | Seemann | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
-| Krieger | 9 | Goblin-Scharfauge | Wald & Wege | 2 | Auf jedem Weg feindlich |
-| Krieger | 9 | Fährtenleserin Slice | Wald & Wege | 1 | Auf jedem Weg feindlich |
-| Krieger | 8 | Morghal | Unterreich | 5 | Auf jedem Weg feindlich |
-| Krieger | 8 | Minotaurus | Unterreich | 4 | Auf jedem Weg feindlich |
-| Jäger | 9 | Goblin-Fährtenleser | Wald & Wege | 1 | Auf jedem Weg feindlich |
-| Jäger | 9 | Goblin-Fährtenleser | Wald & Wege | 1 | Auf jedem Weg feindlich |
-| Jäger | 8 | Gnoll-Jäger | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
-| Jäger | 8 | Gnoll-Fleischnager | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
+| Leser | 9 | Goblin-Fährtenleser | Wald & Wege | 1 | Auf jedem Weg feindlich |
+| Leser | 9 | Goblin-Fährtenleser | Wald & Wege | 1 | Auf jedem Weg feindlich |
+| Leser | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
+| Leser | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
+| Monster | 9 | Goblin-Frömmler | Wald & Wege | 2 | Auf jedem Weg feindlich |
+| Monster | 9 | Raufbold Brek | Wald & Wege | 1 | Auf jedem Weg feindlich |
+| Monster | 8 | Minotaurus | Unterreich | 4 | Auf jedem Weg feindlich |
+| Monster | 8 | Minotaurus | Unterreich | 4 | Auf jedem Weg feindlich |
+| Leichensammler | 9 | Phasenspinne | Wald & Wege | 3 | Auf jedem Weg feindlich |
+| Leichensammler | 9 | Phasenspinne | Wald & Wege | 3 | Auf jedem Weg feindlich |
+| Leichensammler | 8 | Gnoll-Jäger | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
+| Leichensammler | 8 | Phasenspinnen-Matriarchin | Wald & Wege | 5 | Auf jedem Weg feindlich |
 | Schlafloser | 9 | Olodan | Smaragdhain | 5 | Auf jedem Weg feindlich |
 | Schlafloser | 9 | Pinta | Smaragdhain | 5 | Auf jedem Weg feindlich |
 | Schlafloser | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
 | Schlafloser | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
-| Leser | 9 | Goblin-Fährtenleser | Wald & Wege | 1 | Auf jedem Weg feindlich |
-| Leser | 9 | Goblin-Fährtenleser | Wald & Wege | 1 | Auf jedem Weg feindlich |
-| Leser | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
-| Leser | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
-| Geheimnisspäher | 9 | Goblin-Booyahg | Wald & Wege | 2 | Auf jedem Weg feindlich |
-| Geheimnisspäher | 9 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
-| Geheimnisspäher | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
-| Geheimnisspäher | 8 | Belebte Rüstung | Unterreich | 4 | Auf jedem Weg feindlich |
-| Dieb | 9 | Garias | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
-| Dieb | 9 | Barton | Kapelleneingang (verfallene Kapelle) | 2 | Auf jedem Weg feindlich |
-| Dieb | 8 | Buthir | Wald & Wege | 4 | Auf jedem Weg feindlich |
-| Dieb | 8 | Fezzerk | Wald & Wege | 3 | Auf jedem Weg feindlich |
-| Geheimnisbittsteller | 9 | Goblin-Frömmler | Wald & Wege | 2 | Auf jedem Weg feindlich |
-| Geheimnisbittsteller | 9 | Goblin-Krieger | Wald & Wege | 2 | Auf jedem Weg feindlich |
-| Geheimnisbittsteller | 8 | Uralter Schlamm-Mephit | Teehaus am Fluss | 3 | Auf jedem Weg feindlich |
-| Geheimnisbittsteller | 8 | Maske der Rache | Teehaus am Fluss | 4 | Auf jedem Weg feindlich |
+| Krieger | 9 | Goblin-Scharfauge | Wald & Wege | 2 | Auf jedem Weg feindlich |
+| Krieger | 9 | Fährtenleserin Slice | Wald & Wege | 1 | Auf jedem Weg feindlich |
+| Krieger | 8 | Morghal | Unterreich | 5 | Auf jedem Weg feindlich |
+| Krieger | 8 | Minotaurus | Unterreich | 4 | Auf jedem Weg feindlich |
 | Apotheker | 9 | Uralter Schlamm-Mephit | Teehaus am Fluss | 3 | Auf jedem Weg feindlich |
 | Apotheker | 9 | Johl | Teehaus am Fluss | 1 | Auf jedem Weg feindlich |
 | Apotheker | 8 | Holzwaid | Teehaus am Fluss | 4 | Auf jedem Weg feindlich |
 | Apotheker | 8 | Maske der Knechtschaft | Teehaus am Fluss | 4 | Auf jedem Weg feindlich |
+| Ackerbauer | 9 | Goblin-Raufbold | Wald & Wege | 1 | Auf jedem Weg feindlich |
+| Ackerbauer | 9 | Goblin-Fährtenleser | Wald & Wege | 1 | Auf jedem Weg feindlich |
+| Ackerbauer | 8 | Wren | Smaragdhain | 5 | Auf jedem Weg feindlich |
+| Ackerbauer | 8 | Maske der Reue | Teehaus am Fluss | 4 | Auf jedem Weg feindlich |
 | Schlichter | 9 | Goblin-Scharfauge | Wald & Wege | 2 | Auf jedem Weg feindlich |
 | Schlichter | 9 | Bellar | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
 | Schlichter | 8 | Belebte Rüstung | Unterreich | 4 | Auf jedem Weg feindlich |
 | Schlichter | 8 | Belebte Rüstung | Unterreich | 4 | Auf jedem Weg feindlich |
+| Anwalt | 9 | Lur Jox | Unterreich | 1 | Auf jedem Weg feindlich |
+| Anwalt | 9 | Steinwächter Kur | Unterreich | 5 | Auf jedem Weg feindlich |
+| Anwalt | 8 | Feldwebel Thrinn | Unterreich | 5 | Auf jedem Weg feindlich |
+| Anwalt | 8 | Novize Grumm | Unterreich | 5 | Auf jedem Weg feindlich |
+| Wissender | 9 | Lur Otan | Unterreich | 1 | Auf jedem Weg feindlich |
+| Wissender | 9 | Lur Fu | Unterreich | 1 | Auf jedem Weg feindlich |
+| Wissender | 8 | Danna | Unterreich | 5 | Auf jedem Weg feindlich |
+| Wissender | 8 | Alchemist Argram | Unterreich | 5 | Auf jedem Weg feindlich |
+| Geheimnisspäher | 9 | Goblin-Booyahg | Wald & Wege | 2 | Auf jedem Weg feindlich |
+| Geheimnisspäher | 9 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
+| Geheimnisspäher | 8 | Magma-Mephit | Unterreich | 3 | Auf jedem Weg feindlich |
+| Geheimnisspäher | 8 | Belebte Rüstung | Unterreich | 4 | Auf jedem Weg feindlich |
+| Jäger | 9 | Goblin-Fährtenleser | Wald & Wege | 1 | Auf jedem Weg feindlich |
+| Jäger | 9 | Goblin-Fährtenleser | Wald & Wege | 1 | Auf jedem Weg feindlich |
+| Jäger | 8 | Gnoll-Jäger | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
+| Jäger | 8 | Gnoll-Fleischnager | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
+| Assassine | 9 | Uralter Schlamm-Mephit | Teehaus am Fluss | 3 | Auf jedem Weg feindlich |
+| Assassine | 9 | Demir | Teehaus am Fluss | 1 | Auf jedem Weg feindlich |
+| Assassine | 8 | Maske des Schreckens | Teehaus am Fluss | 4 | Auf jedem Weg feindlich |
+| Assassine | 8 | Tantchen Ethel | Teehaus am Fluss | 3 | Auf jedem Weg feindlich |
+| Gefangener | 9 | Morgya | Unterreich | 4 | Auf jedem Weg feindlich |
+| Gefangener | 9 | Ältester Brithvar | Unterreich | 5 | Auf jedem Weg feindlich |
+| Gefangener | 8 | Gnoll-Jäger | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
+| Gefangener | 8 | Gnoll-Reißzahn Yeenoghus | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
 | Verbrecher | 9 | Karad | Umgebung des Zerstörten Dorfs | 4 | Auf jedem Weg feindlich |
 | Verbrecher | 9 | Torgga | Kapelleneingang (verfallene Kapelle) | 2 | Auf jedem Weg feindlich |
 | Verbrecher | 8 | Magerer Grottenschrat | Wald & Wege | 3 | Auf jedem Weg feindlich |
@@ -147,46 +147,46 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 |---|---|---|---|---|---|
 | Seher | 7 | Wiederhergestellter Scharfschütze | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
 | Seher | 7 | Höherer Zombie | Die Kolonie (unter dem Mondaufgang) | 7 | Auf jedem Weg feindlich |
-| Gefangener | 7 | Wiederhergestellter Duellant | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Gefangener | 7 | Wiederhergestellter Scharfschütze | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Monster | 7 | Hündchen | Schattenverfluchte Lande | 6 | Auf jedem Weg feindlich |
-| Monster | 7 | Papi | Schattenverfluchte Lande | 7 | Auf jedem Weg feindlich |
-| Anwalt | 7 | Todesalb | Reithwin | 7 | Auf jedem Weg feindlich |
-| Anwalt | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Ackerbauer | 7 | Schattenverfluchter Halbork | Reithwin | 6 | Auf jedem Weg feindlich |
-| Ackerbauer | 7 | Justiziar-Seelenjäger | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Wissender | 7 | Abtrünniger Zerstörer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Wissender | 7 | Wiederhergestellter Scharfschütze | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Assassine | 7 | Schattenverfluchter schlurfender Hügel | Schattenverfluchte Lande | 9 | Auf jedem Weg feindlich |
-| Assassine | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Leichensammler | 7 | Abtrünniger Zerstörer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Leichensammler | 7 | Fleisch | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Zuschauer | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Zuschauer | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Dieb | 7 | Schattenverfluchter Zwerg | Reithwin | 6 | Auf jedem Weg feindlich |
+| Dieb | 7 | Schattenverfluchter Mensch | Reithwin | 6 | Auf jedem Weg feindlich |
 | Lehrling | 7 | Veteranenplünderer Nimba'as | Reithwin | 9 | Auf jedem Weg feindlich |
 | Lehrling | 7 | Veteranenkrieger Ma'athal | Reithwin | 9 | Auf jedem Weg feindlich |
+| Zuschauer | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Zuschauer | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Geheimnisbittsteller | 7 | Justiziar-Seelenjäger | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Geheimnisbittsteller | 7 | Verfluchter Kuo-Toa-Häuptling | Schattenverfluchte Lande | 7 | Auf jedem Weg feindlich |
 | Lobsänger | 7 | Wiederhergestellter Duellant | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
 | Lobsänger | 7 | Wiederhergestellter Scharfschütze | Die Kolonie (unter dem Mondaufgang) | 7 | Auf jedem Weg feindlich |
 | Seemann | 7 | Wiederhergestellter Duellant | Die Kolonie (unter dem Mondaufgang) | 7 | Auf jedem Weg feindlich |
 | Seemann | 7 | Höherer Zombie | Die Kolonie (unter dem Mondaufgang) | 7 | Auf jedem Weg feindlich |
-| Krieger | 7 | Wiederhergestellter Duellant | Die Kolonie (unter dem Mondaufgang) | 7 | Auf jedem Weg feindlich |
-| Krieger | 7 | Wandelnder Arkanist | Die Kolonie (unter dem Mondaufgang) | 7 | Auf jedem Weg feindlich |
-| Jäger | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Jäger | 7 | Ch'r'ai Tska'an | Reithwin | 9 | Auf jedem Weg feindlich |
+| Leser | 7 | Gedankenschinder | Die Kolonie (unter dem Mondaufgang) | 8 | Auf jedem Weg feindlich |
+| Leser | 7 | Gedankenschinder | Die Kolonie (unter dem Mondaufgang) | 8 | Auf jedem Weg feindlich |
+| Monster | 7 | Hündchen | Schattenverfluchte Lande | 6 | Auf jedem Weg feindlich |
+| Monster | 7 | Papi | Schattenverfluchte Lande | 7 | Auf jedem Weg feindlich |
+| Leichensammler | 7 | Abtrünniger Zerstörer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Leichensammler | 7 | Fleisch | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
 | Schlafloser | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
 | Schlafloser | 7 | Justiziar-Seelenjäger | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Leser | 7 | Gedankenschinder | Die Kolonie (unter dem Mondaufgang) | 8 | Auf jedem Weg feindlich |
-| Leser | 7 | Gedankenschinder | Die Kolonie (unter dem Mondaufgang) | 8 | Auf jedem Weg feindlich |
-| Geheimnisspäher | 7 | Gedankenschinder | Die Kolonie (unter dem Mondaufgang) | 8 | Auf jedem Weg feindlich |
-| Geheimnisspäher | 7 | Gedankenschinder | Die Kolonie (unter dem Mondaufgang) | 8 | Auf jedem Weg feindlich |
-| Dieb | 7 | Schattenverfluchter Zwerg | Reithwin | 6 | Auf jedem Weg feindlich |
-| Dieb | 7 | Schattenverfluchter Mensch | Reithwin | 6 | Auf jedem Weg feindlich |
-| Geheimnisbittsteller | 7 | Justiziar-Seelenjäger | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
-| Geheimnisbittsteller | 7 | Verfluchter Kuo-Toa-Häuptling | Schattenverfluchte Lande | 7 | Auf jedem Weg feindlich |
+| Krieger | 7 | Wiederhergestellter Duellant | Die Kolonie (unter dem Mondaufgang) | 7 | Auf jedem Weg feindlich |
+| Krieger | 7 | Wandelnder Arkanist | Die Kolonie (unter dem Mondaufgang) | 7 | Auf jedem Weg feindlich |
 | Apotheker | 7 | Abtrünniger Zerstörer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
 | Apotheker | 7 | Höherer Zombie | Die Kolonie (unter dem Mondaufgang) | 7 | Auf jedem Weg feindlich |
+| Ackerbauer | 7 | Schattenverfluchter Halbork | Reithwin | 6 | Auf jedem Weg feindlich |
+| Ackerbauer | 7 | Justiziar-Seelenjäger | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
 | Schlichter | 7 | Veteranenplünderer Zunii | Reithwin | 9 | Auf jedem Weg feindlich |
 | Schlichter | 7 | Veteranenkrieger Bradi'ith | Reithwin | 9 | Auf jedem Weg feindlich |
+| Anwalt | 7 | Todesalb | Reithwin | 7 | Auf jedem Weg feindlich |
+| Anwalt | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Wissender | 7 | Abtrünniger Zerstörer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Wissender | 7 | Wiederhergestellter Scharfschütze | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Geheimnisspäher | 7 | Gedankenschinder | Die Kolonie (unter dem Mondaufgang) | 8 | Auf jedem Weg feindlich |
+| Geheimnisspäher | 7 | Gedankenschinder | Die Kolonie (unter dem Mondaufgang) | 8 | Auf jedem Weg feindlich |
+| Jäger | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Jäger | 7 | Ch'r'ai Tska'an | Reithwin | 9 | Auf jedem Weg feindlich |
+| Assassine | 7 | Schattenverfluchter schlurfender Hügel | Schattenverfluchte Lande | 9 | Auf jedem Weg feindlich |
+| Assassine | 7 | Justiziar-Rächer | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Gefangener | 7 | Wiederhergestellter Duellant | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
+| Gefangener | 7 | Wiederhergestellter Scharfschütze | Prüfungen der Shar | 7 | Auf jedem Weg feindlich |
 | Verbrecher | 7 | Mami | Schattenverfluchte Lande | 7 | Auf jedem Weg feindlich |
 | Verbrecher | 7 | Verfluchter Kuo-Toa-Häuptling | Schattenverfluchte Lande | 7 | Auf jedem Weg feindlich |
 
@@ -202,65 +202,23 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 | Seher | 4 | Cassivora Dophir | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
 | Seher | 3 | Boss Friol | Unterstadt | 11 | Auf jedem Weg feindlich |
 | Seher | 3 | Felogarde Liadan | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Gefangener | 6 | Faust Serrik | Rivington & Wyrmbrücke | 8 | Nur auf dem bösen Weg feindlich |
-| Gefangener | 6 | Faust Jagic | Rivington & Wyrmbrücke | 8 | Auf jedem Weg feindlich |
-| Gefangener | 5 | Anrufer Bhaals Grimlark | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
-| Gefangener | 5 | Faust Corlos | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Gefangener | 4 | Banes Faust Polandulus | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
-| Gefangener | 4 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
-| Gefangener | 3 | Schwarzer Panzerhandschuh Tamia Holzt | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
-| Gefangener | 3 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
-| Monster | 6 | Faust Lochan | Rivington & Wyrmbrücke | 8 | Nur auf dem bösen Weg feindlich |
-| Monster | 6 | Funglesby | Rivington & Wyrmbrücke | 8 | Auf jedem Weg feindlich |
-| Monster | 5 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Monster | 5 | Faust Smithwynn | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Monster | 4 | Faust-Heiler Phanellis | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
-| Monster | 4 | Katelyn Lerskin | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
-| Monster | 3 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Monster | 3 | Faust Ivarus | Rivington & Wyrmbrücke | 10 | Auf jedem Weg feindlich |
-| Anwalt | 6 | Wobb | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Anwalt | 6 | Höllenfeuer-Wächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Anwalt | 5 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Anwalt | 5 | Rachsüchtiger Cambion | Unterstadt | 9 | Auf jedem Weg feindlich |
-| Anwalt | 4 | Banes Faust Gudrun | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
-| Anwalt | 4 | Rachsüchtiger Cambion | Unterstadt | 9 | Auf jedem Weg feindlich |
-| Anwalt | 3 | Schwarzer Panzerhandschuh Uva | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
-| Anwalt | 3 | Totengräber Karcen | Unterstadt | 12 | Auf jedem Weg feindlich |
-| Ackerbauer | 6 | Adrielle | Unterstadt | 7 | Auf jedem Weg feindlich |
-| Ackerbauer | 6 | Faust Havard | Rivington & Wyrmbrücke | 8 | Nur auf dem bösen Weg feindlich |
-| Ackerbauer | 5 | Kanzlistin Tamara | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
-| Ackerbauer | 5 | Maske der Knechtschaft | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Ackerbauer | 4 | Oliver Quarlic | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
-| Ackerbauer | 4 | Faust Ulinn | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
-| Ackerbauer | 3 | Schwarzer Panzerhandschuh Hahns Rives | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
-| Ackerbauer | 3 | Jaryd | Unterstadt | 11 | Auf jedem Weg feindlich |
-| Wissender | 6 | Stahlwächter | Rivington & Wyrmbrücke | 11 | Nur auf dem guten Weg feindlich |
-| Wissender | 6 | Justiziar-Kreuzritter Owltalon | Unterstadt | 7 | Auf jedem Weg feindlich |
-| Wissender | 5 | Stahlwächter | Rivington & Wyrmbrücke | 11 | Nur auf dem guten Weg feindlich |
-| Wissender | 5 | Rigg | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Wissender | 4 | Dominica Arsetz | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
-| Wissender | 4 | Felogarde Sigurd | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
-| Wissender | 3 | Wasser-Myrmidone | Rivington & Wyrmbrücke | 11 | Auf jedem Weg feindlich |
-| Wissender | 3 | Eiserner Konsul Moosk | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Assassine | 6 | Würger Luke | Unterstadt | 8 | Nur auf dem guten Weg feindlich |
-| Assassine | 6 | Fidelian Hyrald | Unterstadt | 7 | Auf jedem Weg feindlich |
-| Assassine | 5 | Anrufer Bhaals Ellice | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
-| Assassine | 5 | Anrufer Bhaals Horriss | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
-| Assassine | 5 | Faust Nephel | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
-| Assassine | 4 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
-| Assassine | 4 | Das Beobachtende | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
-| Assassine | 3 | Fernschlächter Bhaals Ghislev | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Assassine | 3 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
-| Leichensammler | 6 | Todeshaupt Bhaals Unna | Unterstadt | 8 | Nur auf dem guten Weg feindlich |
-| Leichensammler | 6 | Faust 'Scharfauge' Mibbs | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
-| Leichensammler | 6 | Faust Ernestus | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
-| Leichensammler | 5 | Avery Sonshal | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
-| Leichensammler | 5 | Faust Aguta | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
-| Leichensammler | 5 | Harfner Blaird | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
-| Leichensammler | 4 | Faust-Heiler Syllving | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
-| Leichensammler | 4 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
-| Leichensammler | 3 | Reklan | Unterstadt | 11 | Auf jedem Weg feindlich |
-| Leichensammler | 3 | Das Wachende | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
+| Dieb | 6 | Faust Elthira Gossen | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
+| Dieb | 6 | Faust Togarr | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
+| Dieb | 6 | Harfner Sulian | Unterstadt | 8 | Nur auf dem guten Weg feindlich |
+| Dieb | 5 | Olfaith Olumssdottir | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Dieb | 5 | Höllenfeuer-Wächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Dieb | 4 | Rachsüchtiger Cambion | Unterstadt | 9 | Auf jedem Weg feindlich |
+| Dieb | 4 | Faust-Heiler Pagnola | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
+| Dieb | 3 | Unheiliger Assassine Rycke | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Dieb | 3 | Phase | Unterstadt | 12 | Auf jedem Weg feindlich |
+| Lehrling | 6 | Faust Starrlet | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
+| Lehrling | 6 | Farlin | Rivington & Wyrmbrücke | 7 | Auf jedem Weg feindlich |
+| Lehrling | 5 | Pikk | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Lehrling | 5 | Harfner Geraldus | Rivington & Wyrmbrücke | 9 | Nur auf dem bösen Weg feindlich |
+| Lehrling | 4 | Banes Faust Frode | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
+| Lehrling | 4 | Veteran-Gish Ghush'ins | Unterstadt | 9 | Auf jedem Weg feindlich |
+| Lehrling | 3 | Schwarzer Panzerhandschuh Borri Paver | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
+| Lehrling | 3 | Fischköder Arno | Unterstadt | 11 | Auf jedem Weg feindlich |
 | Zuschauer | 6 | Fidelian Gydd | Unterstadt | 7 | Auf jedem Weg feindlich |
 | Zuschauer | 6 | Faust Rockbothem | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
 | Zuschauer | 5 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
@@ -270,14 +228,14 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 | Zuschauer | 3 | Faust-Magier Hartlebury | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
 | Zuschauer | 3 | Eiserner Konsul Nuff | Rivington & Wyrmbrücke | 11 | Nur auf dem guten Weg feindlich |
 | Zuschauer | 3 | Eiserner Konsul Malik der Grausame | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Lehrling | 6 | Faust Starrlet | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
-| Lehrling | 6 | Farlin | Rivington & Wyrmbrücke | 7 | Auf jedem Weg feindlich |
-| Lehrling | 5 | Pikk | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Lehrling | 5 | Harfner Geraldus | Rivington & Wyrmbrücke | 9 | Nur auf dem bösen Weg feindlich |
-| Lehrling | 4 | Banes Faust Frode | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
-| Lehrling | 4 | Veteran-Gish Ghush'ins | Unterstadt | 9 | Auf jedem Weg feindlich |
-| Lehrling | 3 | Schwarzer Panzerhandschuh Borri Paver | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
-| Lehrling | 3 | Fischköder Arno | Unterstadt | 11 | Auf jedem Weg feindlich |
+| Geheimnisbittsteller | 6 | Fidelian Lamona | Unterstadt | 7 | Auf jedem Weg feindlich |
+| Geheimnisbittsteller | 6 | Faust Taraji | Rivington & Wyrmbrücke | 8 | Nur auf dem bösen Weg feindlich |
+| Geheimnisbittsteller | 5 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Geheimnisbittsteller | 5 | Rachsüchtiger Cambion | Unterstadt | 9 | Auf jedem Weg feindlich |
+| Geheimnisbittsteller | 4 | Banes Faust Volgu Drak | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
+| Geheimnisbittsteller | 4 | Rachsüchtiger Cambion | Unterstadt | 9 | Auf jedem Weg feindlich |
+| Geheimnisbittsteller | 3 | Schwarzer Panzerhandschuh Mohlen | Rivington & Wyrmbrücke | 12 | Nur auf dem guten Weg feindlich |
+| Geheimnisbittsteller | 3 | Godey | Unterstadt | 12 | Auf jedem Weg feindlich |
 | Lobsänger | 6 | Faust Norys | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
 | Lobsänger | 6 | Faust Arrinye | Unterstadt | 8 | Auf jedem Weg feindlich |
 | Lobsänger | 5 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
@@ -294,30 +252,6 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 | Seemann | 4 | Manip Nestor | Rivington & Wyrmbrücke | 10 | Nur auf dem bösen Weg feindlich |
 | Seemann | 3 | Schwarzer Panzerhandschuh Indora Ralston | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
 | Seemann | 3 | Wasser-Myrmidone | Rivington & Wyrmbrücke | 11 | Auf jedem Weg feindlich |
-| Krieger | 6 | Faust Brottor | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
-| Krieger | 6 | Wachposten Fredrichk | Unterstadt | 7 | Auf jedem Weg feindlich |
-| Krieger | 5 | Gujj | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Krieger | 5 | Höllenfeuer-Wächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Krieger | 4 | Veteran-Räuber Ly'iss | Unterstadt | 9 | Auf jedem Weg feindlich |
-| Krieger | 4 | Faust Jara | Rivington & Wyrmbrücke | 10 | Nur auf dem bösen Weg feindlich |
-| Krieger | 3 | Schwarzer Panzerhandschuh Ignur | Rivington & Wyrmbrücke | 12 | Nur auf dem guten Weg feindlich |
-| Krieger | 3 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
-| Jäger | 6 | Todeshaupt Bhaals Spaulder | Unterstadt | 8 | Nur auf dem guten Weg feindlich |
-| Jäger | 6 | Soxx | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Jäger | 5 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Jäger | 5 | Woyy | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Jäger | 4 | Manip Cragbender | Rivington & Wyrmbrücke | 10 | Nur auf dem bösen Weg feindlich |
-| Jäger | 4 | Ulma | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
-| Jäger | 3 | Faust Creekrider | Rivington & Wyrmbrücke | 10 | Auf jedem Weg feindlich |
-| Jäger | 3 | Eiserner Konsul Unterbiss Yoonce | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Schlafloser | 6 | Fidelian Gloommask | Unterstadt | 7 | Auf jedem Weg feindlich |
-| Schlafloser | 6 | Faust Okralope | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
-| Schlafloser | 5 | Stahlwächter | Rivington & Wyrmbrücke | 11 | Nur auf dem guten Weg feindlich |
-| Schlafloser | 5 | Garret Dortmell | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Schlafloser | 4 | Banes Faust Hyrriet | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
-| Schlafloser | 4 | Faust Moss | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
-| Schlafloser | 3 | Merony | Unterstadt | 11 | Auf jedem Weg feindlich |
-| Schlafloser | 3 | Eiserner Konsul Chadd | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
 | Leser | 6 | Mirie | Unterstadt | 7 | Auf jedem Weg feindlich |
 | Leser | 6 | Faust Osmund | Rivington & Wyrmbrücke | 8 | Nur auf dem bösen Weg feindlich |
 | Leser | 5 | Stahlwächter | Rivington & Wyrmbrücke | 11 | Nur auf dem guten Weg feindlich |
@@ -326,32 +260,40 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 | Leser | 4 | Pumler Grejit | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
 | Leser | 3 | Schwarzer Panzerhandschuh Greyward | Rivington & Wyrmbrücke | 12 | Nur auf dem guten Weg feindlich |
 | Leser | 3 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
-| Geheimnisspäher | 6 | Gewitter-Sue | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
-| Geheimnisspäher | 6 | Ludd | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Geheimnisspäher | 5 | Wasserelementar | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
-| Geheimnisspäher | 5 | Tomboldt der Bleiche | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
-| Geheimnisspäher | 4 | Banes Faust Aminah | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
-| Geheimnisspäher | 4 | Faust Broko | Rivington & Wyrmbrücke | 10 | Nur auf dem bösen Weg feindlich |
-| Geheimnisspäher | 4 | Faust-Heiler Duranga | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
-| Geheimnisspäher | 3 | Stahlwächter-Titan | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
-| Geheimnisspäher | 3 | Luft-Myrmidone | Rivington & Wyrmbrücke | 11 | Auf jedem Weg feindlich |
-| Dieb | 6 | Faust Elthira Gossen | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
-| Dieb | 6 | Faust Togarr | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
-| Dieb | 6 | Harfner Sulian | Unterstadt | 8 | Nur auf dem guten Weg feindlich |
-| Dieb | 5 | Olfaith Olumssdottir | Unterstadt | 8 | Auf jedem Weg feindlich |
-| Dieb | 5 | Höllenfeuer-Wächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Dieb | 4 | Rachsüchtiger Cambion | Unterstadt | 9 | Auf jedem Weg feindlich |
-| Dieb | 4 | Faust-Heiler Pagnola | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
-| Dieb | 3 | Unheiliger Assassine Rycke | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Dieb | 3 | Phase | Unterstadt | 12 | Auf jedem Weg feindlich |
-| Geheimnisbittsteller | 6 | Fidelian Lamona | Unterstadt | 7 | Auf jedem Weg feindlich |
-| Geheimnisbittsteller | 6 | Faust Taraji | Rivington & Wyrmbrücke | 8 | Nur auf dem bösen Weg feindlich |
-| Geheimnisbittsteller | 5 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
-| Geheimnisbittsteller | 5 | Rachsüchtiger Cambion | Unterstadt | 9 | Auf jedem Weg feindlich |
-| Geheimnisbittsteller | 4 | Banes Faust Volgu Drak | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
-| Geheimnisbittsteller | 4 | Rachsüchtiger Cambion | Unterstadt | 9 | Auf jedem Weg feindlich |
-| Geheimnisbittsteller | 3 | Schwarzer Panzerhandschuh Mohlen | Rivington & Wyrmbrücke | 12 | Nur auf dem guten Weg feindlich |
-| Geheimnisbittsteller | 3 | Godey | Unterstadt | 12 | Auf jedem Weg feindlich |
+| Monster | 6 | Faust Lochan | Rivington & Wyrmbrücke | 8 | Nur auf dem bösen Weg feindlich |
+| Monster | 6 | Funglesby | Rivington & Wyrmbrücke | 8 | Auf jedem Weg feindlich |
+| Monster | 5 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Monster | 5 | Faust Smithwynn | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Monster | 4 | Faust-Heiler Phanellis | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
+| Monster | 4 | Katelyn Lerskin | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
+| Monster | 3 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Monster | 3 | Faust Ivarus | Rivington & Wyrmbrücke | 10 | Auf jedem Weg feindlich |
+| Leichensammler | 6 | Todeshaupt Bhaals Unna | Unterstadt | 8 | Nur auf dem guten Weg feindlich |
+| Leichensammler | 6 | Faust 'Scharfauge' Mibbs | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
+| Leichensammler | 6 | Faust Ernestus | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
+| Leichensammler | 5 | Avery Sonshal | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
+| Leichensammler | 5 | Faust Aguta | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
+| Leichensammler | 5 | Harfner Blaird | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
+| Leichensammler | 4 | Faust-Heiler Syllving | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
+| Leichensammler | 4 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
+| Leichensammler | 3 | Reklan | Unterstadt | 11 | Auf jedem Weg feindlich |
+| Leichensammler | 3 | Das Wachende | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
+| Schlafloser | 6 | Fidelian Gloommask | Unterstadt | 7 | Auf jedem Weg feindlich |
+| Schlafloser | 6 | Faust Okralope | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
+| Schlafloser | 5 | Stahlwächter | Rivington & Wyrmbrücke | 11 | Nur auf dem guten Weg feindlich |
+| Schlafloser | 5 | Garret Dortmell | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Schlafloser | 4 | Banes Faust Hyrriet | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
+| Schlafloser | 4 | Faust Moss | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
+| Schlafloser | 3 | Merony | Unterstadt | 11 | Auf jedem Weg feindlich |
+| Schlafloser | 3 | Eiserner Konsul Chadd | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Krieger | 6 | Faust Brottor | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
+| Krieger | 6 | Wachposten Fredrichk | Unterstadt | 7 | Auf jedem Weg feindlich |
+| Krieger | 5 | Gujj | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Krieger | 5 | Höllenfeuer-Wächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Krieger | 4 | Veteran-Räuber Ly'iss | Unterstadt | 9 | Auf jedem Weg feindlich |
+| Krieger | 4 | Faust Jara | Rivington & Wyrmbrücke | 10 | Nur auf dem bösen Weg feindlich |
+| Krieger | 3 | Schwarzer Panzerhandschuh Ignur | Rivington & Wyrmbrücke | 12 | Nur auf dem guten Weg feindlich |
+| Krieger | 3 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
 | Apotheker | 6 | Faust Malayah | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
 | Apotheker | 6 | Koll | Unterstadt | 8 | Auf jedem Weg feindlich |
 | Apotheker | 5 | Banes Faust Zana Hade | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
@@ -361,6 +303,14 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 | Apotheker | 4 | Eiserner Konsul Mian | Rivington & Wyrmbrücke | 11 | Nur auf dem guten Weg feindlich |
 | Apotheker | 3 | Hauptmann Leafsong | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
 | Apotheker | 3 | Klapperzahn | Unterstadt | 12 | Auf jedem Weg feindlich |
+| Ackerbauer | 6 | Adrielle | Unterstadt | 7 | Auf jedem Weg feindlich |
+| Ackerbauer | 6 | Faust Havard | Rivington & Wyrmbrücke | 8 | Nur auf dem bösen Weg feindlich |
+| Ackerbauer | 5 | Kanzlistin Tamara | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
+| Ackerbauer | 5 | Maske der Knechtschaft | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Ackerbauer | 4 | Oliver Quarlic | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
+| Ackerbauer | 4 | Faust Ulinn | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
+| Ackerbauer | 3 | Schwarzer Panzerhandschuh Hahns Rives | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
+| Ackerbauer | 3 | Jaryd | Unterstadt | 11 | Auf jedem Weg feindlich |
 | Schlichter | 6 | Justiziar-Kreuzritter Nightmist | Unterstadt | 7 | Auf jedem Weg feindlich |
 | Schlichter | 6 | Faust Meadows | Rivington & Wyrmbrücke | 8 | Nur auf dem bösen Weg feindlich |
 | Schlichter | 5 | Banes Faust Bagdog | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
@@ -369,6 +319,56 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 | Schlichter | 4 | Veteran-Gish Zhendila | Unterstadt | 9 | Auf jedem Weg feindlich |
 | Schlichter | 3 | Schwarzer Panzerhandschuh Ifran | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
 | Schlichter | 3 | Ch'r'ai Har'rak | Unterstadt | 11 | Auf jedem Weg feindlich |
+| Anwalt | 6 | Wobb | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Anwalt | 6 | Höllenfeuer-Wächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Anwalt | 5 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Anwalt | 5 | Rachsüchtiger Cambion | Unterstadt | 9 | Auf jedem Weg feindlich |
+| Anwalt | 4 | Banes Faust Gudrun | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
+| Anwalt | 4 | Rachsüchtiger Cambion | Unterstadt | 9 | Auf jedem Weg feindlich |
+| Anwalt | 3 | Schwarzer Panzerhandschuh Uva | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
+| Anwalt | 3 | Totengräber Karcen | Unterstadt | 12 | Auf jedem Weg feindlich |
+| Wissender | 6 | Stahlwächter | Rivington & Wyrmbrücke | 11 | Nur auf dem guten Weg feindlich |
+| Wissender | 6 | Justiziar-Kreuzritter Owltalon | Unterstadt | 7 | Auf jedem Weg feindlich |
+| Wissender | 5 | Stahlwächter | Rivington & Wyrmbrücke | 11 | Nur auf dem guten Weg feindlich |
+| Wissender | 5 | Rigg | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Wissender | 4 | Dominica Arsetz | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
+| Wissender | 4 | Felogarde Sigurd | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
+| Wissender | 3 | Wasser-Myrmidone | Rivington & Wyrmbrücke | 11 | Auf jedem Weg feindlich |
+| Wissender | 3 | Eiserner Konsul Moosk | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Geheimnisspäher | 6 | Gewitter-Sue | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
+| Geheimnisspäher | 6 | Ludd | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Geheimnisspäher | 5 | Wasserelementar | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
+| Geheimnisspäher | 5 | Tomboldt der Bleiche | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
+| Geheimnisspäher | 4 | Banes Faust Aminah | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
+| Geheimnisspäher | 4 | Faust Broko | Rivington & Wyrmbrücke | 10 | Nur auf dem bösen Weg feindlich |
+| Geheimnisspäher | 4 | Faust-Heiler Duranga | Unterstadt | 10 | Nur auf dem bösen Weg feindlich |
+| Geheimnisspäher | 3 | Stahlwächter-Titan | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
+| Geheimnisspäher | 3 | Luft-Myrmidone | Rivington & Wyrmbrücke | 11 | Auf jedem Weg feindlich |
+| Jäger | 6 | Todeshaupt Bhaals Spaulder | Unterstadt | 8 | Nur auf dem guten Weg feindlich |
+| Jäger | 6 | Soxx | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Jäger | 5 | Stahlwächter | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Jäger | 5 | Woyy | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Jäger | 4 | Manip Cragbender | Rivington & Wyrmbrücke | 10 | Nur auf dem bösen Weg feindlich |
+| Jäger | 4 | Ulma | Rivington & Wyrmbrücke | 9 | Auf jedem Weg feindlich |
+| Jäger | 3 | Faust Creekrider | Rivington & Wyrmbrücke | 10 | Auf jedem Weg feindlich |
+| Jäger | 3 | Eiserner Konsul Unterbiss Yoonce | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Assassine | 6 | Würger Luke | Unterstadt | 8 | Nur auf dem guten Weg feindlich |
+| Assassine | 6 | Fidelian Hyrald | Unterstadt | 7 | Auf jedem Weg feindlich |
+| Assassine | 5 | Anrufer Bhaals Ellice | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
+| Assassine | 5 | Anrufer Bhaals Horriss | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
+| Assassine | 5 | Faust Nephel | Unterstadt | 8 | Nur auf dem bösen Weg feindlich |
+| Assassine | 4 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
+| Assassine | 4 | Das Beobachtende | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
+| Assassine | 3 | Fernschlächter Bhaals Ghislev | Unterstadt | 11 | Nur auf dem guten Weg feindlich |
+| Assassine | 3 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
+| Gefangener | 6 | Faust Serrik | Rivington & Wyrmbrücke | 8 | Nur auf dem bösen Weg feindlich |
+| Gefangener | 6 | Faust Jagic | Rivington & Wyrmbrücke | 8 | Auf jedem Weg feindlich |
+| Gefangener | 5 | Anrufer Bhaals Grimlark | Unterstadt | 9 | Nur auf dem guten Weg feindlich |
+| Gefangener | 5 | Faust Corlos | Unterstadt | 8 | Auf jedem Weg feindlich |
+| Gefangener | 4 | Banes Faust Polandulus | Unterstadt | 10 | Nur auf dem guten Weg feindlich |
+| Gefangener | 4 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
+| Gefangener | 3 | Schwarzer Panzerhandschuh Tamia Holzt | Unterstadt | 12 | Nur auf dem guten Weg feindlich |
+| Gefangener | 3 | Zombie | Unterstadt | 10 | Auf jedem Weg feindlich |
 | Verbrecher | 6 | Todeshaupt Bhaals Blythe | Unterstadt | 8 | Nur auf dem guten Weg feindlich |
 | Verbrecher | 6 | Blunt Skuncher | Rivington & Wyrmbrücke | 8 | Auf jedem Weg feindlich |
 | Verbrecher | 5 | Anrufer Bhaals Hivune | Unterstadt | 9 | Nur auf dem guten Weg feindlich |

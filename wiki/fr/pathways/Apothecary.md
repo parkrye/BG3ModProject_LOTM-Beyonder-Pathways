@@ -17,8 +17,8 @@ Groupe: Cultivateur · Apothicaire
 - **Ingrédient secondaire**: Essence d'Apothicaire
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Johl (Acte 1), Méphite de boue ancien (Acte 1)
-- **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Avantage aux tests de Médecine, Résistance aux dégâts de poison, Maîtrise de la médecine, Avantage aux tests de Nature
-- **Capacités obtenues**: Perception spirituelle de la santé, Onguent de soins, Prescription d'herbes, Poudre d'herbe toxique
+- **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Sagesse +1, Avantage aux tests de Médecine, Résistance aux dégâts de poison, Maîtrise de la médecine, Avantage aux tests de Nature
+- **Capacités obtenues**: Perception spirituelle de la santé, Préparation de remèdes
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Mortier et pilon en laiton, Gants d'herbes vénéneuses, Anneau de racine amère
 
 ## Séquence 8 — Dompteur de bêtes
@@ -29,7 +29,7 @@ Groupe: Cultivateur · Apothicaire
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Masque de servitude (Acte 1), Woad sylvestre (Acte 1)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +4, Avantage aux tests de Dressage, Vision dans le noir 12 m, Maîtrise du dressage, Tests de Dressage +2
-- **Capacités obtenues**: Compagnon bestial, Dompter une bête, Sens bestiaux
+- **Capacités obtenues**: Commandement du dresseur, Dompter une bête
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Sifflet d'os, Bottes en peau de loup, Gants de cuir marqués de morsures
 
 ## Séquence 7 — Vampire
@@ -40,7 +40,7 @@ Groupe: Cultivateur · Apothicaire
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Malus Thorm (chirurgien) (Acte 2), Zombie supérieur (Acte 2), Destructeur apostat (Acte 2)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Vision dans le noir 18 m, Distance de saut ×1.5, Vitesse de déplacement +1.5 m, Maîtrise de la discrétion, Avantage aux tests de Perception, Faiblesse : Vulnérabilité aux dégâts de Radiants
-- **Capacités obtenues**: Griffes corrosives, Forme vampirique, Drain de sang, Envoûtement vampirique, Créer un parent de sang, Arts obscurs
+- **Capacités obtenues**: Griffes corrosives, Forme vampirique, Drain de sang, Envoûtement vampirique, Arts obscurs
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau de la lune cramoisie, Dague-croc, Cape en ailes de chauve-souris
 
 ## Séquence 6 — Professeur de potions
@@ -50,8 +50,8 @@ Groupe: Cultivateur · Apothicaire
 - **Ingrédient secondaire**: Potion de sa propre invention
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Koll (Acte 3), Poing Malayah (Acte 3)
-- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, DD des sorts +1, Maîtrise des Arcanes, Tests de Médecine +2
-- **Capacités obtenues**: Préparer une potion, Lancer de potion, Élixir
+- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Action bonus +1, Degré de difficulté des sorts +1, Maîtrise des Arcanes, Tests de Médecine +2
+- **Capacités obtenues**: Lancer de potion
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cuir à cartouchière de potions, Lunettes teintées du professeur, Médaillon à élixir
 
 ## Séquence 5 — Érudit écarlate
@@ -62,7 +62,7 @@ Groupe: Cultivateur · Apothicaire
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Masque de vengeance (Acte 3), Poing de Baine Zana Hade (Acte 3)
 - **Changements corporels**: Maximum de points de vie +6, Spiritualité +5, Résistance aux dégâts nécrotiques, Constitution +1, Maîtrise de l'histoire, Avantage aux tests de Arcanes
-- **Capacités obtenues**: Flétrissure de vie, Voile de ténèbres, Pas au clair de lune, Corps de clair de lune
+- **Capacités obtenues**: Flétrissure de vie, Voile de ténèbres, Corps de clair de lune
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Traité en cuir cramoisi, Cape de soie de lune, Anneau du calice de sang
 
 ## Séquence 4 — Roi chaman
@@ -72,8 +72,8 @@ Groupe: Cultivateur · Apothicaire
 - **Ingrédient secondaire**: Embryon d'une créature des ténèbres
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Cazador (Vampire) (Acte 3), Consul de fer Mian (Acte 3), Consul de fer Marten le Marteau (Acte 3), Gantelet Devella Fountainhead (Acte 3)
-- **Changements corporels**: Maximum de points de vie +8, Spiritualité +5, Avantage aux jets de sauvegarde de Constitution, Maîtrise : Intimidation, Avantage aux tests de Persuasion
-- **Capacités obtenues**: Régénération du Roi chaman, Descente de la lune de sang, Malédiction du Roi chaman, Majesté du Comte
+- **Changements corporels**: Maximum de points de vie +8, Spiritualité +5, Actions +1, Avantage aux jets de sauvegarde de Constitution, Maîtrise : Intimidation, Avantage aux tests de Persuasion
+- **Capacités obtenues**: Régénération du Roi chaman, Descente de la lune de sang, Sorcellerie du Roi chaman
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Couronne d'épines noire, Pendentif de la lune de sang, Chevalière du comte
 
 ## Séquence 3 — Grand Invocateur
@@ -83,6 +83,6 @@ Groupe: Cultivateur · Apothicaire
 - **Ingrédient secondaire**: Essence de Grand Invocateur
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Claquedents (Acte 3), Capitaine Leafsong (Acte 3)
-- **Changements corporels**: Maximum de points de vie +9, Spiritualité +6, DD des sorts +1
-- **Capacités obtenues**: Invocation du monde spirituel, Ailes de ténèbres, Malédiction de la lune
+- **Changements corporels**: Maximum de points de vie +9, Spiritualité +6, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
+- **Capacités obtenues**: Ailes de ténèbres, Malédiction de la lune, Invocation du monde spirituel
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Chaîne d'argent d'invocation du monde des esprits, Cape aux ailes sombres, Dague maudite par la lune

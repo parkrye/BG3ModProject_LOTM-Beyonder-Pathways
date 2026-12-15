@@ -17,8 +17,8 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Hidrolato de Barba-de-Bode
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Jarg (Ato 1), Vol (Ato 1)
-- **Mudanças no corpo**: Espiritualidade +6, Velocidade de movimento +3 m, Vantagem em testes de Investigação, Proficiência em Acrobacia, Vantagem em testes de Arcanismo, Fraqueza: Desvantagem em testes de resistência de Força
-- **Habilidades obtidas**: Versatilidade do Aprendiz, Atravessar Porta, Abrir Porta, Percepção Espiritual, Projétil de Espiritualidade
+- **Mudanças no corpo**: Espiritualidade +6, Velocidade de movimento +3 m, Vantagem em testes de Investigação, Proficiência em Acrobacia, Vantagem em testes de Arcanismo, Fraqueza: Desvantagem em salvaguardas de Força
+- **Habilidades obtidas**: Versatilidade do Aprendiz, Atravessar Porta, Abrir Porta, Percepção Espiritual
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Chaveiro sem Chaves, Giz de Desenhar Portas, Capuz Cinzento do Aprendiz
 
 ## Sequência 8 — Mestre dos Truques
@@ -28,8 +28,8 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Óleo Essencial de Carpino
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Elemental de Lava (Ato 1), Armadura Animada (Ato 1)
-- **Mudanças no corpo**: Espiritualidade +5, Distância de salto ×1.5, Vantagem em testes de Prestidigitação, Proficiência em Prestidigitação, Vantagem em testes de Apresentação
-- **Habilidades obtidas**: Artimanha, Artimanha: Trocar de Lugar, Artimanha: Ofuscar
+- **Mudanças no corpo**: Espiritualidade +5, Vantagem em testes de Prestidigitação, Proficiência em Prestidigitação, Vantagem em testes de Apresentação
+- **Habilidades obtidas**: Artimanha, Artimanha: Trocar de Lugar
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Bracelete do Viajante, Moeda de Faces Iguais, Luvas Faiscantes
 
 ## Sequência 7 — Astrólogo
@@ -39,8 +39,8 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Essência do Astrólogo
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Guerreiro Veterano Ma'athal (Ato 2), Saqueador Veterano Nimba'as (Ato 2)
-- **Mudanças no corpo**: Espiritualidade +6, Testes de Arcanismo +4, Iniciativa +1, Proficiência em Intuição
-- **Habilidades obtidas**: Horóscopo, Perturbação, Proteção das Estrelas
+- **Mudanças no corpo**: Espiritualidade +6, Inteligência +1, Testes de Arcanismo +4, Iniciativa +1, Proficiência em Intuição
+- **Habilidades obtidas**: Horóscopo, Perturbação
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Carta Estelar Dobrada, Capa Estrelada, Anel de Fragmento de Meteorito
 
 ## Sequência 6 — Escriba
@@ -50,8 +50,8 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Essência do Escriba
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Farlin (Ato 3), Punho Starrlet (Ato 3)
-- **Mudanças no corpo**: Espiritualidade +6, Vantagem em testes de História, Velocidade de movimento +1.5 m, Proficiência em História, Testes de Investigação +2
-- **Habilidades obtidas**: Registro, Observação, Égide de Glifos, Glifo de Selamento
+- **Mudanças no corpo**: Espiritualidade +6, Inteligência +1, Vantagem em testes de História, Velocidade de movimento +1.5 m, Proficiência em História, Testes de Investigação +2
+- **Habilidades obtidas**: Registro
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Pena do Escriba, Monóculo de Observação, Casaco Gravado com Glifos
 
 ## Sequência 5 — Viajante
@@ -61,7 +61,7 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Essência do Viajante
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Pikk (Ato 3), Harpista Geraldus (Ato 3)
-- **Mudanças no corpo**: Espiritualidade +6, Velocidade de movimento +3 m, Metade do dano de queda, Capacidade de carga ×1.25, Proficiência em Sobrevivência, Vantagem em testes de Percepção, Fraqueza: Desvantagem em salvaguardas de Constituição
+- **Mudanças no corpo**: Espiritualidade +6, Ação bônus +1, Velocidade de movimento +3 m, Metade do dano de queda, Capacidade de carga ×1.25, Proficiência em Sobrevivência, Vantagem em testes de Percepção, Fraqueza: Desvantagem em salvaguardas de Constituição
 - **Habilidades obtidas**: Evasão Espacial, Viajar, Lampejo, Mão Invisível
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Bússola sem Agulha, Botas dos Perdidos, Luva Vazia sem Par
 
@@ -72,8 +72,8 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Essência do Feiticeiro dos Segredos
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Gish Veterano Ghush'ins (Ato 3), Punho de Bane Frode (Ato 3)
-- **Mudanças no corpo**: Espiritualidade +6, CD para resistir magia +1, Distância de salto ×1.5, Proficiência em Natureza, Testes de Arcanismo +2
-- **Habilidades obtidas**: Barreira da Porta Ilusória, Selo Espacial, Corte Espacial, Ocultação Espacial
+- **Mudanças no corpo**: Espiritualidade +6, Ações +1, CD para resistir magia +1, Proficiência em Natureza, Testes de Arcanismo +2
+- **Habilidades obtidas**: Selo Espacial, Fenda no Espaço, Ocultação Espacial
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Caixa de Espaço Dobrado, Espada Rasga-Espaço, Casaco de Bolsos sem Fundo
 
 ## Sequência 3 — Errante
@@ -83,6 +83,6 @@ Grupo: Vidente · Aprendiz · Ladrão
 - **Ingrediente auxiliar**: Pus da Pele Errante
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Arno Isca-de-Peixe (Ato 3), Manopla Negra Borri Paver (Ato 3)
-- **Mudanças no corpo**: Espiritualidade +7, Velocidade de movimento +3 m, Imune a Restrição, Fraqueza: Classe de Armadura -1
-- **Habilidades obtidas**: Errância Astral, Portal Estelar, Caminho do Errante
+- **Mudanças no corpo**: Espiritualidade +7, Velocidade de movimento +3 m, Imune a Restrição, Todas as fraquezas das Sequências deste caminho desaparecem
+- **Habilidades obtidas**: Errância Astral, Portal Estelar
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Chave do Portão Estelar, Capa de Poeira Estelar, Anel Orbitante

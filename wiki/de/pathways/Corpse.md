@@ -18,7 +18,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Phasenspinne (Akt 1), Phasenspinne (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Resistenz gegen Nekrotischen Schaden, Vorteil bei Würfen auf Heilkunde, Geübt: Heilkunde, Vorteil bei Würfen auf Religion, Schwäche: Nachteil bei Würfen auf Überzeugen
-- **Erhaltene Fähigkeiten**: Leichenaura, Leichen und Seelen, Sense des Todes, Leichenbergung, Leichenkörper, Grabeskälte
+- **Erhaltene Fähigkeiten**: Leichenaura, Leichen und Seelen, Grabeskälte, Leichenbergung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Handschuhe mit Leichengeruch, Grabeskalte Münze, Knochennadel
 
 ## Sequenz 8 — Totengräber
@@ -29,7 +29,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Phasenspinnen-Matriarchin (Akt 1), Gnoll-Jäger (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Resistent gegen Kälteschaden., Tragekapazität ×1.25, Geübt: Religion, Vorteil bei Würfen auf Motiv erkennen
-- **Erhaltene Fähigkeiten**: Auge des Todes, Geisterzwiesprache, Bestattung, Geisterhilfe
+- **Erhaltene Fähigkeiten**: Auge des Todes, Bestattung, Sense des Todes, Geisterzwiesprache
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Erdiger Sargnagel, Verwittertes Grabsteinstück, Glöckchen des Trauergasts
 
 ## Sequenz 7 — Geistermedium
@@ -40,7 +40,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Abtrünniger Zerstörer (Akt 2), Fleisch (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Würfe auf Religion +4, Dunkelsicht 12 m, Geübt: Motiv erkennen
-- **Erhaltene Fähigkeiten**: Seelenpfeil, Fluch des Rachegeists, Rachegeist rufen, Geisterinformant
+- **Erhaltene Fähigkeiten**: Geisterinformant, Rachegeist anheften, Fluch des Rachegeists, Rachegeist rufen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Zwielichtmaske, Séance-Schleier, Rachegeistpuppe
 
 ## Sequenz 6 — Geisterführer
@@ -50,7 +50,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Nebenzutat**: Verwesungsflüssigkeit der Toten
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Kämmerer von Cazadors Palast (Akt 3), Balthazar (Nekromant) (Akt 2), Todeshaupt Bhaals Unna (Akt 3), Faust 'Scharfauge' Mibbs (Akt 3), Faust Ernestus (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Vorteil bei Rettungswürfen auf Weisheit, Geübt: Arkane Kunde, Vorteil bei Würfen auf Einschüchtern
+- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Weisheit +1, Vorteil bei Rettungswürfen auf Weisheit, Geübt: Arkane Kunde, Vorteil bei Würfen auf Einschüchtern
 - **Erhaltene Fähigkeiten**: Tote erheben, Leiche beschwören, Worte der Toten
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Seelengeleitlaterne, Zunge der Toten, Gleve des Totenhirten
 
@@ -61,8 +61,8 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Nebenzutat**: Verrottetes Fleisch eines Unterwelt-Wanderers
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Mystiker Carrion (Nekromant) (Akt 3), Ketheric Thorm (Auserwählter Myrkuls) (Akt 2), Avery Sonshal (Akt 3), Harfner Blaird (Akt 3), Faust Aguta (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +5, Immun gegen Verängstigt, Zauberrettungs-SG +1, Geübt: Wahrnehmung, Vorteil bei Würfen auf Wahrnehmung
-- **Erhaltene Fähigkeiten**: Tor der Unterwelt, Unterwelt öffnen, Verbannung in die Unterwelt, Ranken der Unterwelt, Rückruf der Toten
+- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +5, Bonusaktion +1, Immun gegen Verängstigt, Zauberrettungs-SG +1, Geübt: Wahrnehmung, Vorteil bei Würfen auf Wahrnehmung
+- **Erhaltene Fähigkeiten**: Tor der Unterwelt, Unterwelt öffnen, Ranken der Unterwelt, Rückruf der Toten, Untotenheer
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schlüssel zum Tor der Unterwelt, Unterwelt-Rankenarmband, Türriegel-Plattenrüstung
 
 ## Sequenz 4 — Unsterblicher
@@ -72,8 +72,8 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Nebenzutat**: Körperflüssigkeit der verwesenden Federschlange
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Apostel Myrkuls (Akt 2), Zombie (Akt 3), Faust-Heiler Syllving (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +5, Resistent gegen Giftschaden., Immun gegen Vergiftet, Geübt: Geschichte, Würfe auf Einschüchtern +2
-- **Erhaltene Fähigkeiten**: Unsterblicher, Geistgestalt, Berührung des Sensenmanns, Reise in die Geisterwelt
+- **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +5, Aktionen +1, Resistent gegen Giftschaden., Immun gegen Vergiftet, Geübt: Geschichte, Würfe auf Einschüchtern +2
+- **Erhaltene Fähigkeiten**: Unsterblicher, Berührung des Sensenmanns, Geistgestalt, Reise in die Geisterwelt
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Stillstehendes Herz, Ring des Sensenmanns, Geistkörper-Leichentuch
 
 ## Sequenz 3 — Fährmann
@@ -83,6 +83,6 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Nebenzutat**: Essenz eines Fährmanns
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Reklan (Akt 3), Das Wachende (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +9, Spiritualität +6, Zauberrettungs-SG +1
+- **Körperliche Veränderungen**: Trefferpunktemaximum +9, Spiritualität +6, Zauberrettungs-SG +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Blick des Todes, Zwielichtsturm, Fahrt durch die Unterwelt
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Ruder des Totenflusses, Zwielicht-Bootslaterne, Auge, das den Tod sah

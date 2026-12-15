@@ -18,7 +18,7 @@ Groupe: Chasseur · Assassin
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Méphite de boue ancien (Acte 1), Demir (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +5, Avantage aux tests de Discrétion, Vitesse de déplacement +1.5 m, Dégâts de chute réduits de moitié, Maîtrise de la discrétion, Avantage aux tests de Acrobaties, Faiblesse : Désavantage aux jets de sauvegarde de Constitution
-- **Capacités obtenues**: Charme fatal, Transformation corporelle, Frappe létale, Fusion avec les ombres
+- **Capacités obtenues**: Transformation corporelle, Frappe létale
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Écharpe d'ombre, Dague-aiguille, Semelles silencieuses
 
 ## Séquence 8 — Instigateur
@@ -28,8 +28,8 @@ Groupe: Chasseur · Assassin
 - **Ingrédient secondaire**: Syrinx d'indicateur à gorge démoniaque
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Tatie Ethel (Acte 1), Masque de terreur (Acte 1)
-- **Changements corporels**: Maximum de points de vie +2, Spiritualité +4, Avantage aux tests de Persuasion, Avantage aux tests de Supercherie, Maîtrise de la persuasion, Tests de Supercherie +2
-- **Capacités obtenues**: Instigation, Mensonge, Charme envoûtant
+- **Changements corporels**: Maximum de points de vie +2, Spiritualité +4, Dextérité +1, Avantage aux tests de Persuasion, Avantage aux tests de Supercherie, Maîtrise de la persuasion, Tests de Supercherie +2
+- **Capacités obtenues**: Charme fatal, Instigation
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Fouet lent, Médaillon miellé, Anneau du faux serment
 
 ## Séquence 7 — Sorcière
@@ -39,7 +39,7 @@ Groupe: Chasseur · Assassin
 - **Ingrédient secondaire**: Jus de datura doré
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Tatie Ethel (Guenaude) (Acte 1), Tertre errant maudit par l'ombre (Acte 2), Vengeur justicier (Acte 2)
-- **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Résistance aux dégâts de froid, Distance de saut ×1.5, Maîtrise des Arcanes, Tests de Persuasion +2
+- **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Action bonus +1, Résistance aux dégâts de froid, Distance de saut ×1.5, Maîtrise des Arcanes, Tests de Persuasion +2
 - **Capacités obtenues**: Substitut de miroir, Flamme noire, Invisibilité de la Sorcière, Poupée vaudou, Murmure de la tentation, Souffle de givre
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Bougie à flamme noire, Gants du fabricant de poupées, Voile de givre
 
@@ -51,7 +51,7 @@ Groupe: Chasseur · Assassin
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Fidélien Hyrald (Acte 3), Luke l'Étrangleur (Acte 3)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Charisme +1, Maîtrise des représentations, Tests de Persuasion +2
-- **Capacités obtenues**: Attrait des réjouissances, Baiser du plaisir, Tisser une toile, Cocon, Fils invisibles
+- **Capacités obtenues**: Baiser du plaisir, Attrait des réjouissances, Tisser une toile, Cocon, Fils invisibles
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Éventail des réjouissances, Gants de velours d'araignée, Robe de soie de cocon
 
 ## Séquence 5 — Démone de l'Affliction
@@ -61,7 +61,7 @@ Groupe: Chasseur · Assassin
 - **Ingrédient secondaire**: Sang de chauve-souris à face de fleur
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Meztli (bhaaliste) (Acte 3), Invocateur de Bhaal Horriss (Acte 3), Invocateur de Bhaal Ellice (Acte 3), Poing Nephel (Acte 3)
-- **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Résistance aux dégâts de poison, DD des sorts +1, Maîtrise : Intimidation, Avantage aux tests de Intimidation
+- **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Résistance aux dégâts de poison, Degré de difficulté des sorts +1, Maîtrise : Intimidation, Avantage aux tests de Intimidation
 - **Capacités obtenues**: Malédiction d'agonie, Peste, Monde du miroir
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Corset d'épines, Anneau de peste, Miroir de coiffeuse fêlé
 
@@ -72,8 +72,8 @@ Groupe: Chasseur · Assassin
 - **Ingrédient secondaire**: Bile de serpent-mère de la peste
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Zombie (Acte 3), Ce qui veille (Acte 3)
-- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Immunisé : Charmé, Initiative +2, Maîtrise de la perspicacité, Tests de Supercherie +2
-- **Capacités obtenues**: Propager le désespoir, Brume pestilentielle, Murmures du désespoir
+- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Actions +1, Immunisé : Charmé, Initiative +2, Maîtrise de la perspicacité, Tests de Supercherie +2
+- **Capacités obtenues**: Propager le désespoir, Enduire de germes
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Voile noir du désespoir, Encensoir de brume pestilentielle, Dague-larme
 
 ## Séquence 3 — Démone de l'Éternelle Jeunesse
@@ -83,6 +83,6 @@ Groupe: Chasseur · Assassin
 - **Ingrédient secondaire**: Fragments des neuf dieux miroirs
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Zombie (Acte 3), Tueur lointain de Bhaal Ghislev (Acte 3)
-- **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, DD des sorts +1
+- **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Pétrification, Semi-immortalité, Charme de la Sorcière
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Miroir sans âge, Diadème du regard pétrifiant, Anneau de rose de glace

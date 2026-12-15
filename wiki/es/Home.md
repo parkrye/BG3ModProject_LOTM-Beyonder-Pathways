@@ -10,7 +10,7 @@ _**Aviso de spoilers**: incluye nombres de secuencias e ingredientes de la novel
 
 Wiki de referencia del mod que lleva 22 caminos Beyonder de *Lord of the Mysteries* a Baldur's Gate 3. Consúltala cuando la necesites.
 
-- [Reglas](Rules.md): pociones, digestión, pérdida de control, locura
+- [Reglas](Rules.md): pociones, digestión, locura
 - [Caminos y Secuencias](Pathways.md): Secuencias 9 → 3 de cada camino: ingredientes, habilidades, cambios corporales
 - [Ingredientes y tiendas](Ingredients.md): tiendas, ingredientes especiales regionales, cómo conseguir fórmulas
 - [Enemigos Beyonder](Beyonder-Enemies.md): jefes, Beyonders garantizados, caminos por facción

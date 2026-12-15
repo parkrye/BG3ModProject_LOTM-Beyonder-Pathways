@@ -18,7 +18,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Za'krug (Líder do Ataque Goblin) (Ato 1), Rastreador Slice (Ato 1), Goblin Olho-Certeiro (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +4, Vantagem em testes de Preparo Físico, Capacidade de carga ×1.5, Proficiência em Preparo Físico, Testes de Preparo Físico +2, Fraqueza: Desvantagem em testes de Arcanismo, Desvantagem em salvaguardas de Inteligência
-- **Habilidades obtidas**: Proficiência em Combate, Recuperar o Fôlego, Postura de Combate, Finta
+- **Habilidades obtidas**: Proficiência em Combate, Recuperar o Fôlego
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Faixas Encharcadas de Sangue, Pedra de Amolar Gasta, Elmo do Veterano
 
 ## Sequência 8 — Pugilista
@@ -29,7 +29,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Corsário Greymon (Duergar) (Ato 1), Morghal (Ato 1), Minotauro (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +8, Espiritualidade +3, Força +1, Distância de salto ×1.25, Proficiência em Acrobacia, Testes de Preparo Físico +2
-- **Habilidades obtidas**: Rajada de Golpes, Agarrar e Arremessar, Derrubada
+- **Habilidades obtidas**: Agarrar e Arremessar, Rajada de Golpes
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Prova de Glória, Soqueiras de Ferro, Faixa do Campeão da Arena
 
 ## Sequência 7 — Mestre de Armas
@@ -39,8 +39,8 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Ingrediente auxiliar**: Essência do Mestre de Armas
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Duelista Reconstituído (Ato 2), Arcanista Reconstituído (Ato 2)
-- **Mudanças no corpo**: Pontos de vida máximos +9, Espiritualidade +4, Classe de Armadura +1, Proficiência em Prestidigitação, Vantagem em testes de Intimidação
-- **Habilidades obtidas**: Libertação da Arma, Varredura, Fluxo da Batalha
+- **Mudanças no corpo**: Pontos de vida máximos +9, Espiritualidade +4, Ação bônus +1, Classe de Armadura +1, Proficiência em Prestidigitação, Vantagem em testes de Intimidação
+- **Habilidades obtidas**: Varredura, Libertação da Arma, Fluxo da Batalha
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Bainha das Cem Lâminas, Espada Larga Varredora, Capa do Duelista
 
 ## Sequência 6 — Cavaleiro da Aurora
@@ -51,7 +51,7 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Sentinela Fredrichk (Ato 3), Punho Brottor (Ato 3)
 - **Mudanças no corpo**: Pontos de vida máximos +10, Espiritualidade +4, Resistente a dano radiante, Constituição +1, Proficiência em Religião, Vantagem em testes de Persuasão
-- **Habilidades obtidas**: Lâmina da Aurora, Tempestade de Luz, Aurora, Armadura da Aurora
+- **Habilidades obtidas**: Tempestade de Luz, Aurora, Armadura da Aurora
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Armadura de Escamas da Aurora, Punho Imbuído da Aurora, Elmo do Nascer do Sol
 
 ## Sequência 5 — Guardião
@@ -61,8 +61,8 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Ingrediente auxiliar**: Essência do Guardião
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Gujj (Ato 3), Vigia do Fogo Infernal (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +4, Classe de Armadura +1, Categoria de peso +1 (difícil de empurrar), Proficiência em Intuição, Vantagem em testes de Percepção
-- **Habilidades obtidas**: Indomável, Juramento de Proteção, Postura de Guarda, Proteger
+- **Mudanças no corpo**: Pontos de vida máximos +12, Espiritualidade +4, Ações +1, Classe de Armadura +1, Categoria de peso +1 (difícil de empurrar), Proficiência em Intuição, Vantagem em testes de Percepção
+- **Habilidades obtidas**: Indomável, Juramento de Proteção, Postura de Guarda
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Umbo do Escudo do Guardião, Anel dos Juramentos, Botas dos Inabaláveis
 
 ## Sequência 4 — Caçador de Demônios
@@ -83,6 +83,6 @@ Grupo: Insone · Coletor de Cadáveres · Combatente
 - **Ingrediente auxiliar**: Âmbar com um Inseto Antigo Aprisionado
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Zumbi (Ato 3), Manopla Negra Ignur (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +18, Espiritualidade +5, Classe de Armadura +1, Capacidade de carga ×1.5
+- **Mudanças no corpo**: Pontos de vida máximos +18, Espiritualidade +5, Classe de Armadura +1, Capacidade de carga ×1.5, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Lâmina Prateada, Forma de Mercúrio, Ocultação Luminosa
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Espada Longa de Mercúrio, Coração de Mercúrio, Couraça de Escamas Prateadas

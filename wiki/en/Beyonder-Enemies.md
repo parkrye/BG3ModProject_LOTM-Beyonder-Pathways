@@ -56,42 +56,22 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 | Seer | 9 | Olly | Blighted Village area | 4 | Hostile on any route |
 | Seer | 8 | Ancient Mud Mephit | Riverside Teahouse | 3 | Hostile on any route |
 | Seer | 8 | Wood Woad | Riverside Teahouse | 4 | Hostile on any route |
-| Prisoner | 9 | Morgya | Underdark | 4 | Hostile on any route |
-| Prisoner | 9 | Elder Brithvar | Underdark | 5 | Hostile on any route |
-| Prisoner | 8 | Gnoll Hunter | Blighted Village area | 4 | Hostile on any route |
-| Prisoner | 8 | Gnoll Fang of Yeenoghu | Blighted Village area | 4 | Hostile on any route |
-| Monster | 9 | Goblin Devout | Forest & roads | 2 | Hostile on any route |
-| Monster | 9 | Brawler Brek | Forest & roads | 1 | Hostile on any route |
-| Monster | 8 | Minotaur | Underdark | 4 | Hostile on any route |
-| Monster | 8 | Minotaur | Underdark | 4 | Hostile on any route |
-| Lawyer | 9 | Lur Jox | Underdark | 1 | Hostile on any route |
-| Lawyer | 9 | Stone Guard Kur | Underdark | 5 | Hostile on any route |
-| Lawyer | 8 | Sergeant Thrinn | Underdark | 5 | Hostile on any route |
-| Lawyer | 8 | Novice Grumm | Underdark | 5 | Hostile on any route |
-| Planter | 9 | Goblin Brawler | Forest & roads | 1 | Hostile on any route |
-| Planter | 9 | Goblin Tracker | Forest & roads | 1 | Hostile on any route |
-| Planter | 8 | Wren | Emerald Grove | 5 | Hostile on any route |
-| Planter | 8 | Mask of Regret | Riverside Teahouse | 4 | Hostile on any route |
-| Savant | 9 | Lur Otan | Underdark | 1 | Hostile on any route |
-| Savant | 9 | Lur Fu | Underdark | 1 | Hostile on any route |
-| Savant | 8 | Danna | Underdark | 5 | Hostile on any route |
-| Savant | 8 | Alchemist Argram | Underdark | 5 | Hostile on any route |
-| Assassin | 9 | Ancient Mud Mephit | Riverside Teahouse | 3 | Hostile on any route |
-| Assassin | 9 | Demir | Riverside Teahouse | 1 | Hostile on any route |
-| Assassin | 8 | Mask of Terror | Riverside Teahouse | 4 | Hostile on any route |
-| Assassin | 8 | Auntie Ethel | Riverside Teahouse | 3 | Hostile on any route |
-| Corpse Collector | 9 | Phase Spider | Forest & roads | 3 | Hostile on any route |
-| Corpse Collector | 9 | Phase Spider | Forest & roads | 3 | Hostile on any route |
-| Corpse Collector | 8 | Gnoll Hunter | Blighted Village area | 4 | Hostile on any route |
-| Corpse Collector | 8 | Phase Spider Matriarch | Forest & roads | 5 | Hostile on any route |
-| Spectator | 9 | Salazon | Blighted Village area | 4 | Hostile on any route |
-| Spectator | 9 | Haseid | Chapel Entrance (ruined chapel) | 2 | Hostile on any route |
-| Spectator | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
-| Spectator | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
+| Marauder | 9 | Garias | Blighted Village area | 4 | Hostile on any route |
+| Marauder | 9 | Barton | Chapel Entrance (ruined chapel) | 2 | Hostile on any route |
+| Marauder | 8 | Buthir | Forest & roads | 4 | Hostile on any route |
+| Marauder | 8 | Fezzerk | Forest & roads | 3 | Hostile on any route |
 | Apprentice | 9 | Vol | Blighted Village area | 4 | Hostile on any route |
 | Apprentice | 9 | Jarg | Blighted Village area | 4 | Hostile on any route |
 | Apprentice | 8 | Lava Elemental | Underdark | 6 | Hostile on any route |
 | Apprentice | 8 | Animated Armour | Underdark | 4 | Hostile on any route |
+| Spectator | 9 | Salazon | Blighted Village area | 4 | Hostile on any route |
+| Spectator | 9 | Haseid | Chapel Entrance (ruined chapel) | 2 | Hostile on any route |
+| Spectator | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
+| Spectator | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
+| Secrets Suppliant | 9 | Goblin Devout | Forest & roads | 2 | Hostile on any route |
+| Secrets Suppliant | 9 | Goblin Warrior | Forest & roads | 2 | Hostile on any route |
+| Secrets Suppliant | 8 | Ancient Mud Mephit | Riverside Teahouse | 3 | Hostile on any route |
+| Secrets Suppliant | 8 | Mask of Vengeance | Riverside Teahouse | 4 | Hostile on any route |
 | Bard | 9 | Goblin Booyahg | Forest & roads | 2 | Hostile on any route |
 | Bard | 9 | Magma Mephit | Companion | 3 | Hostile on any route |
 | Bard | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
@@ -100,42 +80,62 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 | Sailor | 9 | Magma Mephit | Underdark | 3 | Hostile on any route |
 | Sailor | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
 | Sailor | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
-| Warrior | 9 | Goblin Sharp-Eye | Forest & roads | 2 | Hostile on any route |
-| Warrior | 9 | Tracker Slice | Forest & roads | 1 | Hostile on any route |
-| Warrior | 8 | Morghal | Underdark | 5 | Hostile on any route |
-| Warrior | 8 | Minotaur | Underdark | 4 | Hostile on any route |
-| Hunter | 9 | Goblin Tracker | Forest & roads | 1 | Hostile on any route |
-| Hunter | 9 | Goblin Tracker | Forest & roads | 1 | Hostile on any route |
-| Hunter | 8 | Gnoll Hunter | Blighted Village area | 4 | Hostile on any route |
-| Hunter | 8 | Gnoll Flesh Gnawer | Blighted Village area | 4 | Hostile on any route |
+| Reader | 9 | Goblin Tracker | Forest & roads | 1 | Hostile on any route |
+| Reader | 9 | Goblin Tracker | Forest & roads | 1 | Hostile on any route |
+| Reader | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
+| Reader | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
+| Monster | 9 | Goblin Devout | Forest & roads | 2 | Hostile on any route |
+| Monster | 9 | Brawler Brek | Forest & roads | 1 | Hostile on any route |
+| Monster | 8 | Minotaur | Underdark | 4 | Hostile on any route |
+| Monster | 8 | Minotaur | Underdark | 4 | Hostile on any route |
+| Corpse Collector | 9 | Phase Spider | Forest & roads | 3 | Hostile on any route |
+| Corpse Collector | 9 | Phase Spider | Forest & roads | 3 | Hostile on any route |
+| Corpse Collector | 8 | Gnoll Hunter | Blighted Village area | 4 | Hostile on any route |
+| Corpse Collector | 8 | Phase Spider Matriarch | Forest & roads | 5 | Hostile on any route |
 | Sleepless | 9 | Olodan | Emerald Grove | 5 | Hostile on any route |
 | Sleepless | 9 | Pinta | Emerald Grove | 5 | Hostile on any route |
 | Sleepless | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
 | Sleepless | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
-| Reader | 9 | Goblin Tracker | Forest & roads | 1 | Hostile on any route |
-| Reader | 9 | Goblin Tracker | Forest & roads | 1 | Hostile on any route |
-| Reader | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
-| Reader | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
-| Mystery Pryer | 9 | Goblin Booyahg | Forest & roads | 2 | Hostile on any route |
-| Mystery Pryer | 9 | Magma Mephit | Underdark | 3 | Hostile on any route |
-| Mystery Pryer | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
-| Mystery Pryer | 8 | Animated Armour | Underdark | 4 | Hostile on any route |
-| Marauder | 9 | Garias | Blighted Village area | 4 | Hostile on any route |
-| Marauder | 9 | Barton | Chapel Entrance (ruined chapel) | 2 | Hostile on any route |
-| Marauder | 8 | Buthir | Forest & roads | 4 | Hostile on any route |
-| Marauder | 8 | Fezzerk | Forest & roads | 3 | Hostile on any route |
-| Secrets Suppliant | 9 | Goblin Devout | Forest & roads | 2 | Hostile on any route |
-| Secrets Suppliant | 9 | Goblin Warrior | Forest & roads | 2 | Hostile on any route |
-| Secrets Suppliant | 8 | Ancient Mud Mephit | Riverside Teahouse | 3 | Hostile on any route |
-| Secrets Suppliant | 8 | Mask of Vengeance | Riverside Teahouse | 4 | Hostile on any route |
+| Warrior | 9 | Goblin Sharp-Eye | Forest & roads | 2 | Hostile on any route |
+| Warrior | 9 | Tracker Slice | Forest & roads | 1 | Hostile on any route |
+| Warrior | 8 | Morghal | Underdark | 5 | Hostile on any route |
+| Warrior | 8 | Minotaur | Underdark | 4 | Hostile on any route |
 | Apothecary | 9 | Ancient Mud Mephit | Riverside Teahouse | 3 | Hostile on any route |
 | Apothecary | 9 | Johl | Riverside Teahouse | 1 | Hostile on any route |
 | Apothecary | 8 | Wood Woad | Riverside Teahouse | 4 | Hostile on any route |
 | Apothecary | 8 | Mask of Servitude | Riverside Teahouse | 4 | Hostile on any route |
+| Planter | 9 | Goblin Brawler | Forest & roads | 1 | Hostile on any route |
+| Planter | 9 | Goblin Tracker | Forest & roads | 1 | Hostile on any route |
+| Planter | 8 | Wren | Emerald Grove | 5 | Hostile on any route |
+| Planter | 8 | Mask of Regret | Riverside Teahouse | 4 | Hostile on any route |
 | Arbiter | 9 | Goblin Sharp-Eye | Forest & roads | 2 | Hostile on any route |
 | Arbiter | 9 | Bellar | Blighted Village area | 4 | Hostile on any route |
 | Arbiter | 8 | Animated Armour | Underdark | 4 | Hostile on any route |
 | Arbiter | 8 | Animated Armour | Underdark | 4 | Hostile on any route |
+| Lawyer | 9 | Lur Jox | Underdark | 1 | Hostile on any route |
+| Lawyer | 9 | Stone Guard Kur | Underdark | 5 | Hostile on any route |
+| Lawyer | 8 | Sergeant Thrinn | Underdark | 5 | Hostile on any route |
+| Lawyer | 8 | Novice Grumm | Underdark | 5 | Hostile on any route |
+| Savant | 9 | Lur Otan | Underdark | 1 | Hostile on any route |
+| Savant | 9 | Lur Fu | Underdark | 1 | Hostile on any route |
+| Savant | 8 | Danna | Underdark | 5 | Hostile on any route |
+| Savant | 8 | Alchemist Argram | Underdark | 5 | Hostile on any route |
+| Mystery Pryer | 9 | Goblin Booyahg | Forest & roads | 2 | Hostile on any route |
+| Mystery Pryer | 9 | Magma Mephit | Underdark | 3 | Hostile on any route |
+| Mystery Pryer | 8 | Magma Mephit | Underdark | 3 | Hostile on any route |
+| Mystery Pryer | 8 | Animated Armour | Underdark | 4 | Hostile on any route |
+| Hunter | 9 | Goblin Tracker | Forest & roads | 1 | Hostile on any route |
+| Hunter | 9 | Goblin Tracker | Forest & roads | 1 | Hostile on any route |
+| Hunter | 8 | Gnoll Hunter | Blighted Village area | 4 | Hostile on any route |
+| Hunter | 8 | Gnoll Flesh Gnawer | Blighted Village area | 4 | Hostile on any route |
+| Assassin | 9 | Ancient Mud Mephit | Riverside Teahouse | 3 | Hostile on any route |
+| Assassin | 9 | Demir | Riverside Teahouse | 1 | Hostile on any route |
+| Assassin | 8 | Mask of Terror | Riverside Teahouse | 4 | Hostile on any route |
+| Assassin | 8 | Auntie Ethel | Riverside Teahouse | 3 | Hostile on any route |
+| Prisoner | 9 | Morgya | Underdark | 4 | Hostile on any route |
+| Prisoner | 9 | Elder Brithvar | Underdark | 5 | Hostile on any route |
+| Prisoner | 8 | Gnoll Hunter | Blighted Village area | 4 | Hostile on any route |
+| Prisoner | 8 | Gnoll Fang of Yeenoghu | Blighted Village area | 4 | Hostile on any route |
 | Criminal | 9 | Karad | Blighted Village area | 4 | Hostile on any route |
 | Criminal | 9 | Torgga | Chapel Entrance (ruined chapel) | 2 | Hostile on any route |
 | Criminal | 8 | Scrawny Bugbear | Forest & roads | 3 | Hostile on any route |
@@ -147,46 +147,46 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 |---|---|---|---|---|---|
 | Seer | 7 | Reconstituted Marksman | Gauntlet of Shar | 7 | Hostile on any route |
 | Seer | 7 | Greater Zombie | The Colony (under Moonrise) | 7 | Hostile on any route |
-| Prisoner | 7 | Reconstituted Duellist | Gauntlet of Shar | 7 | Hostile on any route |
-| Prisoner | 7 | Reconstituted Marksman | Gauntlet of Shar | 7 | Hostile on any route |
-| Monster | 7 | Doggy | Shadow-Cursed Lands | 6 | Hostile on any route |
-| Monster | 7 | Daddy | Shadow-Cursed Lands | 7 | Hostile on any route |
-| Lawyer | 7 | Wraith | Reithwin Town | 7 | Hostile on any route |
-| Lawyer | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
-| Planter | 7 | Shadow-Cursed Half-Orc | Reithwin Town | 6 | Hostile on any route |
-| Planter | 7 | Justiciar Soulhunter | Gauntlet of Shar | 7 | Hostile on any route |
-| Savant | 7 | Apostate Destroyer | Gauntlet of Shar | 7 | Hostile on any route |
-| Savant | 7 | Reconstituted Marksman | Gauntlet of Shar | 7 | Hostile on any route |
-| Assassin | 7 | Shadow-Cursed Shambling Mound | Shadow-Cursed Lands | 9 | Hostile on any route |
-| Assassin | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
-| Corpse Collector | 7 | Apostate Destroyer | Gauntlet of Shar | 7 | Hostile on any route |
-| Corpse Collector | 7 | Flesh | Gauntlet of Shar | 7 | Hostile on any route |
-| Spectator | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
-| Spectator | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
+| Marauder | 7 | Shadow-Cursed Dwarf | Reithwin Town | 6 | Hostile on any route |
+| Marauder | 7 | Shadow-Cursed Human | Reithwin Town | 6 | Hostile on any route |
 | Apprentice | 7 | Veteran Raider Nimba'as | Reithwin Town | 9 | Hostile on any route |
 | Apprentice | 7 | Veteran Warrior Ma'athal | Reithwin Town | 9 | Hostile on any route |
+| Spectator | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
+| Spectator | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
+| Secrets Suppliant | 7 | Justiciar Soulhunter | Gauntlet of Shar | 7 | Hostile on any route |
+| Secrets Suppliant | 7 | Cursed Kuo-Toa Chief | Shadow-Cursed Lands | 7 | Hostile on any route |
 | Bard | 7 | Reconstituted Duellist | Gauntlet of Shar | 7 | Hostile on any route |
 | Bard | 7 | Reconstituted Marksman | The Colony (under Moonrise) | 7 | Hostile on any route |
 | Sailor | 7 | Reconstituted Duellist | The Colony (under Moonrise) | 7 | Hostile on any route |
 | Sailor | 7 | Greater Zombie | The Colony (under Moonrise) | 7 | Hostile on any route |
-| Warrior | 7 | Reconstituted Duellist | The Colony (under Moonrise) | 7 | Hostile on any route |
-| Warrior | 7 | Reconstituted Arcanist | The Colony (under Moonrise) | 7 | Hostile on any route |
-| Hunter | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
-| Hunter | 7 | Ch'r'ai Tska'an | Reithwin Town | 9 | Hostile on any route |
+| Reader | 7 | Mind Flayer | The Colony (under Moonrise) | 8 | Hostile on any route |
+| Reader | 7 | Mind Flayer | The Colony (under Moonrise) | 8 | Hostile on any route |
+| Monster | 7 | Doggy | Shadow-Cursed Lands | 6 | Hostile on any route |
+| Monster | 7 | Daddy | Shadow-Cursed Lands | 7 | Hostile on any route |
+| Corpse Collector | 7 | Apostate Destroyer | Gauntlet of Shar | 7 | Hostile on any route |
+| Corpse Collector | 7 | Flesh | Gauntlet of Shar | 7 | Hostile on any route |
 | Sleepless | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
 | Sleepless | 7 | Justiciar Soulhunter | Gauntlet of Shar | 7 | Hostile on any route |
-| Reader | 7 | Mind Flayer | The Colony (under Moonrise) | 8 | Hostile on any route |
-| Reader | 7 | Mind Flayer | The Colony (under Moonrise) | 8 | Hostile on any route |
-| Mystery Pryer | 7 | Mind Flayer | The Colony (under Moonrise) | 8 | Hostile on any route |
-| Mystery Pryer | 7 | Mind Flayer | The Colony (under Moonrise) | 8 | Hostile on any route |
-| Marauder | 7 | Shadow-Cursed Dwarf | Reithwin Town | 6 | Hostile on any route |
-| Marauder | 7 | Shadow-Cursed Human | Reithwin Town | 6 | Hostile on any route |
-| Secrets Suppliant | 7 | Justiciar Soulhunter | Gauntlet of Shar | 7 | Hostile on any route |
-| Secrets Suppliant | 7 | Cursed Kuo-Toa Chief | Shadow-Cursed Lands | 7 | Hostile on any route |
+| Warrior | 7 | Reconstituted Duellist | The Colony (under Moonrise) | 7 | Hostile on any route |
+| Warrior | 7 | Reconstituted Arcanist | The Colony (under Moonrise) | 7 | Hostile on any route |
 | Apothecary | 7 | Apostate Destroyer | Gauntlet of Shar | 7 | Hostile on any route |
 | Apothecary | 7 | Greater Zombie | The Colony (under Moonrise) | 7 | Hostile on any route |
+| Planter | 7 | Shadow-Cursed Half-Orc | Reithwin Town | 6 | Hostile on any route |
+| Planter | 7 | Justiciar Soulhunter | Gauntlet of Shar | 7 | Hostile on any route |
 | Arbiter | 7 | Veteran Raider Zunii | Reithwin Town | 9 | Hostile on any route |
 | Arbiter | 7 | Veteran Warrior Bradi'ith | Reithwin Town | 9 | Hostile on any route |
+| Lawyer | 7 | Wraith | Reithwin Town | 7 | Hostile on any route |
+| Lawyer | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
+| Savant | 7 | Apostate Destroyer | Gauntlet of Shar | 7 | Hostile on any route |
+| Savant | 7 | Reconstituted Marksman | Gauntlet of Shar | 7 | Hostile on any route |
+| Mystery Pryer | 7 | Mind Flayer | The Colony (under Moonrise) | 8 | Hostile on any route |
+| Mystery Pryer | 7 | Mind Flayer | The Colony (under Moonrise) | 8 | Hostile on any route |
+| Hunter | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
+| Hunter | 7 | Ch'r'ai Tska'an | Reithwin Town | 9 | Hostile on any route |
+| Assassin | 7 | Shadow-Cursed Shambling Mound | Shadow-Cursed Lands | 9 | Hostile on any route |
+| Assassin | 7 | Justiciar Avenger | Gauntlet of Shar | 7 | Hostile on any route |
+| Prisoner | 7 | Reconstituted Duellist | Gauntlet of Shar | 7 | Hostile on any route |
+| Prisoner | 7 | Reconstituted Marksman | Gauntlet of Shar | 7 | Hostile on any route |
 | Criminal | 7 | Mummy | Shadow-Cursed Lands | 7 | Hostile on any route |
 | Criminal | 7 | Cursed Kuo-Toa Chief | Shadow-Cursed Lands | 7 | Hostile on any route |
 
@@ -202,65 +202,23 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 | Seer | 4 | Cassivora Dophir | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
 | Seer | 3 | Boss Friol | Lower City | 11 | Hostile on any route |
 | Seer | 3 | Feloguard Liadan | Lower City | 11 | Hostile on the good route only |
-| Prisoner | 6 | Fist Serrik | Rivington & Wyrm's Crossing | 8 | Hostile on the evil route only |
-| Prisoner | 6 | Fist Jagic | Rivington & Wyrm's Crossing | 8 | Hostile on any route |
-| Prisoner | 5 | Invoker of Bhaal Grimlark | Lower City | 9 | Hostile on the good route only |
-| Prisoner | 5 | Fist Corlos | Lower City | 8 | Hostile on any route |
-| Prisoner | 4 | Fist of Bane Polandulus | Lower City | 10 | Hostile on the good route only |
-| Prisoner | 4 | Zombie | Lower City | 10 | Hostile on any route |
-| Prisoner | 3 | Black Gauntlet Tamia Holzt | Lower City | 12 | Hostile on the good route only |
-| Prisoner | 3 | Zombie | Lower City | 10 | Hostile on any route |
-| Monster | 6 | Fist Lochan | Rivington & Wyrm's Crossing | 8 | Hostile on the evil route only |
-| Monster | 6 | Funglesby | Rivington & Wyrm's Crossing | 8 | Hostile on any route |
-| Monster | 5 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
-| Monster | 5 | Fist Smithwynn | Lower City | 8 | Hostile on any route |
-| Monster | 4 | Fist Healer Phanellis | Lower City | 10 | Hostile on the evil route only |
-| Monster | 4 | Katelyn Lerskin | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
-| Monster | 3 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
-| Monster | 3 | Fist Ivarus | Rivington & Wyrm's Crossing | 10 | Hostile on any route |
-| Lawyer | 6 | Wobb | Lower City | 8 | Hostile on any route |
-| Lawyer | 6 | Hellfire Watcher | Lower City | 11 | Hostile on the good route only |
-| Lawyer | 5 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
-| Lawyer | 5 | Vengeful Cambion | Lower City | 9 | Hostile on any route |
-| Lawyer | 4 | Fist of Bane Gudrun | Lower City | 10 | Hostile on the good route only |
-| Lawyer | 4 | Vengeful Cambion | Lower City | 9 | Hostile on any route |
-| Lawyer | 3 | Black Gauntlet Uva | Lower City | 12 | Hostile on the good route only |
-| Lawyer | 3 | Gravedigger Karcen | Lower City | 12 | Hostile on any route |
-| Planter | 6 | Adrielle | Lower City | 7 | Hostile on any route |
-| Planter | 6 | Fist Havard | Rivington & Wyrm's Crossing | 8 | Hostile on the evil route only |
-| Planter | 5 | Clerk Tamara | Lower City | 9 | Hostile on the good route only |
-| Planter | 5 | Mask of Servitude | Lower City | 8 | Hostile on any route |
-| Planter | 4 | Oliver Quarlic | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
-| Planter | 4 | Fist Ulinn | Lower City | 10 | Hostile on the evil route only |
-| Planter | 3 | Black Gauntlet Hahns Rives | Lower City | 12 | Hostile on the good route only |
-| Planter | 3 | Jaryd | Lower City | 11 | Hostile on any route |
-| Savant | 6 | Steel Watcher | Rivington & Wyrm's Crossing | 11 | Hostile on the good route only |
-| Savant | 6 | Justiciar Crusader Owltalon | Lower City | 7 | Hostile on any route |
-| Savant | 5 | Steel Watcher | Rivington & Wyrm's Crossing | 11 | Hostile on the good route only |
-| Savant | 5 | Rigg | Lower City | 8 | Hostile on any route |
-| Savant | 4 | Dominica Arsetz | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
-| Savant | 4 | Feloguard Sigurd | Lower City | 10 | Hostile on the good route only |
-| Savant | 3 | Water Myrmidon | Rivington & Wyrm's Crossing | 11 | Hostile on any route |
-| Savant | 3 | Iron Consul Moosk | Lower City | 11 | Hostile on the good route only |
-| Assassin | 6 | Strangler Luke | Lower City | 8 | Hostile on the good route only |
-| Assassin | 6 | Fidelian Hyrald | Lower City | 7 | Hostile on any route |
-| Assassin | 5 | Invoker of Bhaal Ellice | Lower City | 9 | Hostile on the good route only |
-| Assassin | 5 | Invoker of Bhaal Horriss | Lower City | 9 | Hostile on the good route only |
-| Assassin | 5 | Fist Nephel | Lower City | 8 | Hostile on the evil route only |
-| Assassin | 4 | Zombie | Lower City | 10 | Hostile on any route |
-| Assassin | 4 | That Which Watches | Lower City | 10 | Hostile on the good route only |
-| Assassin | 3 | Farslayer of Bhaal Ghislev | Lower City | 11 | Hostile on the good route only |
-| Assassin | 3 | Zombie | Lower City | 10 | Hostile on any route |
-| Corpse Collector | 6 | Death's Head of Bhaal Unna | Lower City | 8 | Hostile on the good route only |
-| Corpse Collector | 6 | Fist 'Deadeye' Mibbs | Lower City | 8 | Hostile on the evil route only |
-| Corpse Collector | 6 | Fist Ernestus | Lower City | 8 | Hostile on the evil route only |
-| Corpse Collector | 5 | Avery Sonshal | Lower City | 9 | Hostile on the good route only |
-| Corpse Collector | 5 | Fist Aguta | Lower City | 8 | Hostile on the evil route only |
-| Corpse Collector | 5 | Harper Blaird | Lower City | 9 | Hostile on the good route only |
-| Corpse Collector | 4 | Fist Healer Syllving | Lower City | 10 | Hostile on the evil route only |
-| Corpse Collector | 4 | Zombie | Lower City | 10 | Hostile on any route |
-| Corpse Collector | 3 | Reklan | Lower City | 11 | Hostile on any route |
-| Corpse Collector | 3 | That Which Guards | Lower City | 12 | Hostile on the good route only |
+| Marauder | 6 | Fist Elthira Gossen | Lower City | 8 | Hostile on the evil route only |
+| Marauder | 6 | Fist Togarr | Lower City | 8 | Hostile on the evil route only |
+| Marauder | 6 | Harper Sulian | Lower City | 8 | Hostile on the good route only |
+| Marauder | 5 | Olfaith Olumssdottir | Lower City | 8 | Hostile on any route |
+| Marauder | 5 | Hellfire Watcher | Lower City | 11 | Hostile on the good route only |
+| Marauder | 4 | Vengeful Cambion | Lower City | 9 | Hostile on any route |
+| Marauder | 4 | Fist Healer Pagnola | Lower City | 10 | Hostile on the evil route only |
+| Marauder | 3 | Unholy Assassin Rycke | Lower City | 11 | Hostile on the good route only |
+| Marauder | 3 | Phase | Lower City | 12 | Hostile on any route |
+| Apprentice | 6 | Fist Starrlet | Lower City | 8 | Hostile on the evil route only |
+| Apprentice | 6 | Farlin | Rivington & Wyrm's Crossing | 7 | Hostile on any route |
+| Apprentice | 5 | Pikk | Lower City | 8 | Hostile on any route |
+| Apprentice | 5 | Harper Geraldus | Rivington & Wyrm's Crossing | 9 | Hostile on the evil route only |
+| Apprentice | 4 | Fist of Bane Frode | Lower City | 10 | Hostile on the good route only |
+| Apprentice | 4 | Veteran Gish Ghush'ins | Lower City | 9 | Hostile on any route |
+| Apprentice | 3 | Black Gauntlet Borri Paver | Lower City | 12 | Hostile on the good route only |
+| Apprentice | 3 | Fishbait Arno | Lower City | 11 | Hostile on any route |
 | Spectator | 6 | Fidelian Gydd | Lower City | 7 | Hostile on any route |
 | Spectator | 6 | Fist Rockbothem | Lower City | 8 | Hostile on the evil route only |
 | Spectator | 5 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
@@ -270,14 +228,14 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 | Spectator | 3 | Fist Wizard Hartlebury | Lower City | 10 | Hostile on the evil route only |
 | Spectator | 3 | Iron Consul Nuff | Rivington & Wyrm's Crossing | 11 | Hostile on the good route only |
 | Spectator | 3 | Iron Consul Malik the Cruel | Lower City | 11 | Hostile on the good route only |
-| Apprentice | 6 | Fist Starrlet | Lower City | 8 | Hostile on the evil route only |
-| Apprentice | 6 | Farlin | Rivington & Wyrm's Crossing | 7 | Hostile on any route |
-| Apprentice | 5 | Pikk | Lower City | 8 | Hostile on any route |
-| Apprentice | 5 | Harper Geraldus | Rivington & Wyrm's Crossing | 9 | Hostile on the evil route only |
-| Apprentice | 4 | Fist of Bane Frode | Lower City | 10 | Hostile on the good route only |
-| Apprentice | 4 | Veteran Gish Ghush'ins | Lower City | 9 | Hostile on any route |
-| Apprentice | 3 | Black Gauntlet Borri Paver | Lower City | 12 | Hostile on the good route only |
-| Apprentice | 3 | Fishbait Arno | Lower City | 11 | Hostile on any route |
+| Secrets Suppliant | 6 | Fidelian Lamona | Lower City | 7 | Hostile on any route |
+| Secrets Suppliant | 6 | Fist Taraji | Rivington & Wyrm's Crossing | 8 | Hostile on the evil route only |
+| Secrets Suppliant | 5 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
+| Secrets Suppliant | 5 | Vengeful Cambion | Lower City | 9 | Hostile on any route |
+| Secrets Suppliant | 4 | Fist of Bane Volgu Drak | Lower City | 10 | Hostile on the good route only |
+| Secrets Suppliant | 4 | Vengeful Cambion | Lower City | 9 | Hostile on any route |
+| Secrets Suppliant | 3 | Black Gauntlet Mohlen | Rivington & Wyrm's Crossing | 12 | Hostile on the good route only |
+| Secrets Suppliant | 3 | Godey | Lower City | 12 | Hostile on any route |
 | Bard | 6 | Fist Norys | Lower City | 8 | Hostile on the evil route only |
 | Bard | 6 | Fist Arrinye | Lower City | 8 | Hostile on any route |
 | Bard | 5 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
@@ -294,30 +252,6 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 | Sailor | 4 | Manip Nestor | Rivington & Wyrm's Crossing | 10 | Hostile on the evil route only |
 | Sailor | 3 | Black Gauntlet Indora Ralston | Lower City | 12 | Hostile on the good route only |
 | Sailor | 3 | Water Myrmidon | Rivington & Wyrm's Crossing | 11 | Hostile on any route |
-| Warrior | 6 | Fist Brottor | Lower City | 8 | Hostile on the evil route only |
-| Warrior | 6 | Sentry Fredrichk | Lower City | 7 | Hostile on any route |
-| Warrior | 5 | Gujj | Lower City | 8 | Hostile on any route |
-| Warrior | 5 | Hellfire Watcher | Lower City | 11 | Hostile on the good route only |
-| Warrior | 4 | Veteran Raider Ly'iss | Lower City | 9 | Hostile on any route |
-| Warrior | 4 | Fist Jara | Rivington & Wyrm's Crossing | 10 | Hostile on the evil route only |
-| Warrior | 3 | Black Gauntlet Ignur | Rivington & Wyrm's Crossing | 12 | Hostile on the good route only |
-| Warrior | 3 | Zombie | Lower City | 10 | Hostile on any route |
-| Hunter | 6 | Death's Head of Bhaal Spaulder | Lower City | 8 | Hostile on the good route only |
-| Hunter | 6 | Soxx | Lower City | 8 | Hostile on any route |
-| Hunter | 5 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
-| Hunter | 5 | Woyy | Lower City | 8 | Hostile on any route |
-| Hunter | 4 | Manip Cragbender | Rivington & Wyrm's Crossing | 10 | Hostile on the evil route only |
-| Hunter | 4 | Ulma | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
-| Hunter | 3 | Fist Creekrider | Rivington & Wyrm's Crossing | 10 | Hostile on any route |
-| Hunter | 3 | Iron Consul Underbite Yoonce | Lower City | 11 | Hostile on the good route only |
-| Sleepless | 6 | Fidelian Gloommask | Lower City | 7 | Hostile on any route |
-| Sleepless | 6 | Fist Okralope | Lower City | 8 | Hostile on the evil route only |
-| Sleepless | 5 | Steel Watcher | Rivington & Wyrm's Crossing | 11 | Hostile on the good route only |
-| Sleepless | 5 | Garret Dortmell | Lower City | 8 | Hostile on any route |
-| Sleepless | 4 | Fist of Bane Hyrriet | Lower City | 10 | Hostile on the good route only |
-| Sleepless | 4 | Fist Moss | Lower City | 10 | Hostile on the evil route only |
-| Sleepless | 3 | Merony | Lower City | 11 | Hostile on any route |
-| Sleepless | 3 | Iron Consul Chadd | Lower City | 11 | Hostile on the good route only |
 | Reader | 6 | Mirie | Lower City | 7 | Hostile on any route |
 | Reader | 6 | Fist Osmund | Rivington & Wyrm's Crossing | 8 | Hostile on the evil route only |
 | Reader | 5 | Steel Watcher | Rivington & Wyrm's Crossing | 11 | Hostile on the good route only |
@@ -326,32 +260,40 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 | Reader | 4 | Pumler Grejit | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
 | Reader | 3 | Black Gauntlet Greyward | Rivington & Wyrm's Crossing | 12 | Hostile on the good route only |
 | Reader | 3 | Zombie | Lower City | 10 | Hostile on any route |
-| Mystery Pryer | 6 | Thunderstorm Sue | Lower City | 8 | Hostile on the evil route only |
-| Mystery Pryer | 6 | Ludd | Lower City | 8 | Hostile on any route |
-| Mystery Pryer | 5 | Water Elemental | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
-| Mystery Pryer | 5 | Tomboldt the Pallid | Lower City | 9 | Hostile on the good route only |
-| Mystery Pryer | 4 | Fist of Bane Aminah | Lower City | 10 | Hostile on the good route only |
-| Mystery Pryer | 4 | Fist Broko | Rivington & Wyrm's Crossing | 10 | Hostile on the evil route only |
-| Mystery Pryer | 4 | Fist Healer Duranga | Lower City | 10 | Hostile on the evil route only |
-| Mystery Pryer | 3 | Steel Watcher Titan | Lower City | 12 | Hostile on the good route only |
-| Mystery Pryer | 3 | Air Myrmidon | Rivington & Wyrm's Crossing | 11 | Hostile on any route |
-| Marauder | 6 | Fist Elthira Gossen | Lower City | 8 | Hostile on the evil route only |
-| Marauder | 6 | Fist Togarr | Lower City | 8 | Hostile on the evil route only |
-| Marauder | 6 | Harper Sulian | Lower City | 8 | Hostile on the good route only |
-| Marauder | 5 | Olfaith Olumssdottir | Lower City | 8 | Hostile on any route |
-| Marauder | 5 | Hellfire Watcher | Lower City | 11 | Hostile on the good route only |
-| Marauder | 4 | Vengeful Cambion | Lower City | 9 | Hostile on any route |
-| Marauder | 4 | Fist Healer Pagnola | Lower City | 10 | Hostile on the evil route only |
-| Marauder | 3 | Unholy Assassin Rycke | Lower City | 11 | Hostile on the good route only |
-| Marauder | 3 | Phase | Lower City | 12 | Hostile on any route |
-| Secrets Suppliant | 6 | Fidelian Lamona | Lower City | 7 | Hostile on any route |
-| Secrets Suppliant | 6 | Fist Taraji | Rivington & Wyrm's Crossing | 8 | Hostile on the evil route only |
-| Secrets Suppliant | 5 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
-| Secrets Suppliant | 5 | Vengeful Cambion | Lower City | 9 | Hostile on any route |
-| Secrets Suppliant | 4 | Fist of Bane Volgu Drak | Lower City | 10 | Hostile on the good route only |
-| Secrets Suppliant | 4 | Vengeful Cambion | Lower City | 9 | Hostile on any route |
-| Secrets Suppliant | 3 | Black Gauntlet Mohlen | Rivington & Wyrm's Crossing | 12 | Hostile on the good route only |
-| Secrets Suppliant | 3 | Godey | Lower City | 12 | Hostile on any route |
+| Monster | 6 | Fist Lochan | Rivington & Wyrm's Crossing | 8 | Hostile on the evil route only |
+| Monster | 6 | Funglesby | Rivington & Wyrm's Crossing | 8 | Hostile on any route |
+| Monster | 5 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
+| Monster | 5 | Fist Smithwynn | Lower City | 8 | Hostile on any route |
+| Monster | 4 | Fist Healer Phanellis | Lower City | 10 | Hostile on the evil route only |
+| Monster | 4 | Katelyn Lerskin | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
+| Monster | 3 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
+| Monster | 3 | Fist Ivarus | Rivington & Wyrm's Crossing | 10 | Hostile on any route |
+| Corpse Collector | 6 | Death's Head of Bhaal Unna | Lower City | 8 | Hostile on the good route only |
+| Corpse Collector | 6 | Fist 'Deadeye' Mibbs | Lower City | 8 | Hostile on the evil route only |
+| Corpse Collector | 6 | Fist Ernestus | Lower City | 8 | Hostile on the evil route only |
+| Corpse Collector | 5 | Avery Sonshal | Lower City | 9 | Hostile on the good route only |
+| Corpse Collector | 5 | Fist Aguta | Lower City | 8 | Hostile on the evil route only |
+| Corpse Collector | 5 | Harper Blaird | Lower City | 9 | Hostile on the good route only |
+| Corpse Collector | 4 | Fist Healer Syllving | Lower City | 10 | Hostile on the evil route only |
+| Corpse Collector | 4 | Zombie | Lower City | 10 | Hostile on any route |
+| Corpse Collector | 3 | Reklan | Lower City | 11 | Hostile on any route |
+| Corpse Collector | 3 | That Which Guards | Lower City | 12 | Hostile on the good route only |
+| Sleepless | 6 | Fidelian Gloommask | Lower City | 7 | Hostile on any route |
+| Sleepless | 6 | Fist Okralope | Lower City | 8 | Hostile on the evil route only |
+| Sleepless | 5 | Steel Watcher | Rivington & Wyrm's Crossing | 11 | Hostile on the good route only |
+| Sleepless | 5 | Garret Dortmell | Lower City | 8 | Hostile on any route |
+| Sleepless | 4 | Fist of Bane Hyrriet | Lower City | 10 | Hostile on the good route only |
+| Sleepless | 4 | Fist Moss | Lower City | 10 | Hostile on the evil route only |
+| Sleepless | 3 | Merony | Lower City | 11 | Hostile on any route |
+| Sleepless | 3 | Iron Consul Chadd | Lower City | 11 | Hostile on the good route only |
+| Warrior | 6 | Fist Brottor | Lower City | 8 | Hostile on the evil route only |
+| Warrior | 6 | Sentry Fredrichk | Lower City | 7 | Hostile on any route |
+| Warrior | 5 | Gujj | Lower City | 8 | Hostile on any route |
+| Warrior | 5 | Hellfire Watcher | Lower City | 11 | Hostile on the good route only |
+| Warrior | 4 | Veteran Raider Ly'iss | Lower City | 9 | Hostile on any route |
+| Warrior | 4 | Fist Jara | Rivington & Wyrm's Crossing | 10 | Hostile on the evil route only |
+| Warrior | 3 | Black Gauntlet Ignur | Rivington & Wyrm's Crossing | 12 | Hostile on the good route only |
+| Warrior | 3 | Zombie | Lower City | 10 | Hostile on any route |
 | Apothecary | 6 | Fist Malayah | Lower City | 8 | Hostile on the evil route only |
 | Apothecary | 6 | Koll | Lower City | 8 | Hostile on any route |
 | Apothecary | 5 | Fist of Bane Zana Hade | Lower City | 10 | Hostile on the good route only |
@@ -361,6 +303,14 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 | Apothecary | 4 | Iron Consul Mian | Rivington & Wyrm's Crossing | 11 | Hostile on the good route only |
 | Apothecary | 3 | Captain Leafsong | Lower City | 12 | Hostile on the good route only |
 | Apothecary | 3 | Chatterteeth | Lower City | 12 | Hostile on any route |
+| Planter | 6 | Adrielle | Lower City | 7 | Hostile on any route |
+| Planter | 6 | Fist Havard | Rivington & Wyrm's Crossing | 8 | Hostile on the evil route only |
+| Planter | 5 | Clerk Tamara | Lower City | 9 | Hostile on the good route only |
+| Planter | 5 | Mask of Servitude | Lower City | 8 | Hostile on any route |
+| Planter | 4 | Oliver Quarlic | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
+| Planter | 4 | Fist Ulinn | Lower City | 10 | Hostile on the evil route only |
+| Planter | 3 | Black Gauntlet Hahns Rives | Lower City | 12 | Hostile on the good route only |
+| Planter | 3 | Jaryd | Lower City | 11 | Hostile on any route |
 | Arbiter | 6 | Justiciar Crusader Nightmist | Lower City | 7 | Hostile on any route |
 | Arbiter | 6 | Fist Meadows | Rivington & Wyrm's Crossing | 8 | Hostile on the evil route only |
 | Arbiter | 5 | Fist of Bane Bagdog | Lower City | 10 | Hostile on the good route only |
@@ -369,6 +319,56 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 | Arbiter | 4 | Veteran Gish Zhendila | Lower City | 9 | Hostile on any route |
 | Arbiter | 3 | Black Gauntlet Ifran | Lower City | 12 | Hostile on the good route only |
 | Arbiter | 3 | Ch'r'ai Har'rak | Lower City | 11 | Hostile on any route |
+| Lawyer | 6 | Wobb | Lower City | 8 | Hostile on any route |
+| Lawyer | 6 | Hellfire Watcher | Lower City | 11 | Hostile on the good route only |
+| Lawyer | 5 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
+| Lawyer | 5 | Vengeful Cambion | Lower City | 9 | Hostile on any route |
+| Lawyer | 4 | Fist of Bane Gudrun | Lower City | 10 | Hostile on the good route only |
+| Lawyer | 4 | Vengeful Cambion | Lower City | 9 | Hostile on any route |
+| Lawyer | 3 | Black Gauntlet Uva | Lower City | 12 | Hostile on the good route only |
+| Lawyer | 3 | Gravedigger Karcen | Lower City | 12 | Hostile on any route |
+| Savant | 6 | Steel Watcher | Rivington & Wyrm's Crossing | 11 | Hostile on the good route only |
+| Savant | 6 | Justiciar Crusader Owltalon | Lower City | 7 | Hostile on any route |
+| Savant | 5 | Steel Watcher | Rivington & Wyrm's Crossing | 11 | Hostile on the good route only |
+| Savant | 5 | Rigg | Lower City | 8 | Hostile on any route |
+| Savant | 4 | Dominica Arsetz | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
+| Savant | 4 | Feloguard Sigurd | Lower City | 10 | Hostile on the good route only |
+| Savant | 3 | Water Myrmidon | Rivington & Wyrm's Crossing | 11 | Hostile on any route |
+| Savant | 3 | Iron Consul Moosk | Lower City | 11 | Hostile on the good route only |
+| Mystery Pryer | 6 | Thunderstorm Sue | Lower City | 8 | Hostile on the evil route only |
+| Mystery Pryer | 6 | Ludd | Lower City | 8 | Hostile on any route |
+| Mystery Pryer | 5 | Water Elemental | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
+| Mystery Pryer | 5 | Tomboldt the Pallid | Lower City | 9 | Hostile on the good route only |
+| Mystery Pryer | 4 | Fist of Bane Aminah | Lower City | 10 | Hostile on the good route only |
+| Mystery Pryer | 4 | Fist Broko | Rivington & Wyrm's Crossing | 10 | Hostile on the evil route only |
+| Mystery Pryer | 4 | Fist Healer Duranga | Lower City | 10 | Hostile on the evil route only |
+| Mystery Pryer | 3 | Steel Watcher Titan | Lower City | 12 | Hostile on the good route only |
+| Mystery Pryer | 3 | Air Myrmidon | Rivington & Wyrm's Crossing | 11 | Hostile on any route |
+| Hunter | 6 | Death's Head of Bhaal Spaulder | Lower City | 8 | Hostile on the good route only |
+| Hunter | 6 | Soxx | Lower City | 8 | Hostile on any route |
+| Hunter | 5 | Steel Watcher | Lower City | 11 | Hostile on the good route only |
+| Hunter | 5 | Woyy | Lower City | 8 | Hostile on any route |
+| Hunter | 4 | Manip Cragbender | Rivington & Wyrm's Crossing | 10 | Hostile on the evil route only |
+| Hunter | 4 | Ulma | Rivington & Wyrm's Crossing | 9 | Hostile on any route |
+| Hunter | 3 | Fist Creekrider | Rivington & Wyrm's Crossing | 10 | Hostile on any route |
+| Hunter | 3 | Iron Consul Underbite Yoonce | Lower City | 11 | Hostile on the good route only |
+| Assassin | 6 | Strangler Luke | Lower City | 8 | Hostile on the good route only |
+| Assassin | 6 | Fidelian Hyrald | Lower City | 7 | Hostile on any route |
+| Assassin | 5 | Invoker of Bhaal Ellice | Lower City | 9 | Hostile on the good route only |
+| Assassin | 5 | Invoker of Bhaal Horriss | Lower City | 9 | Hostile on the good route only |
+| Assassin | 5 | Fist Nephel | Lower City | 8 | Hostile on the evil route only |
+| Assassin | 4 | Zombie | Lower City | 10 | Hostile on any route |
+| Assassin | 4 | That Which Watches | Lower City | 10 | Hostile on the good route only |
+| Assassin | 3 | Farslayer of Bhaal Ghislev | Lower City | 11 | Hostile on the good route only |
+| Assassin | 3 | Zombie | Lower City | 10 | Hostile on any route |
+| Prisoner | 6 | Fist Serrik | Rivington & Wyrm's Crossing | 8 | Hostile on the evil route only |
+| Prisoner | 6 | Fist Jagic | Rivington & Wyrm's Crossing | 8 | Hostile on any route |
+| Prisoner | 5 | Invoker of Bhaal Grimlark | Lower City | 9 | Hostile on the good route only |
+| Prisoner | 5 | Fist Corlos | Lower City | 8 | Hostile on any route |
+| Prisoner | 4 | Fist of Bane Polandulus | Lower City | 10 | Hostile on the good route only |
+| Prisoner | 4 | Zombie | Lower City | 10 | Hostile on any route |
+| Prisoner | 3 | Black Gauntlet Tamia Holzt | Lower City | 12 | Hostile on the good route only |
+| Prisoner | 3 | Zombie | Lower City | 10 | Hostile on any route |
 | Criminal | 6 | Death's Head of Bhaal Blythe | Lower City | 8 | Hostile on the good route only |
 | Criminal | 6 | Blunt Skuncher | Rivington & Wyrm's Crossing | 8 | Hostile on any route |
 | Criminal | 5 | Invoker of Bhaal Hivune | Lower City | 9 | Hostile on the good route only |

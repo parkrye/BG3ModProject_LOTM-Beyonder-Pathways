@@ -18,7 +18,7 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Tortionnaire Spike (Acte 1), Barton (Acte 1), Garias (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +5, Avantage aux tests de Escamotage, Initiative +1, Maîtrise d'Escamotage, Tests de Escamotage +2, Faiblesse : Limite de poids transportable ×0.9
-- **Capacités obtenues**: Yeux et mains du Maraudeur, Pillage, Maniement du couteau, Pieds légers
+- **Capacités obtenues**: Yeux et mains du Maraudeur, Pillage
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Gants de pickpocket, Chaussures silencieuses, Anneau au propriétaire inconnu
 
 ## Séquence 8 — Escroc
@@ -28,8 +28,8 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Ingrédient secondaire**: Larmes d'autrui
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Buthir (Acte 1), Fezzerk (Acte 1)
-- **Changements corporels**: Maximum de points de vie +2, Spiritualité +4, Avantage aux tests de Supercherie, Maîtrise de la supercherie, Tests de Supercherie +2
-- **Capacités obtenues**: Égarer les pensées, Escroquerie, Mains rapides
+- **Changements corporels**: Maximum de points de vie +2, Spiritualité +4, Dextérité +1, Avantage aux tests de Supercherie, Maîtrise de la supercherie, Tests de Supercherie +2
+- **Capacités obtenues**: Égarer les pensées
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Doigt tranché, Dés pipés, Pendentif à langue d'argent
 
 ## Séquence 7 — Cryptologue
@@ -39,8 +39,8 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Ingrédient secondaire**: Sang de sphinx
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Nain maudit par l'ombre (Acte 2), Humain maudit par l'ombre (Acte 2)
-- **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Avantage aux tests de Investigation, Avantage aux tests de Discrétion, Maîtrise : Investigation, Tests de Investigation +2
-- **Capacités obtenues**: Déchiffrement, Double fantôme, Douleur fantôme, Dissimulation illusoire
+- **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Action bonus +1, Avantage aux tests de Investigation, Avantage aux tests de Discrétion, Maîtrise : Investigation, Tests de Investigation +2
+- **Capacités obtenues**: Déchiffrement, Double fantôme, Déchiffrement des failles, Dissimulation illusoire
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Lunettes de chiffrement, Éclat de miroir fendu, Cape de brume
 
 ## Séquence 6 — Prométhée
@@ -61,8 +61,8 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Ingrédient secondaire**: Sang de rat mangeur de rêves
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Olfaith Olumssdottir (Acte 3), Garde d'acier du feu infernal (Acte 3)
-- **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Avantage aux jets de sauvegarde de Intelligence, Maîtrise de la perspicacité, Tests de Discrétion +2
-- **Capacités obtenues**: Voler des pensées, Implantation de rêve, Oubli
+- **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Intelligence +1, Avantage aux jets de sauvegarde de Intelligence, Maîtrise de la perspicacité, Tests de Discrétion +2
+- **Capacités obtenues**: Pillage de douleur, Voler des pensées, Implantation de rêve, Transfert de douleur
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Diadème filet à rêves, Bocal à pensées, Voile de l'oubli
 
 ## Séquence 4 — Parasite
@@ -72,8 +72,8 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Ingrédient secondaire**: Sécrétion d'insecte maléfique pantin
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Cambion vengeur (Acte 3), Poing guérisseur Pagnola (Acte 3)
-- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Plage de coup critique +1, Initiative +2, Maîtrise de la persuasion, Tests de Discrétion +2
-- **Capacités obtenues**: Vol de corps, Parasiter, Pillage de vitalité
+- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Actions +1, Plage de coup critique +1, Initiative +2, Maîtrise de la persuasion, Tests de Discrétion +2
+- **Capacités obtenues**: Vol de corps, Parasiter, Parasiter un ennemi
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Anneau sangsue, Masque au visage emprunté, Cuir qui respire le long de l'échine
 
 ## Séquence 3 — Mentor de la tromperie
@@ -83,6 +83,6 @@ Groupe: Voyant · Apprenti · Maraudeur
 - **Ingrédient secondaire**: Linceul de mycélium de prêtre blasphémateur
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Phase (Acte 3), Assassin impie Rycke (Acte 3)
-- **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, Avantage aux jets de sauvegarde de Sagesse, DD des sorts +1
+- **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, Avantage aux jets de sauvegarde de Sagesse, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Tromper les lois, Grande tromperie, Erreur de jugement
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Fausse couronne, Balance inclinée, Cimeterre qui mord dans le dos

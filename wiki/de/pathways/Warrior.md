@@ -18,7 +18,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Za'krug (Hauptmann der Goblin-Plünderer) (Akt 1), Fährtenleserin Slice (Akt 1), Goblin-Scharfauge (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +4, Vorteil bei Würfen auf Athletisch, Tragekapazität ×1.5, Geübt: Athletik, Würfe auf Athletisch +2, Schwäche: Nachteil bei Würfen auf Arkane Kunde, Nachteil bei Rettungswürfen auf Intelligenz
-- **Erhaltene Fähigkeiten**: Kampfgeübtheit, Durchatmen, Kampfhaltung, Finte
+- **Erhaltene Fähigkeiten**: Kampfgeübtheit, Durchatmen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Blutgetränkte Bandagen, Abgenutzter Wetzstein, Helm des Veteranen
 
 ## Sequenz 8 — Faustkämpfer
@@ -29,7 +29,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Korsar Greymon (Duergar) (Akt 1), Morghal (Akt 1), Minotaurus (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +3, Stärke +1, Sprungweite ×1.25, Geübt: Akrobatik, Würfe auf Athletisch +2
-- **Erhaltene Fähigkeiten**: Schlaghagel, Packen und Werfen, Niederwerfen
+- **Erhaltene Fähigkeiten**: Packen und Werfen, Schlaghagel
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Beweis des Ruhms, Eiserner Schlagring, Arena-Siegerschärpe
 
 ## Sequenz 7 — Waffenmeister
@@ -39,8 +39,8 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Nebenzutat**: Essenz eines Waffenmeisters
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wiederhergestellter Duellant (Akt 2), Wandelnder Arkanist (Akt 2)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +9, Spiritualität +4, Rüstungsklasse +1, Geübt: Fingerfertigkeit, Vorteil bei Würfen auf Einschüchtern
-- **Erhaltene Fähigkeiten**: Waffenentfesselung, Rundumschlag, Kampffluss
+- **Körperliche Veränderungen**: Trefferpunktemaximum +9, Spiritualität +4, Bonusaktion +1, Rüstungsklasse +1, Geübt: Fingerfertigkeit, Vorteil bei Würfen auf Einschüchtern
+- **Erhaltene Fähigkeiten**: Rundumschlag, Waffenentfesselung, Kampffluss
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Scheide der hundert Klingen, Fegendes Großschwert, Umhang des Duellanten
 
 ## Sequenz 6 — Ritter der Morgenröte
@@ -51,7 +51,7 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wachposten Fredrichk (Akt 3), Faust Brottor (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +4, Resistent gegen gleißenden Schaden., Konstitution +1, Geübt: Religion, Vorteil bei Würfen auf Überzeugen
-- **Erhaltene Fähigkeiten**: Klinge der Morgenröte, Sturm des Lichts, Morgenröte, Rüstung der Morgenröte
+- **Erhaltene Fähigkeiten**: Sturm des Lichts, Morgenröte, Rüstung der Morgenröte
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Morgenröte-Schuppenpanzer, Heft der Morgenröte, Sonnenaufgangshelm
 
 ## Sequenz 5 — Wächter
@@ -61,8 +61,8 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Nebenzutat**: Essenz eines Wächters
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Gujj (Akt 3), Höllenfeuer-Wächter (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +4, Rüstungsklasse +1, Gewichtsklasse +1 (schwerer zu stoßen), Geübt: Motiv erkennen, Vorteil bei Würfen auf Wahrnehmung
-- **Erhaltene Fähigkeiten**: Unbeugsam, Eid des Schutzes, Schutzhaltung, Beschützen
+- **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +4, Aktionen +1, Rüstungsklasse +1, Gewichtsklasse +1 (schwerer zu stoßen), Geübt: Motiv erkennen, Vorteil bei Würfen auf Wahrnehmung
+- **Erhaltene Fähigkeiten**: Unbeugsam, Eid des Schutzes, Schutzhaltung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schildbuckel des Wächters, Ring der Eide, Stiefel der Standhaften
 
 ## Sequenz 4 — Dämonenjäger
@@ -83,6 +83,6 @@ Gruppe: Schlafloser · Leichensammler · Krieger
 - **Nebenzutat**: Bernstein mit einem eingeschlossenen urzeitlichen Insekt
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Zombie (Akt 3), Schwarzer Panzerhandschuh Ignur (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +18, Spiritualität +5, Rüstungsklasse +1, Tragekapazität ×1.5
+- **Körperliche Veränderungen**: Trefferpunktemaximum +18, Spiritualität +5, Rüstungsklasse +1, Tragekapazität ×1.5, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Silberklinge, Quecksilbergestalt, Lichttarnung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Quecksilber-Langschwert, Quecksilberherz, Silberschuppen-Kürass

@@ -18,7 +18,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Olodan (Act 1), Pinta (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +5, Darkvision 18 m, Advantage on Perception checks, Immune to Sleep, Perception Proficiency, Perception checks +2, Weakness: Radiant vulnerability
-- **Abilities gained**: Sleeplessness, Night Senses, Night Eyes, Vigil, Night's Grace, Touch of Night
+- **Abilities gained**: Sleeplessness, Night Senses, Eyes of Night, Vigil, Night's Grace
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Night-Burning Candle, Unclosing Eyelid, Dusk Gloves
 
 ## Sequence 8 — Midnight Poet
@@ -28,7 +28,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Supplementary ingredient**: Red Wine
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Magma Mephit (Act 1), Magma Mephit (Act 1)
-- **Body changes**: Maximum Hit Points +2, Spirituality +4, Advantage on Performance checks, Performance Proficiency, Performance checks +2
+- **Body changes**: Maximum Hit Points +2, Spirituality +4, Charisma +1, Advantage on Performance checks, Performance Proficiency, Performance checks +2
 - **Abilities gained**: Midnight Poem: Fear, Midnight Poem: Repose, Midnight Poem: Sleep
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Peaceful Hair, Midnight Nib, Lullaby Bell
 
@@ -39,8 +39,8 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Supplementary ingredient**: Dream-Eating Raven's Illusory Feather
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Justiciar Avenger (Act 2), Justiciar Soulhunter (Act 2)
-- **Body changes**: Maximum Hit Points +3, Spirituality +5, Advantage on Stealth Checks, Resistant to Psychic Damage, Intimidation proficiency, Advantage on Insight checks
-- **Abilities gained**: Lull to Sleep, Nightmare, Nightmare Body, Curtain of Night
+- **Body changes**: Maximum Hit Points +3, Spirituality +5, Bonus Action +1, Advantage on Stealth Checks, Resistant to Psychic Damage, Intimidation proficiency, Advantage on Insight checks
+- **Abilities gained**: Nightmare Body, Lull to Sleep, Nightmare, Curtain of Night
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Mask of the Restless, Dream Thread Cloak, Feather of Slumber
 
 ## Sequence 6 — Soul Assurer
@@ -51,7 +51,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Fidelian Gloommask (Act 3), Fist Okralope (Act 3)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Resistance to Necrotic damage, Religion Proficiency, Advantage on Medicine checks
-- **Abilities gained**: Requiem, Soul Incitement, Song of Soothing
+- **Abilities gained**: Requiem, Soul Incitement
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Requiem Bell, Soothing Strings, Sleeper's Scimitar
 
 ## Sequence 5 — Spirit Warlock
@@ -61,7 +61,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Supplementary ingredient**: Blood of the Source of Mad Dreams
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Garret Dortmell (Act 3), Steel Watcher (Act 3)
-- **Body changes**: Maximum Hit Points +4, Spirituality +5, Advantage on Wisdom saves, Spell save DC +1, Arcana Proficiency, Advantage on Religion checks
+- **Body changes**: Maximum Hit Points +4, Spirituality +5, Advantage on Wisdom saves, Spell Save DC +1, Arcana Proficiency, Advantage on Religion checks
 - **Abilities gained**: Call Spirit, Spirit Warlock's Curse, Exorcism
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Leather Spirit Drum, Soul-Calling Bone Pipe, Exorcist's Robe
 
@@ -72,8 +72,8 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Supplementary ingredient**: Malignant Moon Guardian's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Viconia (Priestess of Shar) (Act 3), Fist of Bane Hyrriet (Act 3), Fist Moss (Act 3)
-- **Body changes**: Maximum Hit Points +5, Spirituality +5, Initiative +2, Movement speed +1.5 m, Stealth Proficiency, Stealth checks +2
-- **Abilities gained**: Night Watch, Eternal Night, Invisible Hair, Ill Fate
+- **Body changes**: Maximum Hit Points +5, Spirituality +5, Actions +1, Initiative +2, Movement speed +1.5 m, Stealth Proficiency, Stealth checks +2
+- **Abilities gained**: Eternal Night, Night Watch, Invisible Hair, Ill Fate
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Night Patrol Lantern, Black Tress, Cloak of Endless Night
 
 ## Sequence 3 — Horror Bishop
@@ -83,6 +83,6 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Supplementary ingredient**: Howling Wolf's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Merony (Act 3), Iron Consul Chadd (Act 3)
-- **Body changes**: Maximum Hit Points +6, Spirituality +6, Immune to Frightened, Spell save DC +1
+- **Body changes**: Maximum Hit Points +6, Spirituality +6, Immune to Frightened, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Darkness of Ruin, Aura of Fear, Darkness Blink
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Mitre, Orb of Darkness of Ruin, Shadowstep Shoes

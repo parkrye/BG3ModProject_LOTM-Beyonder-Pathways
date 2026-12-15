@@ -18,7 +18,7 @@ Groupe: Avocat · Arbitre
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Gobelin Œil-perçant (Acte 1), Bellar (Acte 1)
 - **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Avantage aux tests de Intimidation, Avantage aux jets de sauvegarde de Sagesse, Maîtrise de la persuasion, Avantage aux tests de Perspicacité, Faiblesse : Désavantage aux tests de Supercherie
-- **Capacités obtenues**: Robustesse, Arbitrer, Accuser, Autorité, Réprimande
+- **Capacités obtenues**: Robustesse, Dignité de l'arbitre, Arbitrer, Accuser
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Brassard du médiateur, Anneau-maillet, Gants de tribunal
 
 ## Séquence 8 — Shérif
@@ -28,8 +28,8 @@ Groupe: Avocat · Arbitre
 - **Ingrédient secondaire**: Sang d'ours de guerre argenté
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Capitaine de la crèche (githyanki) (Acte 1), Armure animée (Acte 1), Armure animée (Acte 1)
-- **Changements corporels**: Maximum de points de vie +5, Spiritualité +4, Classe d'armure +1, Maîtrise : Investigation, Avantage aux tests de Perception
-- **Capacités obtenues**: Zone de juridiction, Pistage, Vigilance
+- **Changements corporels**: Maximum de points de vie +5, Spiritualité +4, Charisme +1, Classe d'armure +1, Maîtrise : Investigation, Avantage aux tests de Perception
+- **Capacités obtenues**: Vigilance, Zone de juridiction
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Fouet mental, Lanterne de patrouille, Bottes du shérif
 
 ## Séquence 7 — Interrogateur
@@ -50,8 +50,8 @@ Groupe: Avocat · Arbitre
 - **Ingrédient secondaire**: Dents de tigre géant aux motifs étranges
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Geôlier des Tours de Hautelune (Acte 2), Croisé justicier Nightmist (Acte 3), Poing Meadows (Acte 3)
-- **Changements corporels**: Maximum de points de vie +7, Spiritualité +5, DD des sorts +1, Immunisé : Charmé, Maîtrise de l'histoire, Avantage aux tests de Persuasion
-- **Capacités obtenues**: Jugement, Acquittement, Amende
+- **Changements corporels**: Maximum de points de vie +7, Spiritualité +5, Action bonus +1, Degré de difficulté des sorts +1, Immunisé : Charmé, Maîtrise de l'histoire, Avantage aux tests de Persuasion
+- **Capacités obtenues**: Verdict
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Robe du juge, Marteau du jugement, Parchemin d'acquittement
 
 ## Séquence 5 — Paladin disciplinaire
@@ -62,8 +62,8 @@ Groupe: Avocat · Arbitre
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Breva Brightmoon (Acte 3), Poing de Baine Bagdog (Acte 3)
 - **Changements corporels**: Maximum de points de vie +8, Spiritualité +5, Classe d'armure +1, Maîtrise de l'athlétisme, Tests de Intimidation +2
-- **Capacités obtenues**: Frappe disciplinaire, Discipline implacable, Châtiment
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Gantelet de discipline, Cuirasse du Paladin disciplinaire, Éperons de poursuite
+- **Capacités obtenues**: Discipline, Discipline implacable
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Gantelet de discipline, Cuirasse du Paladin disciplinaire
 
 ## Séquence 4 — Mage des décrets
 
@@ -72,9 +72,9 @@ Groupe: Avocat · Arbitre
 - **Ingrédient secondaire**: Sang d'elfe masqué
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Gish vétéran Zhendila (Acte 3), Poing de Baine Anouk (Acte 3)
-- **Changements corporels**: Maximum de points de vie +10, Spiritualité +5, Avantage aux jets de sauvegarde de Charisme, Maîtrise des Arcanes, Avantage aux tests de Histoire
+- **Changements corporels**: Maximum de points de vie +10, Spiritualité +5, Actions +1, Avantage aux jets de sauvegarde de Charisme, Maîtrise des Arcanes, Avantage aux tests de Histoire
 - **Capacités obtenues**: Application de la loi, Jugement collectif, Priver, Effacer la distance
-- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Fragment de code des lois, Entrave de privation, Manteau de la jurisprudence
+- **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Éperons de poursuite, Fragment de code des lois, Entrave de privation, Manteau de la jurisprudence
 
 ## Séquence 3 — Chasseur du chaos
 
@@ -83,6 +83,6 @@ Groupe: Avocat · Arbitre
 - **Ingrédient secondaire**: Cheveux d'elfe de bronze
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Ch'r'ai Har'rak (Acte 3), Gantelet noir Ifran (Acte 3)
-- **Changements corporels**: Maximum de points de vie +12, Spiritualité +6, DD des sorts +1
+- **Changements corporels**: Maximum de points de vie +12, Spiritualité +6, Degré de difficulté des sorts +1, Toutes les faiblesses des Séquences de cette voie disparaissent
 - **Capacités obtenues**: Grande privation, Exécution du chaos, Rétablir l'ordre
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Épée à deux mains d'exécution, Cloche de l'ordre, Heaume du Chasseur du chaos

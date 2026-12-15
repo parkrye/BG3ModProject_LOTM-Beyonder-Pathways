@@ -17,8 +17,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Starker Schnaps
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Lur Xanta (Akt 1), Magma-Mephit (Akt 1)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Bewegungsrate +1.5 m, Vorteil bei Würfen auf Athletisch, Tragekapazität ×1.25, Geübt: Athletik, Würfe auf Athletisch +2, Schwäche: Nachteil bei Rettungswürfen auf Weisheit (Hitzköpfigkeit)
-- **Erhaltene Fähigkeiten**: Gleichgewicht des Seemanns, Schuppenhaut, Seefest, Seemannsfaust, Seemannslied
+- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +4, Bewegungsrate +1.5 m, Vorteil bei Würfen auf Athletisch, Tragekapazität ×1.25, Geübt: Athletik, Würfe auf Athletisch +2, Schwäche: Nachteil bei Rettungswürfen auf Weisheit
+- **Erhaltene Fähigkeiten**: Gleichgewicht an Bord, Schuppenhaut, Kraft des Seemanns
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Salztau-Armband, Nasse Deckstiefel, Shanty-Muschel
 
 ## Sequenz 8 — Volk des Zorns
@@ -29,7 +29,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Magma-Mephit (Akt 1), Magma-Mephit (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +3, Stärke +1, Übung in Einschüchtern, Vorteil bei Würfen auf Einschüchtern
-- **Erhaltene Fähigkeiten**: Raserei, Schlag der Raserei, Zornesschrei
+- **Erhaltene Fähigkeiten**: Schlag der Raserei, Raserei
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schlagring der Raserei, Sturmohrring, Salzwasserflasche
 
 ## Sequenz 7 — Seefahrer
@@ -40,7 +40,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Höherer Zombie (Akt 2), Wiederhergestellter Duellant (Akt 2)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +4, Resistent gegen Blitzschaden., Resistent gegen Kälteschaden., Geübt: Überleben, Vorteil bei Würfen auf Wahrnehmung
-- **Erhaltene Fähigkeiten**: Waffen aus Wasser und Wind, Wasserpeitsche, Rückenwind, Die Strömung reiten
+- **Erhaltene Fähigkeiten**: Waffen aus Wasser und Wind, Wasserpeitsche, Rückenwind
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Gebrüll des Donnergottes, Sextant des Seefahrers, Gezeiten-Entermesser
 
 ## Sequenz 6 — Windgesegneter
@@ -50,8 +50,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Hochprozentiger Schnaps
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Fidelian Uttermask (Akt 3), Faust Equidna (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +7, Spiritualität +4, Sprungweite ×1.5, Resistent gegen Schallschaden, Geübt: Akrobatik, Vorteil bei Würfen auf Akrobatik
-- **Erhaltene Fähigkeiten**: Luftpolster, Den Wind reiten, Wegblasen, Windklinge
+- **Körperliche Veränderungen**: Trefferpunktemaximum +7, Spiritualität +4, Bonusaktion +1, Sprungweite ×1.5, Resistent gegen Schallschaden, Geübt: Akrobatik, Vorteil bei Würfen auf Akrobatik
+- **Erhaltene Fähigkeiten**: Luftpolster, Den Wind reiten, Windklinge, Böe
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Windglocken-Umhang, Sturmvogelfeder, Segeltuchweste
 
 ## Sequenz 5 — Ozeansänger
@@ -62,7 +62,7 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wasserelementar (Akt 3), Zombie (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +4, Tragekapazität ×1.25, Konstitution +1, Geübt: Auftreten, Vorteil bei Würfen auf Überzeugen
-- **Erhaltene Fähigkeiten**: Blitze herbeirufen, Lied des Meeres, Donnerndes Brüllen, Missklang, Lied der Behändigkeit
+- **Erhaltene Fähigkeiten**: Blitze herbeirufen, Donnerndes Brüllen, Lied der Behändigkeit, Lied des Meeres
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Harfensaite des Sängers, Donnerschlägel, Korallenkrone
 
 ## Sequenz 4 — Katastrophen-Oberpriester
@@ -72,8 +72,8 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Magensaft eines Wals
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Luftelementar (Akt 3), Manip Nestor (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +4, Zauberrettungs-SG +1, Geübt: Naturkunde, Würfe auf Einschüchtern +2
-- **Erhaltene Fähigkeiten**: Sturm beschwören, Tornado, Flutwelle, Silberne Blitzbarriere, Katastrophe der Erde
+- **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +4, Aktionen +1, Zauberrettungs-SG +1, Geübt: Naturkunde, Würfe auf Einschüchtern +2
+- **Erhaltene Fähigkeiten**: Sturm beschwören, Flutwelle, Erdbeben, Lavaausbruch
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sturmgötzenbild, Flutwellen-Dreizack, Robe aus Wracksegel
 
 ## Sequenz 3 — Meereskönig
@@ -83,6 +83,6 @@ Gruppe: Zuschauer · Lobsänger · Seemann · Leser · Geheimnisbittsteller
 - **Nebenzutat**: Reißzahn eines Tiefsee-Pythons
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wasser-Myrmidone (Akt 3), Schwarzer Panzerhandschuh Indora Ralston (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +5, Gewichtsklasse +1 (schwerer zu stoßen), Stärke +1
-- **Erhaltene Fähigkeiten**: Hurrikan, Blitzwald, Überschallknall
+- **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +5, Gewichtsklasse +1 (schwerer zu stoßen), Stärke +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
+- **Erhaltene Fähigkeiten**: Blitzwald, Hurrikan, Überschallknall
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Krone der Gezeiten, Abgrundanker, Blitzgezeichnetes Auge

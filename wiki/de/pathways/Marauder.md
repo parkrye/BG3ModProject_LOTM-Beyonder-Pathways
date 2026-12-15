@@ -18,7 +18,7 @@ Gruppe: Seher · Lehrling · Dieb
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Folterknecht Spike (Akt 1), Barton (Akt 1), Garias (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +5, Vorteil bei Würfen auf Fingerfertigkeit, Initiative +1, Geübt: Fingerfertigkeit, Würfe auf Fingerfertigkeit +2, Schwäche: Tragekapazität ×0.9
-- **Erhaltene Fähigkeiten**: Augen und Hände des Diebes, Plündern, Messerkunst, Flinke Füße
+- **Erhaltene Fähigkeiten**: Augen und Hände des Diebes, Plündern
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Taschendieb-Handschuhe, Lautlose Schuhe, Ring eines unbekannten Besitzers
 
 ## Sequenz 8 — Schwindler
@@ -28,8 +28,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Fremde Tränen
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Buthir (Akt 1), Fezzerk (Akt 1)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Vorteil bei Würfen auf Täuschen, Geübt: Täuschen, Würfe auf Täuschen +2
-- **Erhaltene Fähigkeiten**: Gedanken fehlleiten, Schwindel, Flinke Hände
+- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Geschicklichkeit +1, Vorteil bei Würfen auf Täuschen, Geübt: Täuschen, Würfe auf Täuschen +2
+- **Erhaltene Fähigkeiten**: Gedanken fehlleiten
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Abgetrennter Finger, Gezinkte Würfel, Zungenförmiger Silberanhänger
 
 ## Sequenz 7 — Kryptologe
@@ -39,8 +39,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Blut einer Sphinx
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Schattenverfluchter Zwerg (Akt 2), Schattenverfluchter Mensch (Akt 2)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Vorteil bei Würfen auf Nachforschungen, Vorteil bei Würfen auf Heimlichkeit, Übung in Nachforschungen, Würfe auf Nachforschungen +2
-- **Erhaltene Fähigkeiten**: Entschlüsselung, Phantomdoppelgänger, Phantomschmerz, Illusionäre Tarnung
+- **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Bonusaktion +1, Vorteil bei Würfen auf Nachforschungen, Vorteil bei Würfen auf Heimlichkeit, Übung in Nachforschungen, Würfe auf Nachforschungen +2
+- **Erhaltene Fähigkeiten**: Entschlüsselung, Phantomdoppelgänger, Blößen entschlüsselt, Illusionäre Tarnung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Chiffrierbrille, Gespaltene Spiegelscherbe, Nebelumhang
 
 ## Sequenz 6 — Feuerdieb
@@ -61,8 +61,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Blut einer traumfressenden Ratte
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Olfaith Olumssdottir (Akt 3), Höllenfeuer-Wächter (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Vorteil bei Rettungswürfen auf Intelligenz, Geübt: Motiv erkennen, Würfe auf Heimlichkeit +2
-- **Erhaltene Fähigkeiten**: Gedanken stehlen, Traumeinpflanzung, Vergessen
+- **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Intelligenz +1, Vorteil bei Rettungswürfen auf Intelligenz, Geübt: Motiv erkennen, Würfe auf Heimlichkeit +2
+- **Erhaltene Fähigkeiten**: Qualraub, Gedanken stehlen, Traumeinpflanzung, Qual abwälzen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Traumnetz-Stirnreif, Gedankenglas, Schleier des Vergessens
 
 ## Sequenz 4 — Parasit
@@ -72,8 +72,8 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Sekret eines Bösen Puppeninsekts
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Rachsüchtiger Cambion (Akt 3), Faust-Heiler Pagnola (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Bereich für Kritische Treffer +1, Initiative +2, Geübt: Überzeugen, Würfe auf Heimlichkeit +2
-- **Erhaltene Fähigkeiten**: Körperraub, Parasitieren, Lebenskraftraub
+- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Aktionen +1, Bereich für Kritische Treffer +1, Initiative +2, Geübt: Überzeugen, Würfe auf Heimlichkeit +2
+- **Erhaltene Fähigkeiten**: Körperraub, Parasitieren, Feind parasitieren
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Blutegelring, Maske des fremden Gesichts, Rückgratatmende Lederkleidung
 
 ## Sequenz 3 — Mentor der Täuschung
@@ -83,6 +83,6 @@ Gruppe: Seher · Lehrling · Dieb
 - **Nebenzutat**: Myzel-Leichentuch eines lästerlichen Priesters
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Phase (Akt 3), Unheiliger Assassine Rycke (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Vorteil bei Rettungswürfen auf Weisheit, Zauberrettungs-SG +1
+- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Vorteil bei Rettungswürfen auf Weisheit, Zauberrettungs-SG +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Gesetze täuschen, Große Täuschung, Fehleinschätzung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Falsche Krone, Schiefe Waage, Rückbeißender Krummsäbel

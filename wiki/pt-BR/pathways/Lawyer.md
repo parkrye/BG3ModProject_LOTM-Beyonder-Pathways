@@ -18,7 +18,7 @@ Grupo: Advogado · Árbitro
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Lur Jox (Ato 1), Guarda de Pedra Kur (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +5, Vantagem em testes de Persuasão, Iniciativa +1, Proficiência em Persuasão, Vantagem em testes de Intuição, Fraqueza: Desvantagem em testes de Preparo Físico
-- **Habilidades obtidas**: Brecha na Ordem, Objeção, Brecha Legal, Refutação, Eloquência
+- **Habilidades obtidas**: Brecha na Ordem, Objeção, Refutação
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Pena Caçadora de Brechas, Prendedor de Gravata Língua de Prata, Anel da Alegação
 
 ## Sequência 8 — Bárbaro
@@ -29,7 +29,7 @@ Grupo: Advogado · Árbitro
 - **Vendido em**: Comerciante da entrada do Santuário Esmeralda, Alquimista da Colônia Miconídea
 - **Característica Beyonder de (Beyonders fixos)**: Nere (Tirano) (Ato 1), Noviço Grumm (Ato 1), Sargento Thrinn (Ato 1)
 - **Mudanças no corpo**: Pontos de vida máximos +2, Espiritualidade +4, Força +1, Vantagem em testes de Intimidação, Proficiência em Preparo Físico, Testes de Intimidação +2
-- **Habilidades obtidas**: Resiliência Bárbara, Corpo Selvagem, Esmagamento Selvagem, Rugido do Bárbaro
+- **Habilidades obtidas**: Resiliência Bárbara, Corpo Selvagem
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Mão do Medo, Colar de Presas, Faixa do Rugido
 
 ## Sequência 7 — Subornador
@@ -39,8 +39,8 @@ Grupo: Advogado · Árbitro
 - **Ingrediente auxiliar**: Suco de Estramônio Dourado
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Espectro (Ato 2), Vingador Justicar (Ato 2)
-- **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Vantagem em testes de Manipulação, Proficiência em Manipulação, Testes de Persuasão +2
-- **Habilidades obtidas**: Suborno: Enfraquecer, Suborno: Encantar, Induzir Confiança, Suborno: Arrogância, Suborno: Vínculo
+- **Mudanças no corpo**: Pontos de vida máximos +3, Espiritualidade +5, Carisma +1, Vantagem em testes de Manipulação, Proficiência em Manipulação, Testes de Persuasão +2
+- **Habilidades obtidas**: Suborno: Enfraquecer, Suborno: Encantar, Suborno: Arrogância, Suborno: Vínculo
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Moeda Dourada, Livro-Caixa de Propinas, Luvas de Veludo
 
 ## Sequência 6 — Barão da Corrupção
@@ -50,8 +50,8 @@ Grupo: Advogado · Árbitro
 - **Ingrediente auxiliar**: Sangue de Babuíno de Rosto Humano
 - **Vendido em**: Quartel-mestre harpista da Estalagem Última Luz, Torres do Luar (Araj Oblodra)
 - **Característica Beyonder de (Beyonders fixos)**: Yurgir (Orthon) (Ato 2), Wobb (Ato 3), Vigia do Fogo Infernal (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, CD para resistir magia +1, Vantagem em salvaguardas de Carisma, Proficiência em Intimidação, Testes de Intuição +2
-- **Habilidades obtidas**: Distorção: Trajetória, Distorção: Selo, Distorção: Discurso, Corrupção
+- **Mudanças no corpo**: Pontos de vida máximos +4, Espiritualidade +5, Ação bônus +1, CD para resistir magia +1, Vantagem em salvaguardas de Carisma, Proficiência em Intimidação, Testes de Intuição +2
+- **Habilidades obtidas**: Distorção: Trajetória, Distorção: Discurso, Corrupção
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Anel de Sinete Podre, Meia-Máscara Retorcida, Espada Enferrujada do Barão
 
 ## Sequência 5 — Mentor da Desordem
@@ -72,8 +72,8 @@ Grupo: Advogado · Árbitro
 - **Ingrediente auxiliar**: Unhas da Sombra Fantasma de Rosto Felino
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Cambion Vingativo (Ato 3), Punho de Bane Gudrun (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Resistência a dano Necrótico, Proficiência em História, Testes de Intimidação +2
-- **Habilidades obtidas**: Doação, Arremessar Suborno, Explorar, Amplificar, Distorcer Medida
+- **Mudanças no corpo**: Pontos de vida máximos +5, Espiritualidade +5, Ações +1, Resistência a dano Necrótico, Proficiência em História, Testes de Intimidação +2
+- **Habilidades obtidas**: Explorar, Amplificar, Distorcer Medida
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Brasão do Conde Caído, Luvas da Concessão, Monóculo de Medição
 
 ## Sequência 3 — Arcanista Frenético
@@ -83,6 +83,6 @@ Grupo: Advogado · Árbitro
 - **Ingrediente auxiliar**: Dentes de Homem-Macaco Violento
 - **Vendido em**: Machado Dançarino de Danthelon, Sortidos Encantados
 - **Característica Beyonder de (Beyonders fixos)**: Gortash (Senhor da Tirania) (Ato 3), Coveiro Karcen (Ato 3), Manopla Negra Uva (Ato 3)
-- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, CD para resistir magia +1
+- **Mudanças no corpo**: Pontos de vida máximos +6, Espiritualidade +6, CD para resistir magia +1, Todas as fraquezas das Sequências deste caminho desaparecem
 - **Habilidades obtidas**: Frenesi, Inversão de Regras, Veredito dos Caídos
 - **Artefatos selados (com inimigos Beyonder desta sequência)**: Tambor do Frenesi, Fetiche do Veredito Decaído, Pelego do Xamã

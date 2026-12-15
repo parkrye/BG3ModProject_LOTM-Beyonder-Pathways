@@ -17,8 +17,8 @@ Grupo: Criminal · Prisionero
 - **Ingrediente auxiliar**: Sangre de perro salvaje
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Torgga (Acto 1), Karad (Acto 1)
-- **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Ventaja en pruebas de Engaño, Ventaja en las pruebas de Sigilo, Competencia con Juego de manos, Pruebas de Sigilo +2, Debilidad: Desventaja en las tiradas de salvación de Sabiduría (Deseo)
-- **Habilidades obtenidas**: Instinto criminal, Maestría con armas, Pincho, Acechar, Amenazar
+- **Cambios corporales**: Puntos de golpe máximos +4, Espiritualidad +4, Ventaja en pruebas de Engaño, Ventaja en las pruebas de Sigilo, Competencia con Juego de manos, Pruebas de Sigilo +2, Debilidad: Desventaja en salvaciones de Sabiduría
+- **Habilidades obtenidas**: Instinto criminal, Maestría con armas, Amenazar
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Pincho de manga, Capucha de callejón, Puño americano tachonado
 
 ## Secuencia 8 — Ángel de Alas Rotas
@@ -28,8 +28,8 @@ Grupo: Criminal · Prisionero
 - **Ingrediente auxiliar**: Sangre del Rey Rata
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Dror Ragzlin (Acto 1), Osgo escuálido (Acto 1), Rana aturdida (Acto 1)
-- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +3, Ventaja en pruebas de Intimidación, Competencia en Engaño, Pruebas de Engaño +2
-- **Habilidades obtenidas**: Caída, Marca de la depravación, Gracia caída
+- **Cambios corporales**: Puntos de golpe máximos +5, Espiritualidad +3, Fuerza +1, Ventaja en pruebas de Intimidación, Competencia en Engaño, Pruebas de Engaño +2
+- **Habilidades obtenidas**: Preparar ponzoña, Lanzar niebla venenosa
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Halo roto, Pluma chamuscada, Anillo rosario del pecador
 
 ## Secuencia 7 — Asesino en Serie
@@ -39,8 +39,8 @@ Grupo: Criminal · Prisionero
 - **Ingrediente auxiliar**: Sangre de buitre devorador de hombres
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Jefe kuo-toa maldito (Acto 2), Mami (Acto 2)
-- **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +4, Rango de crítico +1, Competencia en Supervivencia, Pruebas de Sigilo +2
-- **Habilidades obtenidas**: Olor a sangre, Asesinato, Designar presa, Carnicería
+- **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +4, Acción adicional +1, Rango de crítico +1, Competencia en Supervivencia, Pruebas de Sigilo +2
+- **Habilidades obtenidas**: Impulso asesino, Desprecio al débil, Buscar víctima, Acecho
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Marca de la depravación, Cuchilla del asesino, Collar de trofeos
 
 ## Secuencia 6 — Diablo
@@ -51,7 +51,7 @@ Grupo: Criminal · Prisionero
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Blunt Skuncher (Acto 3), Calavera de Bhaal Blythe (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +7, Espiritualidad +4, Resistente al daño de fuego, Fuerza +1, Visión en la oscuridad 18 m, Competencia en Conocimiento arcano, Pruebas de Intimidación +2
-- **Habilidades obtenidas**: Fuego infernal, Oscuridad abisal, Lengua del Diablo, Forma de Diablo, Rito sacrificial
+- **Habilidades obtenidas**: Fuego infernal, Oscuridad abisal, Lengua inmunda: Ralentizar, Forma de Diablo
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cuernos de fuego infernal, Globo ocular abisal, Armadura de piel de demonio
 
 ## Secuencia 5 — Apóstol del Deseo
@@ -62,7 +62,7 @@ Grupo: Criminal · Prisionero
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Helsik (Agente del diablo) (Acto 3), Invocador de Bhaal Hivune (Acto 3), Arpista Glist (Acto 3), Puño Ghainemeir (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +8, Espiritualidad +4, Ventaja en pruebas de Persuasión, CD de salvación de conjuros +1, Competencia en Persuasión, Pruebas de Persuasión +2
-- **Habilidades obtenidas**: Incitar el deseo, Susurro de la codicia, Ola de tentación
+- **Habilidades obtenidas**: Incitar el deseo, Sombra del Deseo
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Colgante del cáliz del deseo, Anillo de oro de la codicia, Guantes de terciopelo del tentador
 
 ## Secuencia 4 — Demonio
@@ -72,8 +72,8 @@ Grupo: Criminal · Prisionero
 - **Ingrediente auxiliar**: Sangre de demonio del deseo
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Sarevok Anchev (Elegido de Bhaal) (Acto 3), Cambion vengativo (Acto 3), Lo que Acecha (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +10, Espiritualidad +4, Resistente al daño de veneno, Rango de crítico +1, Competencia en Intimidación, Ventaja en pruebas de Perspicacia
-- **Habilidades obtenidas**: Depravación, Dominación del Demonio, Control de la sangre y los fluidos
+- **Cambios corporales**: Puntos de golpe máximos +10, Espiritualidad +4, Acciones +1, Resistente al daño de veneno, Rango de crítico +1, Competencia en Intimidación, Ventaja en pruebas de Perspicacia
+- **Habilidades obtenidas**: Carne del Demonio, Depravación, Dominación, Contaminación abisal
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Hacha del infernal, Vial lleno de sangre, Corona cornuda del tirano
 
 ## Secuencia 3 — Farfullador
@@ -83,6 +83,6 @@ Grupo: Criminal · Prisionero
 - **Ingrediente auxiliar**: Fluidos corporales de diablo de la palabra
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Inatra la Escurridiza (Acto 3), Asesino Impío Mitchia (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +12, Espiritualidad +5, CD de salvación de conjuros +1
-- **Habilidades obtenidas**: Farfulla, Pacto del Diablo, Palabra de corrupción
+- **Cambios corporales**: Puntos de golpe máximos +12, Espiritualidad +5, CD de salvación de conjuros +1, Desaparecen todas las debilidades de las Secuencias de este camino
+- **Habilidades obtenidas**: Farfulla, Pacto del Diablo, Palabra de corrupción, Lengua inmunda: Muerte
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Lengua de plata del Farfullador, Anillo firmado con sangre, Manto abisal

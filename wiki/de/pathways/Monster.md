@@ -17,8 +17,8 @@ Gruppe: Monster
 - **Nebenzutat**: Gewöhnliches vierblättriges Kleeblatt
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Raufbold Brek (Akt 1), Goblin-Frömmler (Akt 1)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +1, Spiritualität +6, Initiative +2, Vorteil bei Würfen auf Wahrnehmung, Geübt: Wahrnehmung, Vorteil bei Würfen auf Motiv erkennen, Schwäche: Nachteil bei Rettungswürfen auf Stärke
-- **Erhaltene Fähigkeiten**: Schicksalswert, Glücksspanne, Blick in die Zukunft, Berührung des Glücks, Unheilvolle Ahnung, Pfeil des Unglücks
+- **Körperliche Veränderungen**: Trefferpunktemaximum +1, Spiritualität +10, Initiative +5, Vorteil bei Würfen auf Wahrnehmung, Geübt: Wahrnehmung, Vorteil bei Würfen auf Motiv erkennen, Schwäche: Nachteil bei Rettungswürfen auf Stärke
+- **Erhaltene Fähigkeiten**: Schicksalswert, Glücksspanne, Unheilsgespür, Abnorme Eingebung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Gesprungener Kompass, Vierblatt-Medaillon, Krähenfederring
 
 ## Sequenz 8 — Maschine
@@ -28,8 +28,8 @@ Gruppe: Monster
 - **Nebenzutat**: Blut eines jungen Einhorns
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Minotaurus (Akt 1), Minotaurus (Akt 1)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +1, Spiritualität +5, Rüstungsklasse +1, Resistent gegen Blitzschaden., Übung in Nachforschungen, Vorteil bei Würfen auf Arkane Kunde
-- **Erhaltene Fähigkeiten**: Maschinenpräzision, Präzise Berechnung, Wahrscheinlichkeitsrechnung, Präziser Schlag
+- **Körperliche Veränderungen**: Trefferpunktemaximum +1, Spiritualität +5, Aktionen +1, Rüstungsklasse +1, Resistent gegen Blitzschaden., Übung in Nachforschungen, Vorteil bei Würfen auf Arkane Kunde
+- **Erhaltene Fähigkeiten**: Maschinenpräzision, Präzise Berechnung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Messing-Abakus, Zahnrad-Monokel, Pendeltaschenuhr
 
 ## Sequenz 7 — Glückspilz
@@ -39,8 +39,8 @@ Gruppe: Monster
 - **Nebenzutat**: Blut einer Silberaugen-Schlange
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Papi (Akt 2), Hündchen (Akt 2)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +6, Alle Rettungswürfe +1, Geübt: Fingerfertigkeit, Vorteil bei Würfen auf Überzeugen
-- **Erhaltene Fähigkeiten**: Glücklicher Zufall, Glück im Voraus, Glückstreffer, Münze des Schicksals
+- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +6, Charisma +1, Alle Rettungswürfe +1, Geübt: Fingerfertigkeit, Vorteil bei Würfen auf Überzeugen
+- **Erhaltene Fähigkeiten**: Glücklicher Zufall, Glück im Voraus, Glückstreffer, Glückstreffer: Schicksal verbrauchen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Wahrscheinlichkeitswürfel, Zweiseitige Silbermünze, Verkehrt angeschlagenes Hufeisen
 
 ## Sequenz 6 — Unheilspriester
@@ -50,8 +50,8 @@ Gruppe: Monster
 - **Nebenzutat**: Blut eines einäugigen weißen Stiers
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Funglesby (Akt 3), Faust Lochan (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +6, Zauberrettungs-SG +1, Geübt: Religion, Vorteil bei Würfen auf Einschüchtern
-- **Erhaltene Fähigkeiten**: Unheilsurteil, Geistessturm, Unheil herbeiführen
+- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +6, Bonusaktion +1, Zauberrettungs-SG +1, Geübt: Religion, Vorteil bei Würfen auf Einschüchtern
+- **Erhaltene Fähigkeiten**: Unheilsurteil, Unheil herbeiführen, Geistessturm
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Glöckchen des Unheils, Sturmlinse, Spiegelscherben-Umhang
 
 ## Sequenz 5 — Gewinner
@@ -62,7 +62,7 @@ Gruppe: Monster
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Faust Smithwynn (Akt 3), Stahlwächter (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +6, Angriffswürfe +1, Bereich für Kritische Treffer +1, Geübt: Überzeugen, Vorteil bei Würfen auf Athletisch
-- **Erhaltene Fähigkeiten**: Knappes Entkommen, Schicksalseingriff, Schicksalseingriff: Auto, Sieg verkünden, Glück teilen, Gunst des Gewinners
+- **Erhaltene Fähigkeiten**: Knappes Entkommen, Wahrscheinlichkeitsverzerrung, Wahrscheinlichkeitsverzerrung: Automatisch, Glück teilen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Leuchtender Lorbeerkranz, Triumphdolch, Goldfaden des Glücks
 
 ## Sequenz 4 — Unglücksmagier
@@ -72,7 +72,7 @@ Gruppe: Monster
 - **Nebenzutat**: Essenz eines Unglücksmagiers
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Katelyn Lerskin (Akt 3), Faust-Heiler Phanellis (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +6, Alle Rettungswürfe +1, Geübt: Arkane Kunde, Vorteil bei Würfen auf Täuschen
+- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +6, Charisma +1, Alle Rettungswürfe +1, Geübt: Arkane Kunde, Vorteil bei Würfen auf Täuschen
 - **Erhaltene Fähigkeiten**: Kette des Unglücks, Feld des Verhängnisses, Unglück übertragen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Sargnagelring, Umhang der schwarzen Katze, Sündenbockpuppe
 
@@ -83,6 +83,6 @@ Gruppe: Monster
 - **Nebenzutat**: Essenz eines Chaoswandlers
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Faust Ivarus (Akt 3), Stahlwächter (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +7, Zauberrettungs-SG +1
-- **Erhaltene Fähigkeiten**: Feld des Chaos, Schicksalsumkehr, Chaosschlag
+- **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +7, Zauberrettungs-SG +1, Schicksalseingriff (Spiritualität → Schicksal · keine Aktion), Alle Schwächen der Sequenzen dieses Pfades verschwinden
+- **Erhaltene Fähigkeiten**: Schicksalsumkehr
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Wandelwürfel, Rückwärtsrinnende Sanduhr, Kaleidoskophelm

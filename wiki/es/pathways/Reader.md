@@ -18,7 +18,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Rastreador goblin (Acto 1), Rastreador goblin (Acto 1)
 - **Cambios corporales**: Espiritualidad +7, Ventaja en pruebas de Historia, Ventaja en pruebas de Investigación, Competencia en Historia, Pruebas de Investigación +2, Debilidad: Desventaja en pruebas de Atletismo
-- **Habilidades obtenidas**: Conjuros del Erudito, Lectura rápida, Señalar debilidad, Compartir conocimiento, Golpear la debilidad
+- **Habilidades obtenidas**: Conjuros del Erudito, Lectura rápida, Memoria
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Lupa de lectura rápida, Plumín de anotaciones al margen, Ficha de debilidades
 
 ## Secuencia 8 — Estudiante de Raciocinio
@@ -39,8 +39,8 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Sangre de naga de seis brazos
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Azotamentes (Acto 2), Azotamentes (Acto 2)
-- **Cambios corporales**: Espiritualidad +7, Ventaja en pruebas de Conocimiento arcano, Inteligencia +1, Competencia en Conocimiento arcano, Pruebas de Historia +2
-- **Habilidades obtenidas**: Artes marciales del Detective, Barrera del conocimiento, Golpe de conocimiento, Postura defensiva, Encontrar el hueco, Golpe de conocimiento: barrido
+- **Cambios corporales**: Espiritualidad +7, Ventaja en pruebas de Conocimiento arcano, Inteligencia +1, Mejora de habilidades anteriores (Deducción · Consejo · Observación minuciosa · Lectura rápida · Conjuros del erudito), Competencia en Conocimiento arcano, Pruebas de Historia +2
+- **Habilidades obtenidas**: Artes marciales del Detective
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Tomo con tapas de hierro, Llave del archivo prohibido, Capa gris del bibliotecario
 
 ## Secuencia 6 — Polímata
@@ -50,8 +50,8 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Sangre de zorro rojo de cola blanca
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Mirie (Acto 3), Puño Osmund (Acto 3)
-- **Cambios corporales**: Espiritualidad +7, CD de salvación de conjuros +1, Ventaja en pruebas de Naturaleza, Competencia en Naturaleza, Pruebas de Conocimiento arcano +2
-- **Habilidades obtenidas**: Mimetismo, Análisis, Erudición, Lección magistral
+- **Cambios corporales**: Espiritualidad +7, CD de salvación de conjuros +1, Ventaja en pruebas de Naturaleza, Poder de la erudición (ataque · daño · CD de conjuros según conjuros aprendidos), Competencia en Naturaleza, Pruebas de Conocimiento arcano +2
+- **Habilidades obtenidas**: Mimetismo, Erudición, Poder de la erudición, Análisis
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Gafas multifocales, Tiza inagotable, Anillo de fe de erratas
 
 ## Secuencia 5 — Mentor del Misticismo
@@ -61,7 +61,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Escamas de dragón de latón joven
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Rull (Acto 3), Vigilante de Acero (Acto 3)
-- **Cambios corporales**: Espiritualidad +7, Iniciativa +2, Competencia en Religión, Pruebas de Investigación +2, Debilidad: Desventaja en las tiradas de salvación de Fuerza
+- **Cambios corporales**: Espiritualidad +7, Acción adicional +1, Iniciativa +2, Competencia en Religión, Pruebas de Investigación +2, Debilidad: Desventaja en salvaciones de Fuerza
 - **Habilidades obtenidas**: Arte arcano: estallido de conocimiento, Arte arcano: bloqueo de concepto, Arte arcano: cadenas de maná
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Cartilla encadenada, Guantes de tinta selladora, Capa de hojas sueltas
 
@@ -72,8 +72,8 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Sangre de dragón de latón adulto
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Pumler Grejit (Acto 3), Puño Sanador Madstene (Acto 3)
-- **Cambios corporales**: Espiritualidad +7, Ventaja en salvaciones de Sabiduría, CD de salvación de conjuros +1, Competencia en Perspicacia, Ventaja en pruebas de Percepción
-- **Habilidades obtenidas**: Profecía, Visión del futuro, Perdición profetizada
+- **Cambios corporales**: Espiritualidad +7, Acciones +1, Ventaja en salvaciones de Sabiduría, CD de salvación de conjuros +1, Competencia en Perspicacia, Ventaja en pruebas de Percepción
+- **Habilidades obtenidas**: Profecía, Visión del futuro, Profecía funesta
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Pergamino de profecía, Pluma que escribe la perdición, Anillo de reloj de arena que se rebobina
 
 ## Secuencia 3 — Conocedor
@@ -83,6 +83,6 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Savia del Gran Árbol de la Perdición Escrita
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Zombi (Acto 3), Guantelete negro Greyward (Acto 3)
-- **Cambios corporales**: Espiritualidad +8, Inteligencia +1, Debilidad: Desventaja en salvaciones de Destreza
+- **Cambios corporales**: Espiritualidad +8, Inteligencia +1, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Cognición: todas las debilidades, Palanca del mundo, Percibir leyes
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Ojo de cristal de la cognición, Códice de las leyes, Anillo de palanca

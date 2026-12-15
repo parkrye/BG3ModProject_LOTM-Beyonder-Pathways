@@ -18,7 +18,7 @@ Group: Lawyer · Arbiter
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Sharp-Eye (Act 1), Bellar (Act 1)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Advantage on Intimidation checks, Advantage on Wisdom saves, Persuasion Proficiency, Advantage on Insight checks, Weakness: Disadvantage on Deception checks
-- **Abilities gained**: Toughness, Mediate, Accuse, Authority, Rebuke
+- **Abilities gained**: Toughness, Arbiter's Dignity, Mediate, Accuse
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Mediator's Armband, Gavel Ring, Courtroom Gloves
 
 ## Sequence 8 — Sheriff
@@ -28,8 +28,8 @@ Group: Lawyer · Arbiter
 - **Supplementary ingredient**: Silver War Bear's Blood
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Crèche Captain (Githyanki) (Act 1), Animated Armour (Act 1), Animated Armour (Act 1)
-- **Body changes**: Maximum Hit Points +5, Spirituality +4, Armour Class +1, Investigation proficiency, Advantage on Perception checks
-- **Abilities gained**: Jurisdiction Zone, Tracking, Vigilance
+- **Body changes**: Maximum Hit Points +5, Spirituality +4, Charisma +1, Armour Class +1, Investigation proficiency, Advantage on Perception checks
+- **Abilities gained**: Vigilance, Jurisdiction Zone
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Mind Whip, Patrol Lantern, Sheriff's Boots
 
 ## Sequence 7 — Interrogator
@@ -50,8 +50,8 @@ Group: Lawyer · Arbiter
 - **Supplementary ingredient**: Strange-Patterned Giant Tiger's Teeth
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Moonrise Towers Warden (Act 2), Justiciar Crusader Nightmist (Act 3), Fist Meadows (Act 3)
-- **Body changes**: Maximum Hit Points +7, Spirituality +5, Spell save DC +1, Immune to Charmed, History Proficiency, Advantage on Persuasion checks
-- **Abilities gained**: Judgment, Acquittal, Fine
+- **Body changes**: Maximum Hit Points +7, Spirituality +5, Bonus Action +1, Spell Save DC +1, Immune to Charmed, History Proficiency, Advantage on Persuasion checks
+- **Abilities gained**: Verdict
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Judge's Robe, Hammer of Judgment, Acquittal Scroll
 
 ## Sequence 5 — Disciplinary Paladin
@@ -62,8 +62,8 @@ Group: Lawyer · Arbiter
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Breva Brightmoon (Act 3), Fist of Bane Bagdog (Act 3)
 - **Body changes**: Maximum Hit Points +8, Spirituality +5, Armour Class +1, Athletics Proficiency, Intimidation checks +2
-- **Abilities gained**: Disciplinary Strike, Pursuing Discipline, Punishment
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Gauntlet of Discipline, Disciplinary Paladin's Cuirass, Pursuit Spurs
+- **Abilities gained**: Discipline, Pursuing Discipline
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Gauntlet of Discipline, Disciplinary Paladin's Cuirass
 
 ## Sequence 4 — Imperative Mage
 
@@ -72,9 +72,9 @@ Group: Lawyer · Arbiter
 - **Supplementary ingredient**: Mask Elf's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Veteran Gish Zhendila (Act 3), Fist of Bane Anouk (Act 3)
-- **Body changes**: Maximum Hit Points +10, Spirituality +5, Advantage on Charisma saves, Arcana Proficiency, Advantage on History checks
+- **Body changes**: Maximum Hit Points +10, Spirituality +5, Actions +1, Advantage on Charisma saves, Arcana Proficiency, Advantage on History checks
 - **Abilities gained**: Law Enforcement, Mass Judgment, Deprive, Erase Distance
-- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Law Code Fragment, Shackle of Deprivation, Mantle of Precedent
+- **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Pursuit Spurs, Law Code Fragment, Shackle of Deprivation, Mantle of Precedent
 
 ## Sequence 3 — Chaos Hunter
 
@@ -83,6 +83,6 @@ Group: Lawyer · Arbiter
 - **Supplementary ingredient**: Bronze Elf's Hair
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Ch'r'ai Har'rak (Act 3), Black Gauntlet Ifran (Act 3)
-- **Body changes**: Maximum Hit Points +12, Spirituality +6, Spell save DC +1
+- **Body changes**: Maximum Hit Points +12, Spirituality +6, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Grand Deprivation, Chaos Execution, Restore Order
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Greatsword of Execution, Bell of Order, Chaos Hunter's Helm

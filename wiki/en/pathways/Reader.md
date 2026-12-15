@@ -18,7 +18,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Goblin Tracker (Act 1), Goblin Tracker (Act 1)
 - **Body changes**: Spirituality +7, Advantage on History checks, Advantage on Investigation checks, History Proficiency, Investigation checks +2, Weakness: Disadvantage on Athletics checks
-- **Abilities gained**: Scholar's Spells, Speed Reading, Point Out Weakness, Knowledge Sharing, Strike Weakness
+- **Abilities gained**: Scholar's Spells, Speed Reading, Memory
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Speed-Reading Lens, Marginalia Nib, Weakness Index Card
 
 ## Sequence 8 — Student of Ratiocination
@@ -39,8 +39,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Six-Armed Naga's Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Mind Flayer (Act 2), Mind Flayer (Act 2)
-- **Body changes**: Spirituality +7, Advantage on Arcana checks, Intelligence +1, Arcana Proficiency, History checks +2
-- **Abilities gained**: Detective's Martial Arts, Barrier of Knowledge, Strike of Knowledge, Defensive Stance, Find the Gap, Strike of Knowledge: Sweep
+- **Body changes**: Spirituality +7, Advantage on Arcana checks, Intelligence +1, Earlier abilities empowered (Deduction · Advice · Scrutiny · Speed Reading · Scholar's Spells), Arcana Proficiency, History checks +2
+- **Abilities gained**: Detective's Martial Arts
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Iron-Bound Tome, Forbidden Archive Key, Librarian's Grey Cloak
 
 ## Sequence 6 — Polymath
@@ -50,8 +50,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: White-Tailed Red Fox's Blood
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Mirie (Act 3), Fist Osmund (Act 3)
-- **Body changes**: Spirituality +7, Spell save DC +1, Advantage on Nature checks, Nature Proficiency, Arcana checks +2
-- **Abilities gained**: Mimicry, Analysis, Erudition, Lecture
+- **Body changes**: Spirituality +7, Spell Save DC +1, Advantage on Nature checks, Power of Erudition (spell attack · damage · DC per spells learned), Nature Proficiency, Arcana checks +2
+- **Abilities gained**: Mimicry, Erudition, Power of Erudition, Analysis
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Multifocal Glasses, Endless Chalk, Errata Ring
 
 ## Sequence 5 — Mysticism Magister
@@ -61,7 +61,7 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Young Brass Dragon's Scales
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Rull (Act 3), Steel Watcher (Act 3)
-- **Body changes**: Spirituality +7, Initiative +2, Religion Proficiency, Investigation checks +2, Weakness: Disadvantage on Strength Saving Throws
+- **Body changes**: Spirituality +7, Bonus Action +1, Initiative +2, Religion Proficiency, Investigation checks +2, Weakness: Disadvantage on Strength saves
 - **Abilities gained**: Arcane Art: Knowledge Burst, Arcane Art: Concept Lock, Arcane Art: Mana Chains
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Chained Primer, Sealing Ink Gloves, Loose-Leaf Cloak
 
@@ -72,8 +72,8 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Adult Brass Dragon's Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Pumler Grejit (Act 3), Fist Healer Madstene (Act 3)
-- **Body changes**: Spirituality +7, Advantage on Wisdom saves, Spell save DC +1, Insight Proficiency, Advantage on Perception checks
-- **Abilities gained**: Prophecy, Future Sight, Prophesied Doom
+- **Body changes**: Spirituality +7, Actions +1, Advantage on Wisdom saves, Spell Save DC +1, Insight Proficiency, Advantage on Perception checks
+- **Abilities gained**: Prophecy, Future Sight, Ominous Prophecy
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Prophecy Scroll, Doom-Writing Quill, Rewinding Hourglass Ring
 
 ## Sequence 3 — Cognizer
@@ -83,6 +83,6 @@ Group: Spectator · Bard · Sailor · Reader · Secrets Suppliant
 - **Supplementary ingredient**: Sap of the Greatwood of Written Doom
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Zombie (Act 3), Black Gauntlet Greyward (Act 3)
-- **Body changes**: Spirituality +8, Intelligence +1, Weakness: Disadvantage on Dexterity saves
+- **Body changes**: Spirituality +8, Intelligence +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Cognition: All Weaknesses, Lever of the World, Perceive Laws
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Glass Eye of Cognition, Codex of Laws, Lever Ring

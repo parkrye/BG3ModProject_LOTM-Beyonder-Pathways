@@ -18,7 +18,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Za'krug (Goblin Raid Captain) (Act 1), Tracker Slice (Act 1), Goblin Sharp-Eye (Act 1)
 - **Body changes**: Maximum Hit Points +6, Spirituality +4, Advantage on Athletics checks, Carrying capacity ×1.5, Athletics Proficiency, Athletics checks +2, Weakness: Disadvantage on Arcana checks, Disadvantage on Intelligence saves
-- **Abilities gained**: Combat Proficiency, Catch Breath, Combat Stance, Feint
+- **Abilities gained**: Combat Proficiency, Catch Breath
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Blood-Soaked Wraps, Worn Whetstone, Veteran's Helm
 
 ## Sequence 8 — Pugilist
@@ -29,7 +29,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Corsair Greymon (Duergar) (Act 1), Morghal (Act 1), Minotaur (Act 1)
 - **Body changes**: Maximum Hit Points +8, Spirituality +3, Strength +1, Jump distance ×1.25, Acrobatics Proficiency, Athletics checks +2
-- **Abilities gained**: Flurry, Grab and Throw, Takedown
+- **Abilities gained**: Grab and Throw, Flurry
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Proof of Glory, Iron Knuckles, Arena Champion's Sash
 
 ## Sequence 7 — Weapon Master
@@ -39,8 +39,8 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Supplementary ingredient**: Weapon Master's Essence
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Reconstituted Duellist (Act 2), Reconstituted Arcanist (Act 2)
-- **Body changes**: Maximum Hit Points +9, Spirituality +4, Armour Class +1, Sleight of Hand Proficiency, Advantage on Intimidation checks
-- **Abilities gained**: Weapon Unleash, Sweep, Flow of Battle
+- **Body changes**: Maximum Hit Points +9, Spirituality +4, Bonus Action +1, Armour Class +1, Sleight of Hand Proficiency, Advantage on Intimidation checks
+- **Abilities gained**: Sweep, Weapon Unleash, Flow of Battle
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sheath of a Hundred Blades, Sweeping Greatsword, Duelist's Cloak
 
 ## Sequence 6 — Dawn Paladin
@@ -51,7 +51,7 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Sentry Fredrichk (Act 3), Fist Brottor (Act 3)
 - **Body changes**: Maximum Hit Points +10, Spirituality +4, Resistant to Radiant Damage, Constitution +1, Religion Proficiency, Advantage on Persuasion checks
-- **Abilities gained**: Blade of Dawn, Storm of Light, Dawn, Dawn Armour
+- **Abilities gained**: Storm of Light, Dawn, Dawn Armour
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Dawn Scale Armour, Dawn-Imbued Hilt, Sunrise Helm
 
 ## Sequence 5 — Guardian
@@ -61,8 +61,8 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Supplementary ingredient**: Guardian's Essence
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Gujj (Act 3), Hellfire Watcher (Act 3)
-- **Body changes**: Maximum Hit Points +12, Spirituality +4, Armour Class +1, Weight class +1 (harder to push), Insight Proficiency, Advantage on Perception checks
-- **Abilities gained**: Indomitable, Oath of Protection, Guard Stance, Protect
+- **Body changes**: Maximum Hit Points +12, Spirituality +4, Actions +1, Armour Class +1, Weight class +1 (harder to push), Insight Proficiency, Advantage on Perception checks
+- **Abilities gained**: Indomitable, Oath of Protection, Guard Stance
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Guardian's Shield Boss, Ring of Oaths, Boots of the Steadfast
 
 ## Sequence 4 — Demon Hunter
@@ -83,6 +83,6 @@ Group: Sleepless · Corpse Collector · Warrior
 - **Supplementary ingredient**: Amber with a Trapped Ancient Insect
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Zombie (Act 3), Black Gauntlet Ignur (Act 3)
-- **Body changes**: Maximum Hit Points +18, Spirituality +5, Armour Class +1, Carrying capacity ×1.5
+- **Body changes**: Maximum Hit Points +18, Spirituality +5, Armour Class +1, Carrying capacity ×1.5, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Silver Blade, Mercury Form, Light Concealment
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Mercury Longsword, Mercury Heart, Silver Scale Cuirass

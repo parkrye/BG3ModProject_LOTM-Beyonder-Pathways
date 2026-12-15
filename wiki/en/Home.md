@@ -10,7 +10,7 @@ _**Spoiler warning**: contains sequence names and ingredients from the novel, an
 
 Reference wiki for the mod that brings 22 Beyonder pathways from *Lord of the Mysteries* into Baldur's Gate 3. Look things up whenever you need.
 
-- [Rules](Rules.md): potions, digestion, losing control, madness
+- [Rules](Rules.md): potions, digestion, madness
 - [Pathways & Sequences](Pathways.md): Sequence 9 → 3 for each pathway: ingredients, abilities, body changes
 - [Ingredients & Shops](Ingredients.md): shops, regional special ingredients, how to get formulas
 - [Beyonder Enemies](Beyonder-Enemies.md): bosses, guaranteed Beyonders, pathways per faction

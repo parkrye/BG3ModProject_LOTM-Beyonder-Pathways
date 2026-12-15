@@ -18,11 +18,11 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 | Fall | Ergebnis |
 |---|---|
 | Nächste Sequenz | Fähigkeitspaket (körperliche Veränderungen, Spiritualität, Fähigkeiten) + Sequenz-Passiv |
-| Gleiche oder niedrigere Sequenz | Nur etwas Spiritualität, mit Risiko auf dauerhaften Wahnsinn |
-| Sequenzen überspringen | Jede übersprungene Stufe erhöht das Risiko des Kontrollverlusts stark, dazu Risiko auf dauerhaften Wahnsinn |
-| Pfadwechsel | Nur in derselben Gruppe ab Sequenz 4 sicher; sonst Abstoßung der Charakteristik |
-| Kontrollverlust | Das Risiko steigt bei unvollständiger Verdauung, zu niedriger Stufe oder Überspringen. Du wirst zu einem feindlichen Monster; besiege es, um wieder zu dir zu kommen |
-| Zutaten roh schlucken | Hauptzutat: Verlust geistiger Gesundheit und dauerhafter Wahnsinn / Charakteristik: Kontrollverlust und dauerhafter Wahnsinn |
+| Gleiche oder niedrigere Sequenz | Nur etwas Spiritualität. Leichtes Vermischen: mittlerer Wahnsinn Stufe 2 + dauerhafter Wahnsinn |
+| Sequenzen überspringen | Eine Stufe: mittlerer Wahnsinn Stufe 2; zwei oder mehr: schwerer Wahnsinn Stufe 2. Dazu ein dauerhafter Wahnsinn |
+| Pfadwechsel | Benachbarter Pfad (gleiche Gruppe, ab Sequenz 4): mittlerer Wahnsinn Stufe 2; sonst schwerer Wahnsinn Stufe 2 + Abstoßung der Charakteristik |
+| Kombiniert | Schweres Vermischen oder Überspringen zusammen mit etwas anderem: schwerer Wahnsinn Stufe 3. Unvollständige Verdauung und zu niedrige Stufe werden nicht bestraft |
+| Zutaten roh schlucken | Hauptzutat: schwerer Wahnsinn Stufe 2 und dauerhafter Wahnsinn / Charakteristik: schwerer Wahnsinn Stufe 3 und dauerhafter Wahnsinn |
 
 ## Verdauung (Schauspielmethode)
 
@@ -34,4 +34,4 @@ Lange Rasten, der Einsatz von Pfadfähigkeiten (die ersten zwei Male zwischen la
 |---|---|---|---|---|---|---|---|
 | Stufe | 1 | 5 | 8 | 11 | 14 | 17 | 20 |
 
-Stufen über 12 erfordern eine Mod für höhere Stufen wie UnlockLevelCurve (ohne sie kannst du trotzdem trinken, aber das Risiko des Kontrollverlusts ist höher).
+Stufen über 12 erfordern eine Mod für höhere Stufen wie UnlockLevelCurve (ohne sie kannst du trotzdem trinken, und eine zu niedrige Stufe wird nicht bestraft).

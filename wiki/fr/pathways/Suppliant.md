@@ -17,8 +17,8 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Vin rouge
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Guerrier gobelin (Acte 1), Fidèle gobelin (Acte 1)
-- **Changements corporels**: Maximum de points de vie +2, Spiritualité +5, Avantage aux tests de Religion, Résistance aux dégâts nécrotiques, Maîtrise de la religion, Tests de Religion +2, Faiblesse : Désavantage aux jets de sauvegarde de Sagesse (Murmures)
-- **Capacités obtenues**: Offrande et révélation, Faire une offrande, Aperçu de l'horreur, Supplique, Épine des murmures
+- **Changements corporels**: Maximum de points de vie +2, Spiritualité +5, Avantage aux tests de Religion, Résistance aux dégâts nécrotiques, Maîtrise de la religion, Tests de Religion +2, Faiblesse : Désavantage aux jets de sauvegarde de Sagesse
+- **Capacités obtenues**: Offrande et révélation, Oreilles accoutumées aux murmures, Faire une offrande, Supplique de savoir secret
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Supplique scellée, Couteau d'offrande, Bandeau de prière
 
 ## Séquence 8 — Auditeur
@@ -29,7 +29,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Vendu chez**: Marchand à l'entrée du Bosquet d'Émeraude, Alchimiste de la colonie myconide
 - **Caractéristique de Beyonder (Beyonders fixes)**: Masque de vengeance (Acte 1), Méphite de boue ancien (Acte 1)
 - **Changements corporels**: Maximum de points de vie +2, Spiritualité +4, Avantage aux tests de Perception, Maîtrise de la perception, Avantage aux tests de Perspicacité
-- **Capacités obtenues**: Apprentissage démentiel, Murmures de la folie, Écouter
+- **Capacités obtenues**: Murmures secrets, Murmures de la folie
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Cornet acoustique en laiton, Fragment d'écriture gribouillé, Anneau à cloche sans battant
 
 ## Séquence 7 — Anachorète
@@ -40,7 +40,7 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Chef kuo-toa maudit (Acte 2), Chasseur d'âmes justicier (Acte 2)
 - **Changements corporels**: Maximum de points de vie +3, Spiritualité +5, Avantage aux tests de Discrétion, Vision dans le noir 12 m, Maîtrise de la discrétion, Tests de Discrétion +2
-- **Capacités obtenues**: Dissimulation dans l'ombre, Glissement d'ombre, Coup d'ombre
+- **Capacités obtenues**: Dissimulation dans l'ombre, Glissement d'ombre
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Fleur de sang, Cape tissée d'ombre, Poignée d'ombre
 
 ## Séquence 6 — Évêque de la Rose
@@ -50,8 +50,8 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Liane symbiotique du champignon de chair immortelle
 - **Vendu chez**: Intendante des Ménestrels à l'Auberge de l'Ultime Lueur, Tours de Hautelune (Araj Oblodra)
 - **Caractéristique de Beyonder (Beyonders fixes)**: Disciple Z'rell (bourreau) (Acte 2), Fidélienne Lamona (Acte 3), Poing Taraji (Acte 3)
-- **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Avantage aux tests de Persuasion, DD des sorts +1, Maîtrise de la médecine, Tests de Persuasion +2
-- **Capacités obtenues**: Explosion de chair, Repousse de chair, Cachette de chair
+- **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Action bonus +1, Charisme +1, Déguisement de chair (déguisement + PV temporaires), Degré de difficulté des sorts +1, Maîtrise de la médecine, Avantage aux tests de Persuasion
+- **Capacités obtenues**: Substitut de chair, Repousse de chair, Cachette de chair
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Broche de rose de chair, Gants à épines intérieures, Robe de peau rapiécée
 
 ## Séquence 5 — Berger
@@ -61,8 +61,8 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Sang de gardien de troupeau
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Cambion vengeur (Acte 3), Garde d'acier (Acte 3)
-- **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Résistance aux dégâts de poison, Maîtrise du dressage, Avantage aux tests de Intimidation
-- **Capacités obtenues**: Pâturage des âmes, Libérer les âmes, Puissance de l'âme, Dévorer
+- **Changements corporels**: Maximum de points de vie +4, Spiritualité +5, Résistance aux dégâts de poison, Tests de Persuasion +2, Maîtrise du dressage, Avantage aux tests de Intimidation
+- **Capacités obtenues**: Pâturage des âmes, Substitut d'âme, Combustion d'âme, Dévorer
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Houlette noire du berger, Clochette de la brebis égarée, Masque à la bouche déchirée
 
 ## Séquence 4 — Chevalier noir
@@ -72,8 +72,8 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Liquide noir de chevalier des ombres
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Cambion vengeur (Acte 3), Poing de Baine Volgu Drak (Acte 3)
-- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Classe d'armure +1, Force +1, Maîtrise de l'athlétisme, Tests de Intimidation +2
-- **Capacités obtenues**: Serment du Chevalier noir, Entaille du Chevalier noir, Cage d'ombres, Tapis de chair et de sang
+- **Changements corporels**: Maximum de points de vie +5, Spiritualité +5, Actions +1, Classe d'armure +1, Force +1, Maîtrise de l'athlétisme, Tests de Intimidation +2
+- **Capacités obtenues**: Serment du Chevalier noir, Cage d'ombres, Voile de chair et de sang
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Épée longue gravée de serments, Lanterne-cage, Harnois de sang caillé
 
 ## Séquence 3 — Templier de la Trinité
@@ -83,6 +83,6 @@ Groupe: Spectateur · Barde · Marin · Lecteur · Suppliant des secrets
 - **Ingrédient secondaire**: Sang de souverain du troupeau
 - **Vendu chez**: La Hache Dansante de Danthelon, Magie & Sortilèges
 - **Caractéristique de Beyonder (Beyonders fixes)**: Godey (Acte 3), Gantelet noir Mohlen (Acte 3)
-- **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, Classe d'armure +1, Immunisé : Effrayé
-- **Capacités obtenues**: Échange d'ombre, Troupeau trinitaire, Entaille trinitaire
+- **Changements corporels**: Maximum de points de vie +6, Spiritualité +6, Classe d'armure +1, Immunisé : Effrayé, Toutes les faiblesses des Séquences de cette voie disparaissent
+- **Capacités obtenues**: Échange d'ombre, Trinitisation
 - **Artefacts scellés (portés par les ennemis Beyonders de cette séquence)**: Reliquaire trinitaire, Cimeterre fourchu, Cape de substitution d'ombre

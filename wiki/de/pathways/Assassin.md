@@ -18,7 +18,7 @@ Gruppe: Jäger · Assassine
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Uralter Schlamm-Mephit (Akt 1), Demir (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +5, Vorteil bei Würfen auf Heimlichkeit, Bewegungsrate +1.5 m, Halber Fallschaden, Geübt: Heimlichkeit, Vorteil bei Würfen auf Akrobatik, Schwäche: Nachteil bei Rettungswürfen auf Konstitution
-- **Erhaltene Fähigkeiten**: Tödlicher Charme, Körperwandel, Tödlicher Schlag, Schattenverschmelzung
+- **Erhaltene Fähigkeiten**: Körperwandel, Tödlicher Schlag
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schattenschal, Nadeldolch, Lautlose Sohlen
 
 ## Sequenz 8 — Anstifter
@@ -28,8 +28,8 @@ Gruppe: Jäger · Assassine
 - **Nebenzutat**: Syrinx eines Dämonenkehl-Honiganzeigers
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Tantchen Ethel (Akt 1), Maske des Schreckens (Akt 1)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Vorteil bei Würfen auf Überzeugen, Vorteil bei Würfen auf Täuschen, Geübt: Überzeugen, Würfe auf Täuschen +2
-- **Erhaltene Fähigkeiten**: Anstiften, Lüge, Anziehungskraft
+- **Körperliche Veränderungen**: Trefferpunktemaximum +2, Spiritualität +4, Geschicklichkeit +1, Vorteil bei Würfen auf Überzeugen, Vorteil bei Würfen auf Täuschen, Geübt: Überzeugen, Würfe auf Täuschen +2
+- **Erhaltene Fähigkeiten**: Tödlicher Charme, Anstiften
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Träge Peitsche, Honigmedaillon, Ring des Meineids
 
 ## Sequenz 7 — Hexe
@@ -39,7 +39,7 @@ Gruppe: Jäger · Assassine
 - **Nebenzutat**: Saft des Goldenen Stechapfels
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Tantchen Ethel (Vettel) (Akt 1), Schattenverfluchter schlurfender Hügel (Akt 2), Justiziar-Rächer (Akt 2)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Resistent gegen Kälteschaden., Sprungweite ×1.5, Geübt: Arkane Kunde, Würfe auf Überzeugen +2
+- **Körperliche Veränderungen**: Trefferpunktemaximum +3, Spiritualität +5, Bonusaktion +1, Resistent gegen Kälteschaden., Sprungweite ×1.5, Geübt: Arkane Kunde, Würfe auf Überzeugen +2
 - **Erhaltene Fähigkeiten**: Spiegel-Ersatz, Schwarze Flamme, Unsichtbarkeit der Hexe, Voodoopuppe, Flüstern der Versuchung, Frostatem
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schwarzflammenkerze, Handschuhe des Puppenmachers, Frostschleier
 
@@ -51,7 +51,7 @@ Gruppe: Jäger · Assassine
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Fidelian Hyrald (Akt 3), Würger Luke (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Charisma +1, Geübt: Auftreten, Würfe auf Überzeugen +2
-- **Erhaltene Fähigkeiten**: Verlockung der Ausschweifung, Kuss der Lust, Netz spinnen, Kokon, Unsichtbare Fäden
+- **Erhaltene Fähigkeiten**: Kuss der Lust, Verlockung der Ausschweifung, Netz spinnen, Kokon, Unsichtbare Fäden
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Fächer der Ausschweifung, Spinnensamt-Handschuhe, Kokonseidenkleid
 
 ## Sequenz 5 — Dämonin der Pein
@@ -72,8 +72,8 @@ Gruppe: Jäger · Assassine
 - **Nebenzutat**: Galle der Seuchenmutterschlange
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Zombie (Akt 3), Das Beobachtende (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Immun gegen Bezaubert, Initiative +2, Geübt: Motiv erkennen, Würfe auf Täuschen +2
-- **Erhaltene Fähigkeiten**: Verzweiflung verbreiten, Seuchennebel, Flüstern der Verzweiflung
+- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +5, Aktionen +1, Immun gegen Bezaubert, Initiative +2, Geübt: Motiv erkennen, Würfe auf Täuschen +2
+- **Erhaltene Fähigkeiten**: Verzweiflung verbreiten, Krankheitserreger auftragen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Schwarzer Schleier der Verzweiflung, Seuchennebel-Räuchergefäß, Tränendolch
 
 ## Sequenz 3 — Dämonin der Alterslosigkeit
@@ -83,6 +83,6 @@ Gruppe: Jäger · Assassine
 - **Nebenzutat**: Fragmente des Neun-Spiegel-Gottes
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Zombie (Akt 3), Fernschlächter Bhaals Ghislev (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Zauberrettungs-SG +1
+- **Körperliche Veränderungen**: Trefferpunktemaximum +6, Spiritualität +6, Zauberrettungs-SG +1, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Versteinerung, Halbunsterblichkeit, Bann der Hexe
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Altersloser Spiegel, Stirnreif des versteinernden Blicks, Eisrosenring

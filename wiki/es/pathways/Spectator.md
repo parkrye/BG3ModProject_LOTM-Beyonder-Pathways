@@ -17,8 +17,8 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Esencia de cólquico
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Salazon (Acto 1), Haseid (Acto 1)
-- **Cambios corporales**: Espiritualidad +6, Ventaja en pruebas de Perspicacia, Ventaja en pruebas de Percepción, Competencia en Perspicacia, Pruebas de Percepción +2, Debilidad: Desventaja en las tiradas de salvación de Fuerza
-- **Habilidades obtenidas**: Observar, Leer expresiones, Contemplar, Puñalada mental
+- **Cambios corporales**: Espiritualidad +6, Ventaja en pruebas de Perspicacia, Ventaja en pruebas de Percepción, Pruebas de Persuasión +2, Pruebas de Engaño +2, Pruebas de Intimidación +2, Competencia en Perspicacia, Pruebas de Percepción +2, Debilidad: Desventaja en salvaciones de Fuerza
+- **Habilidades obtenidas**: Ojo del espectador, Observar
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Gemelos de ópera, Entrada de teatro rota, Guantes grises de espectador
 
 ## Secuencia 8 — Telépata
@@ -28,8 +28,8 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Espora de castaño
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Mephit de magma (Acto 1), Mephit de magma (Acto 1)
-- **Cambios corporales**: Espiritualidad +5, Ventaja en salvaciones de Sabiduría, Competencia en Investigación, Pruebas de Perspicacia +2
-- **Habilidades obtenidas**: Lectura de pensamientos, Predicción, Agitar pensamientos, Sintonía emocional
+- **Cambios corporales**: Espiritualidad +5, Sabiduría +1, Ventaja en salvaciones de Sabiduría, Competencia en Investigación, Pruebas de Perspicacia +2
+- **Habilidades obtenidas**: Lectura de pensamientos, Predicción, Agitar pensamientos
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Caracola de la voz interior, Anillo de la pupila espejada, Campana de plata que despierta pensamientos
 
 ## Secuencia 7 — Psiquiatra
@@ -50,7 +50,7 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Sangre de dragón mental adolescente
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Fideliano Gydd (Acto 3), Puño Rockbothem (Acto 3)
-- **Cambios corporales**: Espiritualidad +6, CD de salvación de conjuros +1, Pruebas de Persuasión +2, Competencia en Interpretación, Ventaja en pruebas de Engaño
+- **Cambios corporales**: Espiritualidad +6, Acción adicional +1, CD de salvación de conjuros +1, Pruebas de Persuasión +2, Competencia en Interpretación, Ventaja en pruebas de Engaño
 - **Habilidades obtenidas**: Piel escamosa, Hipnosis, Sugestión poshipnótica, Invisibilidad psicológica
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Reloj de bolsillo detenido, Velo de la indiferencia, Bata de paciente adormecido
 
@@ -61,8 +61,8 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Sangre de dragón mental adulto
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Podd (Acto 3), Vigilante de Acero (Acto 3)
-- **Cambios corporales**: Espiritualidad +6, Ventaja en salvaciones de Carisma, Competencia en Conocimiento arcano, Ventaja en las pruebas de Sigilo, Debilidad: Desventaja en salvaciones de Constitución
-- **Habilidades obtenidas**: Erosión onírica, Invasión onírica, Viaje onírico
+- **Cambios corporales**: Espiritualidad +6, Sabiduría +1, Ventaja en salvaciones de Carisma, Competencia en Conocimiento arcano, Ventaja en las pruebas de Sigilo, Debilidad: Desventaja en salvaciones de Constitución
+- **Habilidades obtenidas**: Viaje onírico, Erosión onírica, Invasión onírica
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Farol del sendero de los sueños, Espina de pesadilla, Capa de seda onírica
 
 ## Secuencia 4 — Manipulador
@@ -72,8 +72,8 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Sangre de dragón mental anciano
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Godfrey Mordels (Acto 3), Puño Varone (Acto 3)
-- **Cambios corporales**: Espiritualidad +6, CD de salvación de conjuros +1, Iniciativa +2, Competencia en Persuasión, Ventaja en pruebas de Intimidación
-- **Habilidades obtenidas**: Control de la consciencia, Tormenta psíquica, Plaga mental, Personalidad virtual, Forma mítica
+- **Cambios corporales**: Espiritualidad +6, Acciones +1, CD de salvación de conjuros +1, Iniciativa +2, Competencia en Persuasión, Ventaja en pruebas de Intimidación
+- **Habilidades obtenidas**: Tormenta psíquica, Forma mítica, Control de la consciencia, Personalidad virtual, Aliento de dragón
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Guantes de hilo de la consciencia, Máscara de la plaga mental, Anillo del rostro vacío
 
 ## Secuencia 3 — Tejedor de Sueños
@@ -83,6 +83,6 @@ Grupo: Espectador · Alabador · Marinero · Lector · Suplicante de Secretos
 - **Ingrediente auxiliar**: Savia del Rey Ent
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: El Emperador (Soberano de las mentes) (Acto 3), Cónsul de Hierro Nuff (Acto 3), Cónsul de Hierro Malik el Cruel (Acto 3), Puño Mago Hartlebury (Acto 3)
-- **Cambios corporales**: Espiritualidad +7, Inmune a Hechizado, Debilidad: Desventaja en pruebas de Atletismo
-- **Habilidades obtenidas**: Sueño tejido, Manifestación de la fe, Escisión de la personalidad
+- **Cambios corporales**: Espiritualidad +7, Inmune a Hechizado, Desaparecen todas las debilidades de las Secuencias de este camino
+- **Habilidades obtenidas**: Personalidad virtual: doble, Sueño fugaz, Sueño tejido, Sueño tejido: tejer de nuevo, Escisión de la personalidad
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Lanzadera del telar de sueños, Anillo del espejo partido, Corona de la creencia

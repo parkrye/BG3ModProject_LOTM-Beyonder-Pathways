@@ -18,7 +18,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Za'krug (capitán de la incursión goblin) (Acto 1), Rastreador Slice (Acto 1), Goblin ojo certero (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +6, Espiritualidad +4, Ventaja en pruebas de Atletismo, Capacidad de carga ×1.5, Competencia en Atletismo, Pruebas de Atletismo +2, Debilidad: Desventaja en pruebas de Conocimiento arcano, Desventaja en salvaciones de Inteligencia
-- **Habilidades obtenidas**: Competencia en combate, Recuperar el aliento, Postura de combate, Finta
+- **Habilidades obtenidas**: Competencia en combate, Recuperar el aliento
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Vendas empapadas de sangre, Piedra de afilar desgastada, Yelmo del veterano
 
 ## Secuencia 8 — Luchador
@@ -29,7 +29,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Se vende en**: Comerciante de la entrada de la Arboleda Esmeralda, Alquimista de la colonia de miconidos
 - **Característica de Beyonder de (Beyonders fijos)**: Corsario Greymon (duergar) (Acto 1), Morghal (Acto 1), Minotauro (Acto 1)
 - **Cambios corporales**: Puntos de golpe máximos +8, Espiritualidad +3, Fuerza +1, Distancia de salto ×1.25, Competencia en Acrobacias, Pruebas de Atletismo +2
-- **Habilidades obtenidas**: Ráfaga de golpes, Agarrar y lanzar, Derribo
+- **Habilidades obtenidas**: Agarrar y lanzar, Ráfaga de golpes
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Prueba de gloria, Nudilleras de hierro, Fajín del campeón de la arena
 
 ## Secuencia 7 — Maestro de Armas
@@ -39,8 +39,8 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Ingrediente auxiliar**: Esencia de Maestro de Armas
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Duelista reconstituido (Acto 2), Arcanista reconstituido (Acto 2)
-- **Cambios corporales**: Puntos de golpe máximos +9, Espiritualidad +4, Clase de Armadura +1, Competencia en Juego de manos, Ventaja en pruebas de Intimidación
-- **Habilidades obtenidas**: Liberación del arma, Barrido, Flujo de la batalla
+- **Cambios corporales**: Puntos de golpe máximos +9, Espiritualidad +4, Acción adicional +1, Clase de Armadura +1, Competencia en Juego de manos, Ventaja en pruebas de Intimidación
+- **Habilidades obtenidas**: Barrido, Liberación del arma, Flujo de la batalla
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Vaina de las cien espadas, Espadón arrollador, Capa del duelista
 
 ## Secuencia 6 — Caballero del Alba
@@ -51,7 +51,7 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Se vende en**: Intendente arpista de la Posada La Última Luz, Torres de Alzaluna (Araj Oblodra)
 - **Característica de Beyonder de (Beyonders fijos)**: Centinela Fredrichk (Acto 3), Puño Brottor (Acto 3)
 - **Cambios corporales**: Puntos de golpe máximos +10, Espiritualidad +4, Resistente al daño radiante, Constitución +1, Competencia en Religión, Ventaja en pruebas de Persuasión
-- **Habilidades obtenidas**: Hoja del alba, Tormenta de luz, Alba, Armadura del alba
+- **Habilidades obtenidas**: Tormenta de luz, Alba, Armadura del alba
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Armadura de escamas del alba, Empuñadura imbuida del alba, Yelmo del amanecer
 
 ## Secuencia 5 — Guardián
@@ -61,8 +61,8 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Ingrediente auxiliar**: Esencia de Guardián
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Gujj (Acto 3), Vigía del Fuego Infernal (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +12, Espiritualidad +4, Clase de Armadura +1, Categoría de peso +1 (más difícil de empujar), Competencia en Perspicacia, Ventaja en pruebas de Percepción
-- **Habilidades obtenidas**: Indomable, Juramento de protección, Postura de guardia, Proteger
+- **Cambios corporales**: Puntos de golpe máximos +12, Espiritualidad +4, Acciones +1, Clase de Armadura +1, Categoría de peso +1 (más difícil de empujar), Competencia en Perspicacia, Ventaja en pruebas de Percepción
+- **Habilidades obtenidas**: Indomable, Juramento de protección, Postura de guardia
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Tachón de escudo del guardián, Anillo de los juramentos, Botas del firme
 
 ## Secuencia 4 — Cazador de Demonios
@@ -83,6 +83,6 @@ Grupo: Insomne · Recolector de Cadáveres · Combatiente
 - **Ingrediente auxiliar**: Ámbar con un insecto antiguo atrapado
 - **Se vende en**: Hacha Danzante de Danthelon, Artículos de Hechicería
 - **Característica de Beyonder de (Beyonders fijos)**: Zombi (Acto 3), Guantelete negro Ignur (Acto 3)
-- **Cambios corporales**: Puntos de golpe máximos +18, Espiritualidad +5, Clase de Armadura +1, Capacidad de carga ×1.5
+- **Cambios corporales**: Puntos de golpe máximos +18, Espiritualidad +5, Clase de Armadura +1, Capacidad de carga ×1.5, Desaparecen todas las debilidades de las Secuencias de este camino
 - **Habilidades obtenidas**: Hoja de plata, Forma de mercurio, Ocultación lumínica
 - **Artefactos sellados (los llevan enemigos Beyonder de esta secuencia)**: Espada larga de mercurio, Corazón de mercurio, Coraza de escamas de plata

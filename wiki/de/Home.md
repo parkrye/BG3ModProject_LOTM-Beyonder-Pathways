@@ -10,7 +10,7 @@ _**Spoilerwarnung**: enthält Sequenznamen und Zutaten aus dem Roman sowie Handl
 
 Nachschlage-Wiki zur Mod, die 22 Beyonder-Pfade aus *Lord of the Mysteries* nach Baldur's Gate 3 bringt. Schau nach, wann immer du willst.
 
-- [Regeln](Rules.md): Tränke, Verdauung, Kontrollverlust, Wahnsinn
+- [Regeln](Rules.md): Tränke, Verdauung, Wahnsinn
 - [Pfade & Sequenzen](Pathways.md): Sequenz 9 → 3 je Pfad: Zutaten, Fähigkeiten, körperliche Veränderungen
 - [Zutaten & Läden](Ingredients.md): Läden, regionale Sonderzutaten, wie man Rezepturen bekommt
 - [Beyonder-Gegner](Beyonder-Enemies.md): Bosse, garantierte Beyonder, Pfade je Fraktion

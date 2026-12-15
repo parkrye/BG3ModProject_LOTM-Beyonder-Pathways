@@ -18,7 +18,7 @@ Group: Hunter · Assassin
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Ancient Mud Mephit (Act 1), Demir (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +5, Advantage on Stealth Checks, Movement speed +1.5 m, Half fall damage, Stealth Proficiency, Advantage on Acrobatics checks, Weakness: Disadvantage on Constitution saves
-- **Abilities gained**: Fatal Charm, Bodily Transformation, Lethal Strike, Shadow Meld
+- **Abilities gained**: Bodily Transformation, Lethal Strike
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Shadow Scarf, Needle Dagger, Silent Soles
 
 ## Sequence 8 — Instigator
@@ -28,8 +28,8 @@ Group: Hunter · Assassin
 - **Supplementary ingredient**: Demon Throat Honeyguide's Syrinx
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Auntie Ethel (Act 1), Mask of Terror (Act 1)
-- **Body changes**: Maximum Hit Points +2, Spirituality +4, Advantage on Persuasion checks, Advantage on Deception checks, Persuasion Proficiency, Deception checks +2
-- **Abilities gained**: Instigate, Lie, Allure
+- **Body changes**: Maximum Hit Points +2, Spirituality +4, Dexterity +1, Advantage on Persuasion checks, Advantage on Deception checks, Persuasion Proficiency, Deception checks +2
+- **Abilities gained**: Fatal Charm, Instigate
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Slow Whip, Honeyed Locket, False Oath Ring
 
 ## Sequence 7 — Witch
@@ -39,7 +39,7 @@ Group: Hunter · Assassin
 - **Supplementary ingredient**: Golden Jimsonweed Juice
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Auntie Ethel (Hag) (Act 1), Shadow-Cursed Shambling Mound (Act 2), Justiciar Avenger (Act 2)
-- **Body changes**: Maximum Hit Points +3, Spirituality +5, Resistant to Cold Damage, Jump distance ×1.5, Arcana Proficiency, Persuasion checks +2
+- **Body changes**: Maximum Hit Points +3, Spirituality +5, Bonus Action +1, Resistant to Cold Damage, Jump distance ×1.5, Arcana Proficiency, Persuasion checks +2
 - **Abilities gained**: Mirror Substitute, Black Flame, Witch's Invisibility, Voodoo Doll, Whisper of Temptation, Frost Breath
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Flame Candle, Poppet Maker's Gloves, Frost Veil
 
@@ -51,7 +51,7 @@ Group: Hunter · Assassin
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Fidelian Hyrald (Act 3), Strangler Luke (Act 3)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Charisma +1, Performance Proficiency, Persuasion checks +2
-- **Abilities gained**: Lure of Revelry, Kiss of Pleasure, Spin Web, Cocoon, Invisible Threads
+- **Abilities gained**: Kiss of Pleasure, Lure of Revelry, Spin Web, Cocoon, Invisible Threads
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Fan of Revelry, Spider Velvet Gloves, Cocoon Silk Gown
 
 ## Sequence 5 — Demoness of Affliction
@@ -61,7 +61,7 @@ Group: Hunter · Assassin
 - **Supplementary ingredient**: Flower-Faced Bat Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Meztli (Bhaalist) (Act 3), Invoker of Bhaal Horriss (Act 3), Invoker of Bhaal Ellice (Act 3), Fist Nephel (Act 3)
-- **Body changes**: Maximum Hit Points +4, Spirituality +5, Resistant to Poison Damage, Spell save DC +1, Intimidation proficiency, Advantage on Intimidation checks
+- **Body changes**: Maximum Hit Points +4, Spirituality +5, Resistant to Poison Damage, Spell Save DC +1, Intimidation proficiency, Advantage on Intimidation checks
 - **Abilities gained**: Curse of Agony, Plague, Mirror World
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Thorn Corset, Plague Ring, Cracked Vanity Mirror
 
@@ -72,8 +72,8 @@ Group: Hunter · Assassin
 - **Supplementary ingredient**: Plague Mother Serpent's Bile
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Zombie (Act 3), That Which Watches (Act 3)
-- **Body changes**: Maximum Hit Points +5, Spirituality +5, Immune to Charmed, Initiative +2, Insight Proficiency, Deception checks +2
-- **Abilities gained**: Spread Despair, Plague Mist, Whispers of Despair
+- **Body changes**: Maximum Hit Points +5, Spirituality +5, Actions +1, Immune to Charmed, Initiative +2, Insight Proficiency, Deception checks +2
+- **Abilities gained**: Spread Despair, Germ Coating
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Black Veil of Despair, Plague Mist Censer, Teardrop Dagger
 
 ## Sequence 3 — Demoness of Unaging
@@ -83,6 +83,6 @@ Group: Hunter · Assassin
 - **Supplementary ingredient**: Nine Mirror God Fragments
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Zombie (Act 3), Farslayer of Bhaal Ghislev (Act 3)
-- **Body changes**: Maximum Hit Points +6, Spirituality +6, Spell save DC +1
+- **Body changes**: Maximum Hit Points +6, Spirituality +6, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Petrification, Semi-Immortality, Witch's Charm
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Ageless Mirror, Petrifying Gaze Circlet, Ice Rose Ring

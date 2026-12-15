@@ -18,7 +18,7 @@ Group: Mystery Pryer · Savant
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Lur Otan (Act 1), Lur Fu (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +5, Advantage on Investigation checks, Advantage on History checks, History Proficiency, Investigation checks +2, Weakness: Disadvantage on Persuasion checks
-- **Abilities gained**: Savant's Memory, Parts, Disassemble, Craft, Observational Learning
+- **Abilities gained**: Savant's Memory, Parts, Disassemble, Craft
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Portable Tool Roll, Crammed Research Notebook, Brass Magnifying Goggles
 
 ## Sequence 8 — Archaeologist
@@ -29,7 +29,7 @@ Group: Mystery Pryer · Savant
 - **Sold at**: Emerald Grove entrance trader, Myconid Colony alchemist
 - **Beyonder Characteristic from (fixed Beyonders)**: Danna (Act 1), Alchemist Argram (Act 1)
 - **Body changes**: Maximum Hit Points +2, Spirituality +4, Carrying capacity ×1.25, Darkvision 12m, Survival Proficiency, History checks +2
-- **Abilities gained**: Archaeologist's Body, Structural Analysis, Ancient Ritual: Ward, Ruin Survey
+- **Abilities gained**: Archaeologist's Body, Structural Analysis
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Digger's Boots, Ancient Rubbing Scroll, Expedition Leather Coat
 
 ## Sequence 7 — Appraiser
@@ -39,8 +39,8 @@ Group: Mystery Pryer · Savant
 - **Supplementary ingredient**: Tears of the Spirit World Evil Eye
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Grym (Adamantine Golem) (Act 1), Reconstituted Marksman (Act 2), Apostate Destroyer (Act 2)
-- **Body changes**: Maximum Hit Points +3, Spirituality +5, Advantage on Insight checks, Investigation proficiency, Investigation checks +2
-- **Abilities gained**: Enhance: Weapon, Enhance: Ammunition, Enhance: Armour
+- **Body changes**: Maximum Hit Points +3, Spirituality +5, Bonus Action +1, Advantage on Insight checks, Investigation proficiency, Investigation checks +2
+- **Abilities gained**: Enhance: Weapon, Enhance: Armour
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Appraiser's Monocle, Engraver's Gloves, Flaw-Finding Needle Ring
 
 ## Sequence 6 — Artisan
@@ -51,7 +51,7 @@ Group: Mystery Pryer · Savant
 - **Sold at**: Last Light Inn Harper quartermaster, Moonrise Towers (Araj Oblodra)
 - **Beyonder Characteristic from (fixed Beyonders)**: Justiciar Crusader Owltalon (Act 3), Steel Watcher (Act 3)
 - **Body changes**: Maximum Hit Points +4, Spirituality +5, Intelligence +1, Armour Class +1, Sleight of Hand Proficiency, Advantage on Sleight of Hand checks
-- **Abilities gained**: Modify: Scope, Modify: Elemental Magazine, Modify: Recoil Control, Modify: Rapid-Fire Mechanism
+- **Abilities gained**: Modify: Scope, Modify: Elemental Magazine, Modify: Rapid-Fire Mechanism
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Telescopic Lens Crossbow, Studded Work Coat, Gear Heart
 
 ## Sequence 5 — Astronomer
@@ -61,8 +61,8 @@ Group: Mystery Pryer · Savant
 - **Supplementary ingredient**: Star-Marked Elephant Man Blood
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Rigg (Act 3), Steel Watcher (Act 3)
-- **Body changes**: Maximum Hit Points +4, Spirituality +5, Advantage on Arcana checks, Spell save DC +1, Arcana Proficiency, Advantage on Perception checks
-- **Abilities gained**: Stellar Coordinates, Workshop: Astronomer, Retrieve, Behaviour Mode, Recharge
+- **Body changes**: Maximum Hit Points +4, Spirituality +5, Intelligence +1, Advantage on Arcana checks, Spell Save DC +1, Arcana Proficiency, Advantage on Perception checks
+- **Abilities gained**: Orbital Mechanics, Workshop: Astronomer, Retrieve, Behaviour Mode, Recharge
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Brass Astrolabe, Recall Chain Gauntlet, Constellation Coat
 
 ## Sequence 4 — Alchemist
@@ -72,7 +72,7 @@ Group: Mystery Pryer · Savant
 - **Supplementary ingredient**: Item Symbolizing Good Fortune
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Dominica Arsetz (Act 3), Feloguard Sigurd (Act 3)
-- **Body changes**: Maximum Hit Points +5, Spirituality +5, Resistant to Fire Damage, Resistance to Acid damage, Nature Proficiency, Arcana checks +2
+- **Body changes**: Maximum Hit Points +5, Spirituality +5, Actions +1, Resistant to Fire Damage, Resistance to Acid damage, Nature Proficiency, Arcana checks +2
 - **Abilities gained**: Alchemy Workshop: Grant Life, Overclock Command, Precision Repair
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Anima Flask, Overheated Copper Coil Ring, Silver Scale Mail
 
@@ -83,6 +83,6 @@ Group: Mystery Pryer · Savant
 - **Supplementary ingredient**: Arcane Scholar's Essence
 - **Sold at**: Danthelon's Dancing Axe, Sorcerous Sundries
 - **Beyonder Characteristic from (fixed Beyonders)**: Water Myrmidon (Act 3), Iron Consul Moosk (Act 3)
-- **Body changes**: Maximum Hit Points +6, Spirituality +6, Spell save DC +1
+- **Body changes**: Maximum Hit Points +6, Spirituality +6, Spell Save DC +1, All weaknesses of this pathway's Sequences removed
 - **Abilities gained**: Perfect Maintenance, Secret Weapon, Structural Collapse
 - **Sealed Artifacts (carried by Beyonder enemies of this sequence)**: Sealed Secret Codex, Hidden Arsenal Crossbow, Perfect Tuning Fork Ring

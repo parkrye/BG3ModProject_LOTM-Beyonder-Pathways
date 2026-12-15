@@ -12,7 +12,7 @@ Adiciona a Baldur's Gate 3 os 22 Caminhos Beyonder de *Lord of the Mysteries*. Q
 
 - Poções: fórmula + ingrediente principal (ou Característica Beyonder) + ingrediente auxiliar → prepare na tela de alquimia → beba
 - Avanço: digira a poção atual (descansos longos, uso de habilidades do caminho) e depois beba a poção da próxima sequência
-- Espiritualidade (recurso das habilidades), sanidade e loucura, mudanças no corpo de cada caminho, livros pelo mundo (as regras são explicadas dentro do mundo)
+- Espiritualidade (recurso das habilidades), loucura, mudanças no corpo de cada caminho, livros pelo mundo (as regras são explicadas dentro do mundo)
 - Beyonders entre os inimigos originais: 15 chefes são Beyonders fixos. Em grupos de facção, o líder (maior nível) é sempre Beyonder e 10% dos outros membros também (fixo por inimigo). Líderes de nível 17+ chegam até a Sequência 4
 - Seis lojas de ingredientes: o comerciante da entrada do Santuário Esmeralda e o alquimista da Colônia Miconídea (Sequências 9–8), a quartel-mestre harpista da Estalagem Última Luz e Araj nas Torres do Luar (7–6), o Machado Dançarino de Danthelon e a Sortidos Encantados (5–3) vendem ingredientes principais e auxiliares (fórmulas não são vendidas)
 - Beyonders derrotados deixam a Característica Beyonder; use Falar com Mortos no cadáver para aprender a fórmula daquela sequência
@@ -28,20 +28,20 @@ Nomes de caminhos e sequências, ingredientes, artefatos selados e textos dos li
 
 | Tipo | Nome | Motivo |
 |---|---|---|
-| Obrigatório | [BG3 Script Extender](https://github.com/Norbyte/bg3se) v20+ | Regras centrais: efeitos das poções (conceder habilidades), loucura, pagar habilidades com PV ou sanidade |
+| Obrigatório | [BG3 Script Extender](https://github.com/Norbyte/bg3se) v20+ | Regras centrais: efeitos das poções (conceder habilidades), loucura, pagar habilidades com PV |
 | Obrigatório | [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) (no Patch 8, uma versão compatível ou fork) | Ícones do mod, como os de antecedente na criação de personagem. Sem ele ficam em branco |
 | Compatível (opcional) | UnlockLevelCurve - Level 13-20 | Alcançar os níveis recomendados (14/17/20) das sequências altas (5/4/3) |
 
-- O UnlockLevelCurve não é dependência. Sem ele dá para beber qualquer sequência, mas beber abaixo do nível recomendado aumenta o risco de perder o controle. Ordem de carregamento juntos: UnlockLevelCurve → este mod.
+- O UnlockLevelCurve não é dependência. Sem ele dá para beber qualquer sequência, e beber abaixo do nível recomendado não tem penalidade. Ordem de carregamento juntos: UnlockLevelCurve → este mod.
 
 ### Sem o Script Extender
 O jogo abre, mas quase todo o mod não funciona.
 - Beber a poção não concede habilidades (você não vira Beyonder)
 - Os menus de escolha dentro do antecedente (Profissão de Fé, Despertar, Entrar numa Reunião etc.) não aparecem
-- Não é possível pagar com PV ou sanidade quando falta Espiritualidade — o custo só é mostrado e descontado, e sem o suficiente você não conjura
+- Não é possível pagar com PV quando falta Espiritualidade — o custo só é mostrado e descontado, e sem o suficiente você não conjura
 - Invocações não reservam Espiritualidade
 - A Caixa da Oficina Mística não funciona (sem fabricação)
-- A loucura de longo prazo só adiciona um estágio em ordem fixa; não piora e não há loucura permanente
+- Não há loucura
 - Os livros não aparecem no mundo (só com comerciantes)
 - Os inimigos originais não viram Beyonder e Falar com Mortos não revela fórmulas
 

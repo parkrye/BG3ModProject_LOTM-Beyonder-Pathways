@@ -18,7 +18,7 @@ Gruppe: Ackerbauer · Apotheker
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Goblin-Fährtenleser (Akt 1), Goblin-Raufbold (Akt 1)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +4, Spiritualität +5, Vorteil bei Würfen auf Natur, Vorteil bei Würfen auf Überlebenskunst, Geübt: Naturkunde, Würfe auf Überlebenskunst +2, Schwäche: Bewegungsrate -1.5 m
-- **Erhaltene Fähigkeiten**: Heilsamen, Rankensamen, Dornensamen, Wettervorhersage
+- **Erhaltene Fähigkeiten**: Wettervorhersage, Wachstumssamen, Dornenrankenwaffe
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Saatbeutel mit feuchter Erde, Wettergegerbter Strohhut, Dornenranken-Handschuhe
 
 ## Sequenz 8 — Arzt
@@ -28,8 +28,8 @@ Gruppe: Ackerbauer · Apotheker
 - **Nebenzutat**: Gesegnete Pappel
 - **Erhältlich bei**: Händler am Eingang des Smaragdhains, Alchemist in der Myconidenkolonie
 - **Beyonder-Charakteristik von (feste Beyonder)**: Wren (Akt 1), Maske der Reue (Akt 1)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +4, Vorteil bei Würfen auf Heilkunde, Geübt: Heilkunde, Würfe auf Heilkunde +2
-- **Erhaltene Fähigkeiten**: Betäubender Sporensamen, Kräutersamen, Krankheit heilen, Seelennaht
+- **Körperliche Veränderungen**: Trefferpunktemaximum +5, Spiritualität +4, Weisheit +1, Vorteil bei Würfen auf Heilkunde, Geübt: Heilkunde, Würfe auf Heilkunde +2
+- **Erhaltene Fähigkeiten**: Sporensamen, Krankheit heilen
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Grüner Ring, Lauschendes Schilfrohr, Silberne Wundnadel
 
 ## Sequenz 7 — Erntepriester
@@ -50,8 +50,8 @@ Gruppe: Ackerbauer · Apotheker
 - **Nebenzutat**: Blut einer Giftfledermaus
 - **Erhältlich bei**: Harfner-Quartiermeisterin im Gasthaus "Zum letzten Licht", Türme des Mondaufgangs (Araj Oblodra)
 - **Beyonder-Charakteristik von (feste Beyonder)**: Adrielle (Akt 3), Faust Havard (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +7, Spiritualität +5, Vorteil bei Rettungswürfen auf Konstitution, Übung in Nachforschungen, Würfe auf Heilkunde +2
-- **Erhaltene Fähigkeiten**: Samenkombination, Hybridisierung, Fleischpilz
+- **Körperliche Veränderungen**: Trefferpunktemaximum +7, Spiritualität +5, Bonusaktion +1, Vorteil bei Rettungswürfen auf Konstitution, Übung in Nachforschungen, Würfe auf Heilkunde +2
+- **Erhaltene Fähigkeiten**: Samenkombination, Hybridisierung
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Pfropfmesser, Zappelndes Präparatglas, Feuchter Moosumhang
 
 ## Sequenz 5 — Druide
@@ -62,7 +62,7 @@ Gruppe: Ackerbauer · Apotheker
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Maske der Knechtschaft (Akt 3), Kanzlistin Tamara (Akt 3)
 - **Körperliche Veränderungen**: Trefferpunktemaximum +8, Spiritualität +5, Vorteil bei Würfen auf Mit Tieren umgehen, Immun gegen Vergiftet, Geübt: Mit Tieren umgehen, Vorteil bei Würfen auf Heimlichkeit
-- **Erhaltene Fähigkeiten**: Bestialisierung, Schwarzes Giftgas, Mutierte Ranken, Erdkunst, Samen des Druiden
+- **Erhaltene Fähigkeiten**: Bestialisierung, Schwarzes Giftgas, Erdkunst
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Altes Bärenfell, Mistelstab, Schwarzsporen-Räuchergefäß
 
 ## Sequenz 4 — Uralchemist
@@ -72,7 +72,7 @@ Gruppe: Ackerbauer · Apotheker
 - **Nebenzutat**: Blut eines Ernteriesen-Priesters
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Oliver Quarlic (Akt 3), Faust Ulinn (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +5, Konstitution +1, Zauberrettungs-SG +1, Geübt: Arkane Kunde, Würfe auf Mit Tieren umgehen +2
+- **Körperliche Veränderungen**: Trefferpunktemaximum +10, Spiritualität +5, Aktionen +1, Konstitution +1, Zauberrettungs-SG +1, Geübt: Arkane Kunde, Würfe auf Mit Tieren umgehen +2
 - **Erhaltene Fähigkeiten**: Niedere Kreatur kontrollieren, Lebenssamen, Flut des Lebens, Leben erschaffen, Mutagenese
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Destillierkolben des Lebens, Handschuhe der Mutation, Geweihring
 
@@ -83,6 +83,6 @@ Gruppe: Ackerbauer · Apotheker
 - **Nebenzutat**: Blut des Ernteriesen-Ältesten
 - **Erhältlich bei**: Danthelons Tanzende Axt, Zaubererzubehör
 - **Beyonder-Charakteristik von (feste Beyonder)**: Jaryd (Akt 3), Schwarzer Panzerhandschuh Hahns Rives (Akt 3)
-- **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +6, Resistenz gegen Nekrotischen Schaden
+- **Körperliche Veränderungen**: Trefferpunktemaximum +12, Spiritualität +6, Resistenz gegen Nekrotischen Schaden, Alle Schwächen der Sequenzen dieses Pfades verschwinden
 - **Erhaltene Fähigkeiten**: Lebensentzug, Kreislauf des Lebens, Trauerzug
 - **Versiegelte Artefakte (bei Beyonder-Gegnern dieser Sequenz)**: Laterne des Trauerzugs, Sichel der welken Blumen, Samen des Kreislaufs

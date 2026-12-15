@@ -12,7 +12,7 @@ Adds the 22 Beyonder Pathways of *Lord of the Mysteries* to Baldur's Gate 3. Any
 
 - Potions: formula + main ingredient (or Beyonder Characteristic) + supplementary ingredient → brew in the alchemy screen → drink
 - Advancing: digest your current potion (long rests, using pathway abilities), then drink the next sequence's potion
-- Spirituality (ability resource), sanity and madness, pathway body changes, books across the world (rules explained in-world)
+- Spirituality (ability resource), madness, pathway body changes, books across the world (rules explained in-world)
 - Vanilla Beyonder enemies: 15 bosses are fixed Beyonders. In faction groups the leader (highest level) is always a Beyonder and 10% of the other members are (fixed per enemy). Leaders level 17+ go up to Sequence 4
 - Six ingredient shops: Emerald Grove entrance trader and Myconid Colony alchemist (Sequences 9–8), Last Light Inn Harper quartermaster and Araj at Moonrise Towers (7–6), Danthelon's Dancing Axe and Sorcerous Sundries (5–3) sell main and supplementary ingredients (formulas are not sold)
 - Defeated Beyonders leave a Beyonder Characteristic; cast Speak with Dead on the corpse to learn that sequence's formula
@@ -28,20 +28,20 @@ Pathway and sequence names, potion ingredients, Sealed Artifacts and book texts 
 
 | Type | Name | Why |
 |---|---|---|
-| Required | [BG3 Script Extender](https://github.com/Norbyte/bg3se) v20+ | Core rules: potion effects (granting abilities), madness, paying ability costs with HP or sanity |
+| Required | [BG3 Script Extender](https://github.com/Norbyte/bg3se) v20+ | Core rules: potion effects (granting abilities), madness, paying ability costs with HP |
 | Required | [ImprovedUI](https://www.nexusmods.com/baldursgate3/mods/366) (for Patch 8, a supporting version or fork) | Mod icons such as background icons in character creation. Without it they show as blank |
 | Compatible (optional) | UnlockLevelCurve - Level 13-20 | Reach the recommended levels (14/17/20) for high Sequences (5/4/3) |
 
-- UnlockLevelCurve is not a dependency. Every sequence can be drunk without it, but drinking below the recommended level raises the risk of losing control. Load order when used together: UnlockLevelCurve → this mod.
+- UnlockLevelCurve is not a dependency. Every sequence can be drunk without it, and drinking below the recommended level has no penalty. Load order when used together: UnlockLevelCurve → this mod.
 
 ### Without Script Extender
 The game starts, but most of the mod does not work.
 - Drinking a potion grants no abilities (you do not become a Beyonder)
 - Background sub-choice menus (Profession of Faith, Awakening, Joining a Gathering, etc.) do not appear
-- No paying costs with HP or sanity when Spirituality runs out — the Spirituality cost is only shown and deducted, and you cannot cast without enough
+- No paying costs with HP when Spirituality runs out — the Spirituality cost is only shown and deducted, and you cannot cast without enough
 - Summons do not reserve Spirituality
 - The Mystic Workshop Box cannot run (no workshop crafting)
-- Long-term madness only adds one fixed stage; no stage increases or permanent madness
+- No madness
 - Books are not placed in the world (traders only)
 - Vanilla enemies do not become Beyonders, and Speak with Dead does not reveal formulas
 
